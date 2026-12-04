@@ -1,0 +1,114 @@
+{
+  "schema_version": "skill_interaction_contract.v1",
+  "contract_id": "dnachisel-optimizer.review-interactions.v1",
+  "owner_skill": "dnachisel-optimizer",
+  "interactions": {
+    "optimization_complete": {
+      "kind": "review",
+      "review_type": "optimization_review",
+      "summary": "The validated codon-optimized sequence is ready for review",
+      "reasoning": "Review the identity binding, translation fidelity, host binding, constraint results, and reported quality metrics. Approval applies only to the exact optimized sequence and validation evidence shown on this card.",
+      "required_field_policy": "none",
+      "required_fields": [],
+      "actions": [
+        {
+          "id": "approved",
+          "label": "Approve this optimized sequence and continue",
+          "variant": "primary",
+          "resume_kind": "decision",
+          "effect": "approve"
+        },
+        {
+          "id": "adjust",
+          "label": "Revise the optimization settings",
+          "description": "Describe the required change or enter revised GC bounds and host identifier, then rerun optimization and validation.",
+          "variant": "secondary",
+          "resume_kind": "typed_params",
+          "input_kind": "optimization_revision",
+          "effect": "revise",
+          "params": [
+            {
+              "name": "revision_request",
+              "label": "Required optimization change",
+              "type": "textarea",
+              "required": true
+            },
+            {
+              "name": "gc_min",
+              "label": "Minimum GC fraction",
+              "type": "number",
+              "required": false,
+              "min": 0.2,
+              "max": 0.5,
+              "step": 0.01
+            },
+            {
+              "name": "gc_max",
+              "label": "Maximum GC fraction",
+              "type": "number",
+              "required": false,
+              "min": 0.5,
+              "max": 0.8,
+              "step": 0.01
+            },
+            {
+              "name": "host_id",
+              "label": "Canonical host identifier",
+              "type": "text",
+              "required": false,
+              "placeholder": "Use an identifier from the installed host capability"
+            }
+          ]
+        },
+        {
+          "id": "cancel",
+          "label": "Cancel this optimization",
+          "variant": "danger",
+          "resume_kind": "decision",
+          "effect": "cancel"
+        }
+      ]
+    },
+    "cai_plateau": {
+      "kind": "review",
+      "review_type": "optimization_review",
+      "summary": "The optimized sequence passed all hard constraints but its CAI remains below the recommended target",
+      "reasoning": "CAI is a host-specific soft metric. Accepting this result preserves every hard constraint and does not lower or relax any threshold; alternatively, request a biologically appropriate host change and rerun the complete validation.",
+      "required_field_policy": "none",
+      "required_fields": [],
+      "actions": [
+        {
+          "id": "approved",
+          "label": "Accept the current CAI and continue",
+          "variant": "primary",
+          "resume_kind": "decision",
+          "effect": "approve"
+        },
+        {
+          "id": "adjust",
+          "label": "Retry with a different host",
+          "variant": "secondary",
+          "resume_kind": "typed_params",
+          "input_kind": "optimization_host_revision",
+          "effect": "revise",
+          "params": [
+            {
+              "name": "host_id",
+              "label": "Canonical host identifier",
+              "type": "text",
+              "required": true,
+              "placeholder": "Use an identifier from the installed host capability"
+            }
+          ]
+        },
+        {
+          "id": "cancel",
+          "label": "Cancel this optimization",
+          "variant": "danger",
+          "resume_kind": "decision",
+          "effect": "cancel"
+        }
+      ]
+    }
+  }
+}

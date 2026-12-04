@@ -1,0 +1,50 @@
+{
+  "schema_version": "skill_review_integrity.v1",
+  "skill_name": "vector-assembly-design",
+  "artifact_boundary": true,
+  "requires_validator": true,
+  "validator": {
+    "selectors": [
+      {
+        "tool_name": "run_command",
+        "command_script": "/home/user/skills/insert-frame-validation/scripts/validate_insert_frame.py"
+      }
+    ],
+    "accepted_statuses": ["pass", "warn"]
+  },
+  "profiles": [
+    {
+      "review_type": "vector_frame_review",
+      "revision_policy": "latest_successful_producer_per_role",
+      "snapshot_namespace": "vector",
+      "active_todo_only": true,
+      "producer": {
+        "selector": {
+          "tool_name": "run_command",
+          "command_script": "/home/user/skills/vector-assembly-design/scripts/build_vector_frame_review_payload.py"
+        },
+        "accepted_output_statuses": ["requires_review"],
+        "embedded_review_type": "vector_frame_review",
+        "reset_all_roles": true,
+        "required_artifacts": [
+          {
+            "role": "vector_frame_review_payload",
+            "required_count": 1,
+            "required_fields": ["path", "sha256", "payload_sha256"]
+          }
+        ]
+      },
+      "evidence_roles": [
+        {"role": "vector_recommendation", "required_count": 0},
+        {"role": "vector_source_decision", "required_count": 0},
+        {"role": "resolved_vector", "required_count": 0},
+        {"role": "vector_junction_decision", "required_count": 0},
+        {"role": "vector_junction_proposal", "required_count": 0},
+        {"role": "insert_frame_validation", "required_count": 0},
+        {"role": "vector_assembly_design", "required_count": 0},
+        {"role": "pca_assembly_target_fasta", "required_count": 0},
+        {"role": "vector_frame_review_payload", "required_count": 0}
+      ]
+    }
+  ]
+}

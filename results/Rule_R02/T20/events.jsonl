@@ -1,0 +1,5 @@
+{"event": "workflow_start", "elapsed_seconds": 0.0010181800171267241, "goal": "pool_comparison", "method": "OMEGA"}
+{"event": "checkpoint", "elapsed_seconds": 0.027122914005303755, "stage": "comparison_draft", "occurrence": 1, "before": "checkpoint_comparison_draft_1_before.json", "after": "checkpoint_comparison_draft_1_after.json", "changed": true}
+{"event": "constraint_violation", "elapsed_seconds": 0.027157327014720067, "stage": "comparison_draft", "code": "REFERENCE_OR_PROVENANCE_MISMATCH"}
+{"event": "local_repair", "elapsed_seconds": 0.027344728005118668, "stage": "comparison_draft", "basis": "public reference recomputation", "repair_round": 1}
+{"event": "workflow_end", "elapsed_seconds": 0.027865292999194935, "execution_status": "artifacts_produced", "reason": null}

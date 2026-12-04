@@ -1,0 +1,47 @@
+{
+  "task_id": "T20",
+  "method": "OMEGA Golden Gate assembly",
+  "scope": "one-reaction contract for the redesigned five-target pool, tailored from S2_GoldenGate_reaction_reference.json",
+  "target_set_source": "fixtures/S7_OMEGA_redesigned_5targets.fasta",
+  "insert_pool_target_ids": [
+    "gfp-712",
+    "gfp-3056",
+    "gfp-6636",
+    "gfp-5390",
+    "gfp-6413"
+  ],
+  "replicates": 1,
+  "per_reaction_uL": {
+    "purified_insert_product": 5,
+    "plasmid_vector": 5,
+    "GoldenGate_mix": 10
+  },
+  "total_reaction_uL": 20,
+  "vector": "pET-28a(+) in the manuscript; verify approved lot and concentration before execution",
+  "thermal_cycling": {
+    "ligation_data": "T4_18h_37C"
+  },
+  "shared_workflow_profile_design_settings_OMEGA": {
+    "enzyme": "BsaI",
+    "upstream_bbsite": "CTAA",
+    "downstream_bbsite": "CATT",
+    "illegal_dna_sequences": [
+      "ATA",
+      "GGGGG"
+    ],
+    "njunctions": 50,
+    "nopt_steps": 1000,
+    "seed": 89,
+    "oligo_len": 300
+  },
+  "equal_arm_application": "settings_provenance: Candidate common settings for this new benchmark. Not established as historical DMAP settings. Both arms must use the same values before formal comparison.",
+  "unresolved_stock_policy": "retain not_supplied from the reference recipe; do not invent physical stocks",
+  "not_supplied": [
+    "actual purified insert stock ID and volume",
+    "vector and mix stock IDs and available volumes",
+    "deck and well map",
+    "device adapter and API profile"
+  ],
+  "provenance_limit": "Table S8 lists oligos for four of five S7 targets and cannot by itself reconstruct the complete physical insert pool.",
+  "source_recipe": "Supplementary_Material.docx, Supplementary Table S2, OMEGA Assembly Protocol, GoldenGate Assembly rows 40-42; redesigned target IDs from Table S7"
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": "skill_outcome_contract.v1",
+  "skill_name": "ncbi-nucleotide-search",
+  "transitions": [
+    {
+      "id": "source_disabled_recovery",
+      "tool_name": "run_command",
+      "payload_match": {
+        "status": "skipped",
+        "provider": "ncbi",
+        "database": "nuccore",
+        "error_type": "source_disabled",
+        "retryable": false,
+        "fallback_allowed": true
+      },
+      "envelope": {
+        "require_wrapper": true,
+        "allowed_exit_codes": [0],
+        "require_stderr_empty": true,
+        "require_error_empty": true
+      },
+      "effects": {
+        "failure_disposition": "recover",
+        "dbtl_status": "warn",
+        "dbtl_operation_kind": "control",
+        "defer_review_types": ["sequence_selection"]
+      },
+      "recovery_skills": ["ena-nucleotide-search"],
+      "executor_instruction": "The assigned NCBI source is unavailable in this deployment. Read the assigned recovery Skill and continue the sequence-bearing evidence search with that independent source. Preserve the original target and all existing evidence; do not retry the unavailable provider or treat a protein-only record as the DNA source of truth.",
+      "summary": "The assigned source was unavailable; Skill-declared independent-source recovery is required."
+    },
+    {
+      "id": "rate_limit_recovery",
+      "tool_name": "run_command",
+      "payload_match": {
+        "status": "error",
+        "provider": "ncbi",
+        "database": "nuccore",
+        "error_kind": "rate_limit",
+        "fallback_allowed": true
+      },
+      "envelope": {
+        "require_wrapper": true,
+        "allowed_exit_codes": [1],
+        "require_stderr_empty": true,
+        "require_error_empty": true
+      },
+      "effects": {
+        "failure_disposition": "recover",
+        "dbtl_status": "warn",
+        "dbtl_operation_kind": "control",
+        "defer_review_types": ["sequence_selection"]
+      },
+      "recovery_skills": ["ena-nucleotide-search"],
+      "executor_instruction": "The assigned provider exhausted its bounded retry budget because of rate limiting. Read the assigned recovery Skill and continue with the independent sequence-bearing source. Preserve the immutable target and existing evidence, and do not repeat the same provider request in this Todo.",
+      "summary": "The assigned source exhausted its rate-limit retry budget; Skill-declared recovery is required."
+    }
+  ]
+}

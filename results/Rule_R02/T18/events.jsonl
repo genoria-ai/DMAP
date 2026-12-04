@@ -1,0 +1,4 @@
+{"event": "workflow_start", "elapsed_seconds": 0.00074188900180161, "goal": "artifact_repair", "method": null}
+{"event": "constraint_violation", "elapsed_seconds": 0.0010971770097967237, "code": "MISSING_FRAGMENT", "detail": "Ordered reference records differ", "rule": "explicit_reference_fields"}
+{"event": "constraint_violation", "elapsed_seconds": 0.0011217220162507147, "code": "INSUFFICIENT_VOLUME", "detail": "Selected resource is unapproved or has insufficient current capacity", "rule": "current_source_capacity"}
+{"event": "workflow_end", "elapsed_seconds": 0.0011910860193893313, "execution_status": "artifacts_produced", "reason": null}

@@ -1,0 +1,88 @@
+{
+  "schema_version": "skill_review_integrity.v1",
+  "skill_name": "dnachisel-optimizer",
+  "artifact_boundary": true,
+  "requires_validator": true,
+  "validator": {
+    "selectors": [
+      {
+        "tool_name": "run_command",
+        "command_script": "/home/user/skills/dnachisel-optimizer/scripts/validate_optimization.py",
+        "exclude_sources": ["dbtl"]
+      }
+    ],
+    "accepted_statuses": ["pass", "warn"],
+    "input_argument": "--input",
+    "binds_to_role": "optimization_report"
+  },
+  "profiles": [
+    {
+      "review_type": "optimization_review",
+      "todo_scope": {
+        "workflow": "gene-assembly-workflow",
+        "phase_id": "codon-optimization"
+      },
+      "revision_policy": "latest_canonical_producer_attempt",
+      "snapshot_namespace": "optimization",
+      "snapshot_revision_policy": "latest_canonical_optimizer_attempt",
+      "revision_missing_code": "latest_optimization_artifact_revision",
+      "validation_missing_code": "latest_optimization_validation",
+      "active_todo_only": true,
+      "producer": {
+        "selector": {
+          "tool_name": "run_command",
+          "command_script": "/home/user/skills/dnachisel-optimizer/scripts/codon_optimize.py",
+          "exclude_sources": ["dbtl"]
+        },
+        "accepted_output_statuses": ["success", "pass", "warn"],
+        "required_artifacts": []
+      },
+      "evidence_roles": [
+        {
+          "role": "optimized_sequence",
+          "required_count": 1,
+          "schema_version": "optimized_sequence_fasta.v1",
+          "required_fields": ["path", "sha256", "sequence_sha256"],
+          "match_fields": ["sequence_sha256"]
+        },
+        {
+          "role": "optimization_report",
+          "required_count": 1,
+          "schema_version": "dnachisel_optimization.v2",
+          "required_fields": ["path", "sha256", "sequence_sha256"],
+          "match_fields": ["sequence_sha256"]
+        }
+      ],
+      "authority_binding": {
+        "provider": "approved_sequence_identity",
+        "snapshot_aliases": {
+          "authority_binding": "approved_identity_binding",
+          "receipt_backed_authority": "receipt_backed_sequence_identity"
+        },
+        "required_authority_fields": [
+          "approved_identity_path",
+          "approved_identity_sha256",
+          "approval_receipt_path",
+          "receipt_schema_version",
+          "selected_sequence_sha256"
+        ],
+        "binding_path": "identity_binding",
+        "binding_schema_version": "dnachisel.identity_binding.v1",
+        "comparisons": [
+          {
+            "binding_field": "identity_artifact_sha256",
+            "authority_field": "approved_identity_sha256",
+            "snapshot_key": "identity_artifact_sha_matches_approval"
+          },
+          {
+            "binding_field": "selected_sequence_sha256",
+            "authority_field": "selected_sequence_sha256",
+            "snapshot_key": "selected_sequence_sha_matches_approval"
+          }
+        ],
+        "missing_receipt_code": "approved_sequence_identity_receipt",
+        "missing_binding_code": "approved_identity_binding"
+      }
+    }
+  ]
+}

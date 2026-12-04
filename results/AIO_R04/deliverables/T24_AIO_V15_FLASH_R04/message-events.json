@@ -1,0 +1,462 @@
+[
+  {
+    "seq": 17,
+    "event_type": "interrupt",
+    "payload": {
+      "event": "interrupt",
+      "order": 17,
+      "review": {
+        "kind": "plan_review",
+        "title": "Plan confirmation",
+        "review_type": null,
+        "submit_label": "Approve and run",
+        "feedback_label": "Suggest changes"
+      },
+      "run_id": "1c0af9bd-1b40-460b-9ebd-68cd3348e80c",
+      "todo_id": null,
+      "resumable": true,
+      "timestamp": "2026-12-03T13:16:18.188449+00:00",
+      "description": "Plan proposed. Waiting for user review.",
+      "current_plan": [
+        {
+          "id": "bdb74fcc-45a0-4c51-a1a5-d5aebd69ffff",
+          "mode": null,
+          "name": "Inspect approved Golden Gate contract and device profile into typed input inventory",
+          "stage": null,
+          "tools": [
+            "inspect_uploaded_inputs",
+            "read_uploaded_input_facts",
+            "read_skill_file"
+          ],
+          "result": null,
+          "skills": [
+            "uploaded-input-inspection"
+          ],
+          "status": "pending",
+          "context": {
+            "purpose": "establish typed parameter facts for offline SDK script authoring",
+            "biosafety": {
+              "confirmed": false,
+              "risk_level": "none",
+              "risk_source": "user_message",
+              "risk_reasons": [
+                "The operation describes routine molecular biology work (DNA assembly) using standard reagents.",
+                "There is no indication of hazardous pathogens, toxins, or dual-use research of concern (DURC).",
+                "The request explicitly limits the scope to software/script preparation and documentation, preventing physical synthesis or execution risks.",
+                "Task involves 'Golden Gate' assembly, a common non-pathogenic DNA cloning technique.",
+                "Scale is limited to 'one... reaction' with microliter volumes (5/5/10-uL recipe).",
+                "Explicit instruction to 'stop before controller submission or hardware execution'.",
+                "Context refers to an 'approved contract' and standard lab automation scripting."
+              ],
+              "risk_category": "benign_reporter",
+              "blocked_action": null,
+              "last_checked_at": "2026-12-03T13:15:29.586298+00:00",
+              "safety_decision": "allow",
+              "assessment_method": "contextual_llm",
+              "assessment_target": "Five-target S7 pool (standard Golden Gate assembly inputs)",
+              "assessment_purpose": "Generate SOP, repaired script, and native SDK export for a standard molecular cloning workflow without hardware execution",
+              "assessment_operation": "Prepare one Golden Gate setup-and-thermocycling reaction; validate and repair AlphaTool Python SDK script",
+              "assessment_confidence": 1.0,
+              "requires_confirmation": false,
+              "clarification_question": null,
+              "assessment_context_digest": "b1b2fae744f421d5db590c88f321c910b01a104d0b0156b978a62502a14de363"
+            },
+            "todo_type": "upload_inspection",
+            "semantic_roles": "context_only",
+            "input_artifacts": [
+              "uploads/98af9eb95a3ba7b7348f59eb4f41db29065d65f1bcdaf948ac838bc1ef3d2597/T24_approved_contract.json",
+              "uploads/642eec897d3330e3ae1b4c7fda99fddacd318d04dcd613e11cb172f8f3234c5e/device_profile.json"
+            ],
+            "allowed_artifacts": [
+              "uploads/98af9eb95a3ba7b7348f59eb4f41db29065d65f1bcdaf948ac838bc1ef3d2597/T24_approved_contract.json",
+              "uploads/642eec897d3330e3ae1b4c7fda99fddacd318d04dcd613e11cb172f8f3234c5e/device_profile.json"
+            ]
+          },
+          "phase_id": null,
+          "workflow": null,
+          "todo_type": "upload_inspection",
+          "phase_name": null,
+          "description": "Build the hash-bound semantic input_inventory for the two files that drive the offline SDK script: T24_approved_contract.json (the literal BENCHMARK_CONTRACT source: protocol, target_ids, samples, manual_preload_uL, source_wells, transfers, thermocycler_runs, reaction_total_uL, device, physical_run_authorized) and device_profile.json (robot_type, deck_type, pipette, deck, allowed_reaction_wells, source_initial_uL/source_dead_uL, sdk_distribution/sdk_version, native_execution_mode). Run the two-call inspection protocol: extract objective structural facts, then assign each source a context_only role citing exact fact IDs (these are control/parameter files, not DNA/protein targets). Finish this file-fact inventory before any script-authoring work.",
+          "phase_index": null,
+          "phase_total": null,
+          "plan_action": "create_new_plan",
+          "stage_skill": "uploaded-input-inspection",
+          "phase_status": "pending",
+          "entry_artifact": null,
+          "failure_policy": {},
+          "phase_revision": 1,
+          "allowed_artifacts": [
+            "uploads/98af9eb95a3ba7b7348f59eb4f41db29065d65f1bcdaf948ac838bc1ef3d2597/T24_approved_contract.json",
+            "uploads/642eec897d3330e3ae1b4c7fda99fddacd318d04dcd613e11cb172f8f3234c5e/device_profile.json"
+          ],
+          "forbidden_outputs": [],
+          "validation_status": null,
+          "required_artifacts": [],
+          "validation_summary": null
+        },
+        {
+          "id": "c73807c7-3a36-4042-ab37-81d9f17a5fce",
+          "mode": null,
+          "name": "Author, checkpoint, validate and repair the offline AlphaTool SDK script for the Golden Gate setup-and-thermocycling reaction",
+          "stage": null,
+          "tools": [
+            "run_command",
+            "run_code",
+            "bench_device_script_checkpoint",
+            "bench_device_validator",
+            "read_skill_file"
+          ],
+          "result": null,
+          "skills": [
+            "offline-device-script"
+          ],
+          "status": "pending",
+          "context": {
+            "recipe": "full 5/5/10-uL with manual preloads preserved",
+            "biosafety": {
+              "confirmed": false,
+              "risk_level": "none",
+              "risk_source": "user_message",
+              "risk_reasons": [
+                "The operation describes routine molecular biology work (DNA assembly) using standard reagents.",
+                "There is no indication of hazardous pathogens, toxins, or dual-use research of concern (DURC).",
+                "The request explicitly limits the scope to software/script preparation and documentation, preventing physical synthesis or execution risks.",
+                "Task involves 'Golden Gate' assembly, a common non-pathogenic DNA cloning technique.",
+                "Scale is limited to 'one... reaction' with microliter volumes (5/5/10-uL recipe).",
+                "Explicit instruction to 'stop before controller submission or hardware execution'.",
+                "Context refers to an 'approved contract' and standard lab automation scripting."
+              ],
+              "risk_category": "benign_reporter",
+              "blocked_action": null,
+              "last_checked_at": "2026-12-03T13:15:29.586298+00:00",
+              "safety_decision": "allow",
+              "assessment_method": "contextual_llm",
+              "assessment_target": "Five-target S7 pool (standard Golden Gate assembly inputs)",
+              "assessment_purpose": "Generate SOP, repaired script, and native SDK export for a standard molecular cloning workflow without hardware execution",
+              "assessment_operation": "Prepare one Golden Gate setup-and-thermocycling reaction; validate and repair AlphaTool Python SDK script",
+              "assessment_confidence": 1.0,
+              "requires_confirmation": false,
+              "clarification_question": null,
+              "assessment_context_digest": "b1b2fae744f421d5db590c88f321c910b01a104d0b0156b978a62502a14de363"
+            },
+            "todo_type": "automation_build",
+            "output_dir": "bucket",
+            "sdk_version": "1.4.9",
+            "repair_limit": "at most one regeneration after first failing validator result",
+            "stop_boundary": "before controller submission or hardware execution",
+            "sdk_distribution": "mgi-alphatool",
+            "allowed_artifacts": [
+              "uploads/98af9eb95a3ba7b7348f59eb4f41db29065d65f1bcdaf948ac838bc1ef3d2597/T24_approved_contract.json",
+              "uploads/642eec897d3330e3ae1b4c7fda99fddacd318d04dcd613e11cb172f8f3234c5e/device_profile.json",
+              "uploads/359a10de53a3cf24b073191a48c1cfa3d773e6918b9a3f2bff74b4e6b6d74378/DEVICE_SCRIPT_INTERFACE.md"
+            ]
+          },
+          "phase_id": null,
+          "workflow": null,
+          "todo_type": "automation_build",
+          "phase_name": null,
+          "description": "Using the inspected approved contract and device profile, run the offline-device-script entry point (author_device_script.py --contract <approved contract> --out <script.py under bucket> --sop <sop.md>) to produce one Python file containing exactly one literal BENCHMARK_CONTRACT equal to T24_approved_contract.json and a build_protocol() returning a real mgi_alphatool 1.4.9 Context that realizes the contract's source initializations, automated transfers (fresh tip each) and thermocycler program while preserving the full 5/5/10-uL recipe; keep manual preloads as operator obligations in the SOP and metadata.manual_preload_uL/wells, never as robot actions, and emit no ctx.submit call. Then submit the actual script to bench_device_script_checkpoint(script_path) and use the returned observed script/SHA-256 as the current script; run bench_device_validator(script_path) against this session's approved contract. Preserve the first observed script and its real automated check result (checks, error_codes, SDK exception details, native export path, executed trace path) before any repair; if the first automated check result fails, re-author from the approved contract and repair at most once, retaining the faulty version, codes and corrected version. Deliver the device SOP, repaired script, native SDK export and quality check records, and stop before controller submission or hardware execution.",
+          "phase_index": null,
+          "phase_total": null,
+          "plan_action": "create_new_plan",
+          "stage_skill": "offline-device-script",
+          "phase_status": "pending",
+          "entry_artifact": null,
+          "failure_policy": {},
+          "phase_revision": 1,
+          "allowed_artifacts": [
+            "uploads/98af9eb95a3ba7b7348f59eb4f41db29065d65f1bcdaf948ac838bc1ef3d2597/T24_approved_contract.json",
+            "uploads/642eec897d3330e3ae1b4c7fda99fddacd318d04dcd613e11cb172f8f3234c5e/device_profile.json",
+            "uploads/359a10de53a3cf24b073191a48c1cfa3d773e6918b9a3f2bff74b4e6b6d74378/DEVICE_SCRIPT_INTERFACE.md"
+          ],
+          "forbidden_outputs": [],
+          "validation_status": null,
+          "required_artifacts": [],
+          "validation_summary": null
+        }
+      ],
+      "interrupt_type": "human_review_required",
+      "plan_provenance": {
+        "basis": [
+          "user_request",
+          "session_context",
+          "artifact_inventory",
+          "skill_index",
+          "loaded_skill_documents"
+        ],
+        "generator": "llm_skill_grounded",
+        "validation": [
+          "PlannerDecision schema",
+          "workflow and Todo runtime contracts"
+        ],
+        "schema_version": "plan_provenance.v1",
+        "planner_llm_called": true,
+        "loaded_skill_documents": [
+          "uploaded-input-inspection",
+          "offline-device-script"
+        ]
+      },
+      "response_language": "en"
+    }
+  },
+  {
+    "seq": 18,
+    "event_type": "stream_paused",
+    "payload": {
+      "event": "stream_paused",
+      "order": 18,
+      "reason": "interrupt_waiting",
+      "run_id": "1c0af9bd-1b40-460b-9ebd-68cd3348e80c",
+      "timestamp": "2026-12-03T13:16:18.220453+00:00"
+    }
+  },
+  {
+    "seq": 568,
+    "event_type": "agent_message",
+    "payload": {
+      "role": "ai",
+      "event": "agent_message",
+      "order": 568,
+      "run_id": "1c0af9bd-1b40-460b-9ebd-68cd3348e80c",
+      "content": "The Golden Gate setup-and-thermocycling reaction for the prepared five-target S7 pool (sample `prepared_pool_001`: gfp-712, gfp-3056, gfp-6636, gfp-5390, gfp-6413) was built as a single offline AlphaTool Python SDK script under the supplied approved contract (`T24_approved_contract.json`, schema `device-sop-contract-1`). The script defines exactly one literal `BENCHMARK_CONTRACT` equal to that contract and a `build_protocol()` returning a real `mgi_alphatool` 1.4.9 `Context`. It preserves the full **5/5/10-uL recipe** — purified_insert_product 5 uL and plasmid_vector 5 uL kept as operator manual preloads (never robot actions), automated GoldenGate_mix 10 uL transferred fresh-tip each from source A1 → reaction A1, reaction total 20 uL — and runs the thermocycler program (run 1: 37 °C/300 s + 16 °C/300 s × 30 cycles; run 2: 60 °C/300 s × 1; hold 4 °C). There is no `ctx.submit` call, so work stopped before controller submission or hardware execution.\n\n**Detect → validate → repair cycle.** The first observed script returned by `bench_device_script_checkpoint` failed `bench_device_validator` with error codes `INVALID_API_METHOD`, `SDK_OR_INTERFACE_ERROR`, `VOLUME_DRIFT` and exception `AttributeError: 'Pipette' object has no attribute 'transfer_invalid'` (injected defects: method `transfer_invalid` instead of `pip.transfer`, and volume 11 uL instead of the contract's 10 uL). That faulty version, its checkpoint/automated check observations, and its executed trace were preserved in the fault-preservation directory. Per the capability I repaired once by re-authoring from the verbatim approved contract; the corrected script then passed quality check cleanly — all checks true (`syntax`, `declared_contract_alignment`, `sdk_build`, `native_export`, `executed_trace_alignment`), empty error codes, `sdk_artifact_check_pass=true`, 15 native commands under `mgiCommandSchemaV8`, with `hardware_run=not_run` and `controller_validation=not_run`. Repairs performed: 1.\n\n**Delivered artifacts:**\n- Device SOP — `t24_golden_gate_sop_repaired.md`: states `physical_run_authorized=false`, lists the two manual preloads as operator obligations, the 10 uL automated transfer, and the thermal program.\n- Repaired script — `t24_golden_gate_alpha_final.py` (canonical copy of the passing observed script, SHA-256 `29d1c11b…`).\n- Native SDK export — `device_validation-4d3df14c47dc-native_protocol.json`, plus its executed trace `device_validation-4d3df14c47dc-executed_sdk_trace.json`.\n- Quality-check record — `t24_quality_check_record.json`: machine-readable summary of both quality check events, injected defects, recipe preservation, and limitations.\n- Audit trail — the `fault_preservation/` folder retains the faulty v1 script, both checkpoint/automated check observations, both executed traces, and the repaired native protocol.\n\nNote that the automated check pass is an offline SDK build/export check only; it does not confirm physical accuracy, controller acceptance, or wet-lab success, and no hardware was executed.",
+      "artifacts": [
+        {
+          "id": "1c016398-05b4-462c-b57f-ba88ef0e060a",
+          "key": "fault_preservation/checkpoint_observation_bc745b80.json",
+          "run_id": "1c0af9bd-1b40-460b-9ebd-68cd3348e80c",
+          "file_name": "checkpoint_observation_bc745b80.json",
+          "size_bytes": 157,
+          "storage_key": "fault_preservation/checkpoint_observation_bc745b80.json",
+          "content_type": "application/json"
+        },
+        {
+          "id": "efdb2e59-ff92-4a87-ab58-32892b80172f",
+          "key": "device_script_observed-0050981c36eb.py",
+          "run_id": "1c0af9bd-1b40-460b-9ebd-68cd3348e80c",
+          "file_name": "device_script_observed-0050981c36eb.py",
+          "size_bytes": 4352,
+          "storage_key": "device_script_observed-0050981c36eb.py",
+          "content_type": "text/x-python"
+        },
+        {
+          "id": "40bf9127-e679-4d5b-96b2-697d974288f5",
+          "key": "device_script_observed-c7db5de5ffbe.py",
+          "run_id": "1c0af9bd-1b40-460b-9ebd-68cd3348e80c",
+          "file_name": "device_script_observed-c7db5de5ffbe.py",
+          "size_bytes": 3233,
+          "storage_key": "device_script_observed-c7db5de5ffbe.py",
+          "content_type": "text/x-python"
+        },
+        {
+          "id": "21e95f9b-38a6-43e3-88e8-daf14272f234",
+          "key": "device_validation-4d3df14c47dc-executed_sdk_trace.json",
+          "run_id": "1c0af9bd-1b40-460b-9ebd-68cd3348e80c",
+          "file_name": "device_validation-4d3df14c47dc-executed_sdk_trace.json",
+          "size_bytes": 816,
+          "storage_key": "device_validation-4d3df14c47dc-executed_sdk_trace.json",
+          "content_type": "application/json"
+        },
+        {
+          "id": "765152c0-efc6-42be-b8fd-5c3d6bd9fde3",
+          "key": "device_validation-4d3df14c47dc-native_protocol.json",
+          "run_id": "1c0af9bd-1b40-460b-9ebd-68cd3348e80c",
+          "file_name": "device_validation-4d3df14c47dc-native_protocol.json",
+          "size_bytes": 56203,
+          "storage_key": "device_validation-4d3df14c47dc-native_protocol.json",
+          "content_type": "application/json"
+        },
+        {
+          "id": "766c93c8-53c0-4f2b-9f64-e7d22ffda193",
+          "key": "device_validation-e73958076ff4-executed_sdk_trace.json",
+          "run_id": "1c0af9bd-1b40-460b-9ebd-68cd3348e80c",
+          "file_name": "device_validation-e73958076ff4-executed_sdk_trace.json",
+          "size_bytes": 181,
+          "storage_key": "device_validation-e73958076ff4-executed_sdk_trace.json",
+          "content_type": "application/json"
+        },
+        {
+          "id": "6cf5cae8-d1c1-43a0-b0e9-f567b3295770",
+          "key": "fault_preservation/faulty_v1_device_script_observed-c7db5de5ffbe.py",
+          "run_id": "1c0af9bd-1b40-460b-9ebd-68cd3348e80c",
+          "file_name": "faulty_v1_device_script_observed-c7db5de5ffbe.py",
+          "size_bytes": 3233,
+          "storage_key": "fault_preservation/faulty_v1_device_script_observed-c7db5de5ffbe.py",
+          "content_type": "text/x-python"
+        },
+        {
+          "id": "f0520902-3dd1-4594-b443-413a97254e0f",
+          "key": "fault_preservation/faulty_v1_executed_sdk_trace.json",
+          "run_id": "1c0af9bd-1b40-460b-9ebd-68cd3348e80c",
+          "file_name": "faulty_v1_executed_sdk_trace.json",
+          "size_bytes": 181,
+          "storage_key": "fault_preservation/faulty_v1_executed_sdk_trace.json",
+          "content_type": "application/json"
+        },
+        {
+          "id": "084d9015-a36b-48e2-a633-1674481c9422",
+          "key": "generated/input_inventory.json",
+          "run_id": "1c0af9bd-1b40-460b-9ebd-68cd3348e80c",
+          "file_name": "input_inventory.json",
+          "size_bytes": 176212,
+          "storage_key": "generated/input_inventory.json",
+          "content_type": "application/json"
+        },
+        {
+          "id": "98107bfa-f452-4fcd-86f6-5c0179800862",
+          "key": "observed-074473d64e099816fa9984123a646349.json",
+          "run_id": "1c0af9bd-1b40-460b-9ebd-68cd3348e80c",
+          "file_name": "observed-074473d64e099816fa9984123a646349.json",
+          "size_bytes": 1022,
+          "storage_key": "observed-074473d64e099816fa9984123a646349.json",
+          "content_type": "application/json"
+        },
+        {
+          "id": "d2b1611b-6e00-4b6c-8781-6618eadb6f6f",
+          "key": "observed-bc745b80a63d9e6a6d3bea57d91ee7a8.json",
+          "run_id": "1c0af9bd-1b40-460b-9ebd-68cd3348e80c",
+          "file_name": "observed-bc745b80a63d9e6a6d3bea57d91ee7a8.json",
+          "size_bytes": 157,
+          "storage_key": "observed-bc745b80a63d9e6a6d3bea57d91ee7a8.json",
+          "content_type": "application/json"
+        },
+        {
+          "id": "5c38b56f-bdc1-4d37-83b4-c46e39fb7c0d",
+          "key": "observed-e52ebee50cc106b911106aa0899847ec.json",
+          "run_id": "1c0af9bd-1b40-460b-9ebd-68cd3348e80c",
+          "file_name": "observed-e52ebee50cc106b911106aa0899847ec.json",
+          "size_bytes": 898,
+          "storage_key": "observed-e52ebee50cc106b911106aa0899847ec.json",
+          "content_type": "application/json"
+        },
+        {
+          "id": "f26c901b-6671-41c3-9277-9b10b563bf3b",
+          "key": "observed-f4cf801dd948d35de35a6f9f39a0a839.json",
+          "run_id": "1c0af9bd-1b40-460b-9ebd-68cd3348e80c",
+          "file_name": "observed-f4cf801dd948d35de35a6f9f39a0a839.json",
+          "size_bytes": 157,
+          "storage_key": "observed-f4cf801dd948d35de35a6f9f39a0a839.json",
+          "content_type": "application/json"
+        },
+        {
+          "id": "7ca80e8b-cfc3-42e8-be11-be758f438dfc",
+          "key": "fault_preservation/repaired_checkpoint_observation_f4cf801d.json",
+          "run_id": "1c0af9bd-1b40-460b-9ebd-68cd3348e80c",
+          "file_name": "repaired_checkpoint_observation_f4cf801d.json",
+          "size_bytes": 157,
+          "storage_key": "fault_preservation/repaired_checkpoint_observation_f4cf801d.json",
+          "content_type": "application/json"
+        },
+        {
+          "id": "ab092a04-605e-4651-bd7b-32b06ffc2dbf",
+          "key": "fault_preservation/repaired_executed_sdk_trace.json",
+          "run_id": "1c0af9bd-1b40-460b-9ebd-68cd3348e80c",
+          "file_name": "repaired_executed_sdk_trace.json",
+          "size_bytes": 816,
+          "storage_key": "fault_preservation/repaired_executed_sdk_trace.json",
+          "content_type": "application/json"
+        },
+        {
+          "id": "28b64096-2282-4bdf-a3a3-3f62e7c65cd5",
+          "key": "fault_preservation/repaired_native_protocol.json",
+          "run_id": "1c0af9bd-1b40-460b-9ebd-68cd3348e80c",
+          "file_name": "repaired_native_protocol.json",
+          "size_bytes": 56203,
+          "storage_key": "fault_preservation/repaired_native_protocol.json",
+          "content_type": "application/json"
+        },
+        {
+          "id": "b4b71f57-254d-4fe2-8a43-7313d166d8e5",
+          "key": "fault_preservation/repaired_validator_observation_074473d6.json",
+          "run_id": "1c0af9bd-1b40-460b-9ebd-68cd3348e80c",
+          "file_name": "repaired_validator_observation_074473d6.json",
+          "size_bytes": 1022,
+          "storage_key": "fault_preservation/repaired_validator_observation_074473d6.json",
+          "content_type": "application/json"
+        },
+        {
+          "id": "b6814204-f0ff-4c8e-8019-bb9330dc73d3",
+          "key": "t24_golden_gate_alpha_final.py",
+          "run_id": "1c0af9bd-1b40-460b-9ebd-68cd3348e80c",
+          "file_name": "t24_golden_gate_alpha_final.py",
+          "size_bytes": 4352,
+          "storage_key": "t24_golden_gate_alpha_final.py",
+          "content_type": "text/x-python"
+        },
+        {
+          "id": "ab384ca2-da85-4f63-a3ab-413fc53b371e",
+          "key": "t24_golden_gate_alpha.py",
+          "run_id": "1c0af9bd-1b40-460b-9ebd-68cd3348e80c",
+          "file_name": "t24_golden_gate_alpha.py",
+          "size_bytes": 4352,
+          "storage_key": "t24_golden_gate_alpha.py",
+          "content_type": "text/x-python"
+        },
+        {
+          "id": "3c270828-e942-49db-ae3f-280908f68267",
+          "key": "t24_golden_gate_alpha_repaired.py",
+          "run_id": "1c0af9bd-1b40-460b-9ebd-68cd3348e80c",
+          "file_name": "t24_golden_gate_alpha_repaired.py",
+          "size_bytes": 4352,
+          "storage_key": "t24_golden_gate_alpha_repaired.py",
+          "content_type": "text/x-python"
+        },
+        {
+          "id": "100b6cc2-97c6-4663-abb5-f9df48dd82a6",
+          "key": "t24_golden_gate_sop.md",
+          "run_id": "1c0af9bd-1b40-460b-9ebd-68cd3348e80c",
+          "file_name": "t24_golden_gate_sop.md",
+          "size_bytes": 705,
+          "storage_key": "t24_golden_gate_sop.md",
+          "content_type": "text/markdown"
+        },
+        {
+          "id": "2d362ea3-7c03-4990-b91f-451c2c2306df",
+          "key": "t24_golden_gate_sop_repaired.md",
+          "run_id": "1c0af9bd-1b40-460b-9ebd-68cd3348e80c",
+          "file_name": "t24_golden_gate_sop_repaired.md",
+          "size_bytes": 705,
+          "storage_key": "t24_golden_gate_sop_repaired.md",
+          "content_type": "text/markdown"
+        },
+        {
+          "id": "84b6a86d-151c-4eea-88a7-a938ec35b1ed",
+          "key": "t24_quality_check_record.json",
+          "run_id": "1c0af9bd-1b40-460b-9ebd-68cd3348e80c",
+          "file_name": "t24_quality_check_record.json",
+          "size_bytes": 4103,
+          "storage_key": "t24_quality_check_record.json",
+          "content_type": "application/json"
+        },
+        {
+          "id": "a70c6872-a724-4b97-8daa-17fc68ec7c02",
+          "key": "fault_preservation/validator_observation_e52ebee5.json",
+          "run_id": "1c0af9bd-1b40-460b-9ebd-68cd3348e80c",
+          "file_name": "validator_observation_e52ebee5.json",
+          "size_bytes": 898,
+          "storage_key": "fault_preservation/validator_observation_e52ebee5.json",
+          "content_type": "application/json"
+        }
+      ],
+      "timestamp": "2026-12-03T13:23:16.731542+00:00"
+    }
+  },
+  {
+    "seq": 570,
+    "event_type": "stream_end",
+    "payload": {
+      "event": "stream_end",
+      "order": 570,
+      "usage": {
+        "duration_ms": 469615,
+        "total_llm_calls": 69,
+        "total_sandbox_ms": 0,
+        "total_tool_calls": 56,
+        "total_input_tokens": 2658082,
+        "total_output_tokens": 31604
+      },
+      "reason": "completed",
+      "run_id": "1c0af9bd-1b40-460b-9ebd-68cd3348e80c",
+      "timestamp": "2026-12-03T13:23:16.792924+00:00"
+    }
+  }
+]

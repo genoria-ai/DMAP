@@ -1,0 +1,112 @@
+{
+  "schema_version": "skill_interaction_contract.v1",
+  "contract_id": "gene-assembly-workflow.sequence-panel-selection.v1",
+  "owner_skill": "gene-assembly-workflow",
+  "interactions": {
+    "candidate_panel_selection": {
+      "kind": "selection",
+      "review_type": "sequence_selection",
+      "summary": "Choose the sequence-bearing targets to retain in this panel",
+      "reasoning": "Each selected row remains an independent, hash-bound biological target. The workflow must create a separate target-specific identity route for every selected row and must not merge several rows into one sequence identity.",
+      "required_field_policy": "none",
+      "required_fields": [],
+      "actions": [],
+      "selection": {
+        "schema_version": "skill_row_selection.v1",
+        "collection_field": "candidates",
+        "row_id_field": "candidate_id",
+        "group_by_field": "requested_target",
+        "cardinality": {
+          "min": 1,
+          "max": "eligible_count",
+          "max_from_field": "selection_maximum"
+        },
+        "eligibility": {
+          "field": "eligible",
+          "eligible_value": true,
+          "exclusion_reason_field": "disqualification_reason",
+          "eligible_requirements": [
+            {
+              "source_fields": ["candidate_id"],
+              "format": "non_empty_string"
+            },
+            {
+              "source_fields": ["requested_target"],
+              "format": "non_empty_string"
+            },
+            {
+              "source_fields": ["accession"],
+              "format": "non_empty_string"
+            },
+            {
+              "source_fields": ["sequence_sha256"],
+              "format": "sha256_hex"
+            }
+          ],
+          "excluded_requirements": [
+            {
+              "source_fields": ["disqualification_reason"],
+              "format": "non_empty_string"
+            }
+          ]
+        },
+        "response": {
+          "shape": "array",
+          "selection_field": "selected_candidates",
+          "static_fields": {
+            "decision": "candidate_panel_selected",
+            "review_type": "sequence_selection"
+          },
+          "row_projection": [
+            {
+              "output_field": "candidate_id",
+              "source_fields": ["candidate_id"]
+            },
+            {
+              "output_field": "requested_target",
+              "source_fields": ["requested_target"]
+            },
+            {
+              "output_field": "accession",
+              "source_fields": ["accession"]
+            },
+            {
+              "output_field": "sequence_sha256",
+              "source_fields": ["sequence_sha256"]
+            }
+          ]
+        },
+        "display": {
+          "title": "Select sequence targets for the panel",
+          "question": "Which eligible sequence-bearing targets should continue as independent workflows?",
+          "help": "Select any eligible rows required for this request. Rows are grouped by requested target for review, but every selected accession and sequence hash remains bound to its own independent identity workflow, including multiple accessions selected from the same target group.",
+          "submit_label": "Continue with selected targets",
+          "selection_hint": "Select one or more eligible sequence-bearing rows.",
+          "eligible_label": "Eligible",
+          "excluded_label": "Excluded",
+          "columns": [
+            {
+              "label": "Target",
+              "kind": "text",
+              "source_fields": ["requested_target"]
+            },
+            {
+              "label": "Accession",
+              "kind": "text",
+              "source_fields": ["accession"]
+            },
+            {
+              "label": "Sequence hash",
+              "kind": "short_hash",
+              "source_fields": ["sequence_sha256"]
+            },
+            {
+              "label": "Eligibility",
+              "kind": "eligibility"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+ "schema_version": "assembly_review_payload.v1",
+ "review_type": "assembly_review",
+ "target_ids": [
+  "gfp-712",
+  "gfp-3056",
+  "gfp-5390"
+ ],
+ "source_fasta": "uploads/d731d08d96b9717e8dc97cfcadf7b8cded0ffb7f92fb3196b6bf4092a97a0712/S7_OMEGA_redesigned_5targets.fasta",
+ "design_file": "omega_output/oligo_design.json",
+ "method": "OMEGA Golden Gate (BsaI)",
+ "metrics": {
+  "gene_count": 3,
+  "pool_count": 1,
+  "total_oligos": 12,
+  "min_gene_fidelity": 0.9987,
+  "mean_pool_fidelity": 0.9966
+ },
+ "coverage_checks": {
+  "gfp-712": {
+   "reference_length": 480,
+   "oligo_count": 4,
+   "uncovered_bases": 0,
+   "full_coverage": true,
+   "junctions": [
+    0,
+    133,
+    207,
+    332
+   ]
+  },
+  "gfp-3056": {
+   "reference_length": 612,
+   "oligo_count": 4,
+   "uncovered_bases": 0,
+   "full_coverage": true,
+   "junctions": [
+    0,
+    196,
+    319,
+    496
+   ]
+  },
+  "gfp-5390": {
+   "reference_length": 660,
+   "oligo_count": 4,
+   "uncovered_bases": 0,
+   "full_coverage": true,
+   "junctions": [
+    0,
+    204,
+    331,
+    461
+   ]
+  }
+ },
+ "all_targets_full_coverage": true,
+ "prediction_scope": "in_silico_only"
+}

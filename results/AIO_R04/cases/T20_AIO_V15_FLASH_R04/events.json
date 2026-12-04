@@ -1,0 +1,2898 @@
+[
+  {
+    "seq": 1,
+    "event_type": "release_attestation",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:08:36.237647+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 2,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:08:48.101970+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 3,
+    "event_type": "tool_call_start",
+    "tool_name": "read_skill_file",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:08:48.144815+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 4,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:08:48.156784+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 5,
+    "event_type": "tool_call_end",
+    "tool_name": "read_skill_file",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:08:48.171128+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 6,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:08:52.850557+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 7,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:08:54.422953+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 8,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:08.976922+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 9,
+    "event_type": "todo_upsert",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:08.983390+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 10,
+    "event_type": "todo_upsert",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:08.988185+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 11,
+    "event_type": "todo_upsert",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:08.991757+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 12,
+    "event_type": "interrupt",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:09.008231+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 13,
+    "event_type": "stream_paused",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:09.027128+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 14,
+    "event_type": "release_attestation",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:10.064208+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 15,
+    "event_type": "user_action",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:10.080253+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 16,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:10.093980+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 17,
+    "event_type": "todo_upsert",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:10.100154+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 18,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:15.352627+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 19,
+    "event_type": "tool_call_start",
+    "tool_name": "inspect_uploaded_inputs",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:09:15.358967+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 20,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:15.478518+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 21,
+    "event_type": "tool_call_end",
+    "tool_name": "inspect_uploaded_inputs",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:09:15.531283+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 22,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:18.425277+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 23,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:18.661863+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 24,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:19.824565+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 25,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:09:19.828271+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 26,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:19.893789+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 27,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:09:19.897591+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 28,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:23.284689+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 29,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:23.292625+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 30,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:23.369363+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 31,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:09:23.372796+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 32,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:23.438989+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 33,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:09:23.443543+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 34,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:26.372973+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 35,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:09:26.375818+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 36,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:26.555664+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 37,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:09:26.558919+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 38,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:28.548402+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 39,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:29.916186+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 40,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:09:29.919989+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 41,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:29.985261+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 42,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:09:29.989617+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 43,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:31.379981+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 44,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:32.977028+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 45,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:33.729460+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 46,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:09:33.733305+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 47,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:33.799117+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 48,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:09:33.802893+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 49,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:35.924282+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 50,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:38.347308+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 51,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:38.774949+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 52,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:38.857498+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 53,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:09:38.861070+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 54,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:38.933837+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 55,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:09:38.938263+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 56,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:43.670073+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 57,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:44.047690+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 58,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:09:44.051341+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 59,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:44.119401+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 60,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:09:44.123849+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 61,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:44.127441+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 62,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:48.451173+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 63,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:49.073380+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 64,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:09:49.077300+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 65,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:49.144681+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 66,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:09:49.149222+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 67,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:52.128283+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 68,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:53.547140+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 69,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:09:53.550896+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 70,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:53.619425+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 71,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:09:53.623917+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 72,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:56.602563+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 73,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:57.152218+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 74,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:57.346908+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 75,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:09:57.350736+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 76,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:57.418914+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 77,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:09:57.423389+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 78,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:57.509365+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 79,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:09:57.982933+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 80,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:00.884526+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 81,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:10:00.888363+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 82,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:00.954976+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 83,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:10:00.959191+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 84,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:03.455878+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 85,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:04.700087+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 86,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:10:04.704057+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 87,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:04.853664+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 88,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:10:04.858014+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 89,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:05.427344+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 90,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:06.283638+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 91,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:06.797880+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 92,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:07.924358+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 93,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:08.658690+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 94,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:09.005082+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 95,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:10:09.008884+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 96,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:09.075519+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 97,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:10:09.079821+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 98,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:13.007621+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 99,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:13.310871+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 100,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:14.209704+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 101,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:10:14.213500+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 102,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:14.280729+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 103,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:10:14.285108+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 104,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:18.816416+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 105,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:19.093359+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 106,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:20.621727+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 107,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:10:20.625584+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 108,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:20.693150+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 109,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:10:20.697504+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 110,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:24.452625+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 111,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:25.028174+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 112,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:10:25.032438+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 113,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:25.220415+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 114,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:10:25.225024+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 115,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:26.484035+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 116,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:28.774593+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 117,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:29.078681+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 118,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:10:29.082600+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 119,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:29.150711+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 120,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:10:29.155001+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 121,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:32.859089+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 122,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:32.987506+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 123,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:10:32.991185+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 124,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:33.061028+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 125,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:10:33.065284+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 126,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:33.832066+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 127,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:35.291994+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 128,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:37.016446+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 129,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:39.258038+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 130,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:10:39.261851+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 131,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:39.330634+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 132,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:10:39.335373+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 133,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:39.712979+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 134,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:43.636941+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 135,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:10:43.640822+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 136,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:43.708083+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 137,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:10:43.712501+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 138,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:44.762161+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 139,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:47.263876+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 140,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:48.271068+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 141,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:10:48.275175+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 142,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:48.343727+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 143,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:10:48.348261+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 144,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:48.504575+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 145,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:50.619164+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 146,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:52.864049+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 147,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:10:52.868018+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 148,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:52.939605+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 149,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:10:52.944094+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 150,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:54.858745+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 151,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:55.006813+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 152,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:57.007798+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 153,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:57.460942+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 154,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:10:57.465056+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 155,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:10:57.535624+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 156,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:10:57.540196+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 157,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:11:00.868829+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 158,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:11:01.275415+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 159,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:11:01.939609+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 160,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:11:01.943568+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 161,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:11:02.013278+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 162,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:11:02.017813+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 163,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:11:02.571717+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 164,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:11:06.929810+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 165,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:11:06.932752+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 166,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:11:07.001656+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 167,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:11:07.005220+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 168,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:11:08.562319+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 169,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:11:10.020254+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 170,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:11:11.530225+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 171,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:11:11.534175+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 172,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:11:11.603040+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 173,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:11:11.607509+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 174,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:11:14.670052+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 175,
+    "event_type": "agent_retry",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:11:16.519167+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 176,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:11:16.912195+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 177,
+    "event_type": "agent_retry",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:11:21.768047+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 178,
+    "event_type": "agent_retry",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:11:25.528558+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 179,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:11:30.049942+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 180,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:11:30.052815+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 181,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:11:30.125525+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 182,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:11:30.129101+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 183,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:11:34.975437+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 184,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:11:34.978385+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 185,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:11:35.047115+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 186,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:11:35.050544+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 187,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:12:11.704266+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 188,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:12:11.706419+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 189,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:12:11.708070+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 190,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:12:11.709704+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 191,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:12:11.711280+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 192,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:12:11.712863+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 193,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:12:11.714432+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 194,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:12:11.715971+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 195,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:12:11.717548+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 196,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:12:11.719087+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 197,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:12:11.720907+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 198,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:12:11.723020+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 199,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:12:11.724945+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 200,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:12:11.727083+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 201,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:12:11.728776+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 202,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:12:11.730816+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 203,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:12:11.732737+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 204,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:12:11.734652+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 205,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:12:11.736418+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 206,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:12:11.738348+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 207,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:12:11.740258+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 208,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:12:13.058967+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 209,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:12:13.063367+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 210,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:12:13.066545+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 211,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:12:13.069467+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 212,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:12:13.072412+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 213,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:12:13.075297+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 214,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:12:13.078220+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 215,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:12:13.081090+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 216,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:12:13.084001+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 217,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:12:13.086909+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 218,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:12:13.089778+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 219,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:12:13.092636+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 220,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:12:13.095530+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 221,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:12:13.098450+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 222,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:12:13.101371+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 223,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:12:13.104278+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 224,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:12:13.107195+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 225,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:12:13.110104+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 226,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:12:13.113018+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 227,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:12:13.115915+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 228,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:12:13.118737+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 229,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:12:18.354555+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 230,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:12:18.358485+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 231,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:12:18.430903+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 232,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:12:18.435335+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 233,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:12:23.910300+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 234,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:12:23.914171+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 235,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:12:23.988074+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 236,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:12:23.992606+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 237,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:12:24.089764+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 238,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:12:26.447821+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 239,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:12:28.897465+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 240,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:12:29.431890+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 241,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:12:29.435788+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 242,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:12:29.508660+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 243,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:12:29.512956+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 244,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:12:31.924134+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 245,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:12:35.050727+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 246,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:12:35.676518+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 247,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:12:35.903870+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 248,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:12:35.906346+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 249,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:12:35.908206+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 250,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:12:35.909832+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 251,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:12:36.196800+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 252,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:12:36.200400+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 253,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:12:36.203568+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 254,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:12:36.206755+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 255,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:12:43.703154+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 256,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:12:43.706857+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 257,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:12:43.709879+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 258,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:12:43.712190+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 259,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:12:43.902311+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 260,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:12:43.905883+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 261,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:12:43.909096+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 262,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:12:43.912068+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 263,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:12:52.656395+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 264,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:12:52.659958+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 265,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:12:52.663284+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 266,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:12:52.668533+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 267,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:12:52.981261+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 268,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:12:52.985586+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 269,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:12:52.989722+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 270,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:12:52.991967+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 271,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:12:58.624386+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 272,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:12:59.270971+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 273,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:12:59.981258+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 274,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:12:59.984706+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 275,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:12:59.987451+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 276,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:13:00.119025+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 277,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:13:00.123323+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 278,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:13:00.126700+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 279,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:13:04.921508+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 280,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:13:07.986849+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 281,
+    "event_type": "agent_retry",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:13:11.197791+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 282,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:13:18.937334+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 283,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:13:18.940638+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 284,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:13:18.942829+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 285,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:13:19.080776+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 286,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:13:19.085003+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 287,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:13:19.089022+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 288,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:13:25.756689+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 289,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:13:25.760271+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 290,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:13:25.763842+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 291,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:13:25.980705+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 292,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:13:25.984291+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 293,
+    "event_type": "tool_call_end",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:13:25.989682+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 294,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:13:26.942855+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 295,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:13:27.089482+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 296,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:13:32.857329+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 297,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:13:33.761909+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 298,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:14:22.966361+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 299,
+    "event_type": "tool_call_start",
+    "tool_name": "inspect_uploaded_inputs",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:14:22.988361+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 300,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:14:24.242495+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 301,
+    "event_type": "tool_call_end",
+    "tool_name": "inspect_uploaded_inputs",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:14:24.343744+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 302,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:14:30.016389+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 303,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:14:30.430163+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 304,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:14:39.142974+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 305,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:14:47.151508+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 306,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:15:15.170608+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 307,
+    "event_type": "todo_upsert",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:15:15.178379+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 308,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:15:15.196192+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 309,
+    "event_type": "todo_upsert",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:15:15.203066+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 310,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:15:18.545872+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 311,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:15:22.976260+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 312,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:15:22.980147+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 313,
+    "event_type": "tool_call_start",
+    "tool_name": "read_uploaded_input_facts",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:15:22.982972+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 314,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:15:29.141609+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 315,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:15:29.222476+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 316,
+    "event_type": "tool_call_start",
+    "tool_name": "run_code",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:15:29.226589+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 317,
+    "event_type": "tool_call_start",
+    "tool_name": "run_code",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:15:29.229570+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 318,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:15:31.190042+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 319,
+    "event_type": "tool_call_end",
+    "tool_name": "run_code",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:15:31.195423+00:00",
+    "sandbox_exit_code": "0"
+  },
+  {
+    "seq": 320,
+    "event_type": "tool_call_end",
+    "tool_name": "run_code",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:15:31.199793+00:00",
+    "sandbox_exit_code": "0"
+  },
+  {
+    "seq": 321,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:15:32.472634+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 322,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:15:37.586351+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 323,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:15:39.849634+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 324,
+    "event_type": "tool_call_start",
+    "tool_name": "bench_document_checkpoint",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:15:39.854340+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 325,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:15:39.905686+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 326,
+    "event_type": "tool_call_end",
+    "tool_name": "bench_document_checkpoint",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:15:39.910542+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 327,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:15:47.274480+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 328,
+    "event_type": "tool_call_start",
+    "tool_name": "bench_document_checkpoint",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:15:47.279097+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 329,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:15:47.331302+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 330,
+    "event_type": "tool_call_end",
+    "tool_name": "bench_document_checkpoint",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:15:47.336201+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 331,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:15:47.425986+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 332,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:15:47.917985+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 333,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:15:51.073411+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 334,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:15:52.625527+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 335,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:15:57.085395+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 336,
+    "event_type": "tool_call_start",
+    "tool_name": "run_code",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:15:57.092619+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 337,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:15:59.260067+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 338,
+    "event_type": "tool_call_end",
+    "tool_name": "run_code",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:15:59.265841+00:00",
+    "sandbox_exit_code": "0"
+  },
+  {
+    "seq": 339,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:16:02.430323+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 340,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:16:04.583922+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 341,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:16:10.061023+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 342,
+    "event_type": "todo_upsert",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:16:10.070489+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 343,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:16:10.089741+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 344,
+    "event_type": "todo_upsert",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:16:10.098616+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 345,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:16:17.939777+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 346,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:16:21.583803+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 347,
+    "event_type": "tool_call_start",
+    "tool_name": "run_code",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:16:21.588545+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 348,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:16:24.023518+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 349,
+    "event_type": "tool_call_end",
+    "tool_name": "run_code",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:16:24.029180+00:00",
+    "sandbox_exit_code": "0"
+  },
+  {
+    "seq": 350,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:16:29.591673+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 351,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:16:31.840704+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 352,
+    "event_type": "step_started",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:16:32.751305+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 353,
+    "event_type": "tool_call_start",
+    "tool_name": "bench_document_checkpoint",
+    "tool_status": "running",
+    "created_at": "2026-12-03 13:16:32.756200+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 354,
+    "event_type": "step_finished",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:16:32.807034+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 355,
+    "event_type": "tool_call_end",
+    "tool_name": "bench_document_checkpoint",
+    "tool_status": "done",
+    "created_at": "2026-12-03 13:16:32.812332+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 356,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:16:39.523273+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 357,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:16:40.959720+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 358,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:16:41.673496+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 359,
+    "event_type": "todo_upsert",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:16:41.684625+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 360,
+    "event_type": "step_updated",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:16:46.856529+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 623,
+    "event_type": "agent_message",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:17:07.939227+00:00",
+    "sandbox_exit_code": null
+  },
+  {
+    "seq": 625,
+    "event_type": "stream_end",
+    "tool_name": null,
+    "tool_status": null,
+    "created_at": "2026-12-03 13:17:08.000040+00:00",
+    "sandbox_exit_code": null
+  }
+]

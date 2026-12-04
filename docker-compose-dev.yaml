@@ -1,0 +1,32 @@
+services:
+  postgres:
+    image: postgres:15
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${DB_NAME:-db_bioagent}
+      POSTGRES_USER: ${DB_USER:-bioagent}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-bioagent}
+      PGDATA: /var/lib/postgresql/data/pgdata
+    ports:
+      - "${DB_PORT:-5432}:5432"
+    volumes:
+      - ./postgres_data:/var/lib/postgresql/data
+    networks:
+      - bioagent
+
+  redis:
+    image: redis/redis-stack:latest
+    restart: unless-stopped
+    environment:
+      REDIS_ARGS: "--appendonly yes ${REDIS_PASSWORD:+--requirepass $REDIS_PASSWORD}"
+    ports:
+      - "${REDIS_PORT:-6379}:6379"
+      - "${REDIS_INSIGHT_PORT:-8001}:8001"
+    volumes:
+      - ./redis_data:/data
+    networks:
+      - bioagent
+
+networks:
+  bioagent:
+    driver: bridge

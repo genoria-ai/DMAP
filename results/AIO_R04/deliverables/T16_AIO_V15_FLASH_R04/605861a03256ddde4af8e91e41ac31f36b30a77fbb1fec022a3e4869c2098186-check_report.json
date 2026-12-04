@@ -1,0 +1,41 @@
+{
+  "schema_version": "tip_schedule_check_report.v1",
+  "task_id": "T16",
+  "goal": "tip_schedule",
+  "method": "Golden Gate",
+  "tip_mode": "eight_channel",
+  "replicates": 8,
+  "ledger_entries": 24,
+  "sample_id_pattern_source_literal": "target_id plus 1-based padded index",
+  "sample_id_convention_note": "derived: target_id + 1-based zero-padded index applied to rows A-H",
+  "vector": "pET-28a(+) in the manuscript; verify approved lot and concentration before execution",
+  "checks": {
+    "target_coverage_all_five": true,
+    "per_target_replicate_counts": {
+      "gfp-712": 2,
+      "gfp-3056": 2,
+      "gfp-6636": 2,
+      "gfp-5390": 1,
+      "gfp-6413": 1
+    },
+    "replicate_count_eq_8": true,
+    "total_volume_per_reaction_eq_20": true,
+    "eight_channel_capacity_respected": true,
+    "initially_consumed_tip_columns": [],
+    "source_wells_retained_as_not_supplied": true,
+    "unresolved_stock_policy": "retain not_supplied from the reference recipe; do not invent physical stocks",
+    "provenance_limit": "Table S8 lists oligos for four of five S7 targets and cannot by itself reconstruct the complete physical insert pool.",
+    "not_supplied_gaps_flagged": [
+      "actual purified insert stock ID and volume",
+      "vector and mix stock IDs and available volumes",
+      "deck and well map",
+      "device adapter and API profile"
+    ]
+  },
+  "overall_pass": true,
+  "notes": [
+    "No physical stock IDs/volumes invented; retained not_supplied per unresolved_stock_policy.",
+    "Deck/well map and device adapter/API profile remain not_supplied; schedule is planning-only.",
+    "Stop after these two artifacts; no full SOP/device SOP/AlphaTool script generated."
+  ]
+}

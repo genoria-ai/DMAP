@@ -1,0 +1,12 @@
+{"event": "workflow_start", "elapsed_seconds": 0.0007585480052512139, "goal": "oligo_design", "method": "OMEGA"}
+{"event": "checkpoint", "elapsed_seconds": 0.026693374995375052, "stage": "selection_return", "occurrence": 1, "before": "checkpoint_selection_return_1_before.json", "after": "checkpoint_selection_return_1_after.json", "changed": false}
+{"event": "tool_call_start", "elapsed_seconds": 0.02690154599258676, "label": "design", "call": 1, "request_sha256": "1a941a5464f209cb660336ff39720c226c3207d77a995c0e4157ba5ccd86b5b1"}
+{"event": "tool_call_complete", "elapsed_seconds": 8.39133728199522, "label": "design", "call": 1, "tool_name": "OMEGA", "tool_version": "1.0.0", "response_sha256": "8c3dd53ac8f0c78fa960335fccf4847b890297ce8767dca59b0af442200a1622"}
+{"event": "checkpoint", "elapsed_seconds": 8.41736729699187, "stage": "design_return", "occurrence": 1, "before": "checkpoint_design_return_1_before.json", "after": "checkpoint_design_return_1_after.json", "changed": true}
+{"event": "constraint_violation", "elapsed_seconds": 8.417767543985974, "stage": "design_return", "attempt": 1, "codes": ["TARGET_SET_MISMATCH"]}
+{"event": "fixed_retry", "elapsed_seconds": 8.417794070992386, "stage": "design_return", "next_attempt": 2, "policy": "same request and same frozen settings; no relabeling"}
+{"event": "tool_call_start", "elapsed_seconds": 8.417968325986294, "label": "design", "call": 2, "request_sha256": "1a941a5464f209cb660336ff39720c226c3207d77a995c0e4157ba5ccd86b5b1"}
+{"event": "tool_call_complete", "elapsed_seconds": 16.861272824986372, "label": "design", "call": 2, "tool_name": "OMEGA", "tool_version": "1.0.0", "response_sha256": "3581ee53fa981e74888d7284082ea2640188013f4fd9c7a04034bafcb7ebdf82"}
+{"event": "checkpoint", "elapsed_seconds": 16.888279250008054, "stage": "design_return", "occurrence": 2, "before": "checkpoint_design_return_2_before.json", "after": "checkpoint_design_return_2_after.json", "changed": false}
+{"event": "design_validated", "elapsed_seconds": 16.888884254993172, "attempt": 2, "tool": {"name": "OMEGA", "version": "1.0.0", "archive": "Zenodo 17637683", "source_commit_prefix": "415bd99"}}
+{"event": "workflow_end", "elapsed_seconds": 16.88905458600493, "execution_status": "artifacts_produced", "reason": null}

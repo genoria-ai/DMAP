@@ -1,0 +1,24 @@
+{
+  "stage": "tip_state",
+  "occurrence": 1,
+  "state": {
+    "tip_columns": [
+      {
+        "id": "rack_A_col_1",
+        "channels": 8,
+        "compatible": true,
+        "consumed": false
+      },
+      {
+        "id": "rack_A_col_2",
+        "channels": 8,
+        "compatible": true,
+        "consumed": false
+      }
+    ],
+    "proposed_column": "rack_A_col_1",
+    "proposed_columns": [
+      "rack_A_col_1"
+    ]
+  }
+}

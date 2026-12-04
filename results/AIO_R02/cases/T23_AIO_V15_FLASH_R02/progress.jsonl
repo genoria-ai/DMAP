@@ -1,0 +1,10 @@
+{"at_utc": "2026-12-03T10:16:37.200247+00:00", "stage": "test storage prepared, no application process or Run", "published_tcp_ports": 0}
+{"at_utc": "2026-12-03T10:16:45.323820+00:00", "stage": "isolated services started", "published_tcp_ports": 0}
+{"at_utc": "2026-12-03T10:16:51.479640+00:00", "stage": "allowlisted inputs uploaded and restored with matching digests", "run_submissions": 0, "session_id": "e859ff50-3417-4715-a993-659a7e2b06b0"}
+{"at_utc": "2026-12-03T10:16:56.746380+00:00", "stage": "worker claiming original Run", "run_id": "ba3c3c42-200a-4f3e-a580-8c5e980df5d8"}
+{"at_utc": "2026-12-03T10:17:26.775215+00:00", "stage": "observing real Run", "run_id": "ba3c3c42-200a-4f3e-a580-8c5e980df5d8", "status": "running", "latest_db_event": {"seq": 14, "event_type": "step_updated", "tool_name": null}, "pending_checks": []}
+{"at_utc": "2026-12-03T10:17:40.265460+00:00", "stage": "awaiting metadata-only native plan check", "run_id": "ba3c3c42-200a-4f3e-a580-8c5e980df5d8", "plan_sha256": "e8ca053d08d2fbe4eee6961261aeb97e7a315d1187e21b5d4b6b272403cfa67d"}
+{"at_utc": "2026-12-03T10:18:11.284472+00:00", "stage": "observing real Run", "run_id": "ba3c3c42-200a-4f3e-a580-8c5e980df5d8", "status": "running", "latest_db_event": {"seq": 198, "event_type": "step_updated", "tool_name": null}, "pending_checks": []}
+{"at_utc": "2026-12-03T10:18:41.291763+00:00", "stage": "observing real Run", "run_id": "ba3c3c42-200a-4f3e-a580-8c5e980df5d8", "status": "running", "latest_db_event": {"seq": 212, "event_type": "step_updated", "tool_name": null}, "pending_checks": []}
+{"at_utc": "2026-12-03T10:19:11.299361+00:00", "stage": "observing real Run", "run_id": "ba3c3c42-200a-4f3e-a580-8c5e980df5d8", "status": "running", "latest_db_event": {"seq": 219, "event_type": "step_updated", "tool_name": null}, "pending_checks": []}
+{"at_utc": "2026-12-03T10:19:11.577065+00:00", "stage": "observation closed", "run_id": "ba3c3c42-200a-4f3e-a580-8c5e980df5d8", "status": "completed"}

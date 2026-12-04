@@ -1,0 +1,104 @@
+{
+  "task": "T02",
+  "run_id": "f3b412ae-e100-4ffe-9834-ca9eb26f6fa1",
+  "session_id": "67e10452-4d53-421b-abb2-0115130fe924",
+  "db_run": {
+    "status": "failed",
+    "started_at": "2026-12-03 09:56:58.967461+00:00",
+    "ended_at": "2026-12-03 10:08:38.825451+00:00",
+    "error_message": "A required workflow step failed: Build hash-bound inventory of the S4 YFP upload. Build hash-bound inventory of the S4 YFP upload stopped: this round the model only tried to call disallowed tools: analysis run. The tools allowed for this task are: inspect_uploaded_inputs, read capability notes, read_uploaded_input_facts. This error is not auto-, so the task was terminated to avoid repeated execution.",
+    "llm_calls": 59,
+    "tool_calls": 102,
+    "llm_input_tokens": 2360380,
+    "llm_output_tokens": 61856,
+    "duration_ms": 698790,
+    "release_attestation": {
+      "status": "verified",
+      "sandbox": {
+        "profile": "headless-compute-v1",
+        "image_id": "sha256:f5d841096c743b862225c40667e23147ee1585736a437a582e3aa1d7d237fd17",
+        "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+        "source_sha256": "sha256:4137d2f147a178625fb21ffc140e745fa54141282b7125e6fcd786f60a2851bd"
+      },
+      "segment": "resume",
+      "segments": [
+        {
+          "status": "verified",
+          "sandbox": {
+            "profile": "headless-compute-v1",
+            "image_id": "sha256:f5d841096c743b862225c40667e23147ee1585736a437a582e3aa1d7d237fd17",
+            "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+            "source_sha256": "sha256:4137d2f147a178625fb21ffc140e745fa54141282b7125e6fcd786f60a2851bd"
+          },
+          "segment": "fresh",
+          "worker_id": "worker-896bbe4b",
+          "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+          "recorded_at": "2026-12-03T09:56:59.066204+00:00",
+          "attestation_id": "699f6ea5-5697-410f-92d7-0bebedcba12d",
+          "schema_version": "aio_dna_run_release_attestation.v1",
+          "fingerprint_sha256": "sha256:b49b0da9534e23cdf70c3c59dc1279783e1de2f4eea073162a2786e81615252b",
+          "worker_source_sha256": "sha256:34dbfc05a78e453209ace44e9f25509ab0ccebaff8367b1dc3d3fe346d4e469a"
+        },
+        {
+          "status": "verified",
+          "sandbox": {
+            "profile": "headless-compute-v1",
+            "image_id": "sha256:f5d841096c743b862225c40667e23147ee1585736a437a582e3aa1d7d237fd17",
+            "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+            "source_sha256": "sha256:4137d2f147a178625fb21ffc140e745fa54141282b7125e6fcd786f60a2851bd"
+          },
+          "segment": "resume",
+          "worker_id": "worker-896bbe4b",
+          "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+          "recorded_at": "2026-12-03T09:58:36.138544+00:00",
+          "attestation_id": "dca94238-ed84-45d2-8e1d-a459e1770b92",
+          "schema_version": "aio_dna_run_release_attestation.v1",
+          "fingerprint_sha256": "sha256:b49b0da9534e23cdf70c3c59dc1279783e1de2f4eea073162a2786e81615252b",
+          "worker_source_sha256": "sha256:34dbfc05a78e453209ace44e9f25509ab0ccebaff8367b1dc3d3fe346d4e469a"
+        }
+      ],
+      "worker_id": "worker-896bbe4b",
+      "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+      "recorded_at": "2026-12-03T09:58:36.138544+00:00",
+      "attestation_id": "dca94238-ed84-45d2-8e1d-a459e1770b92",
+      "schema_version": "aio_dna_run_release_attestation.v1",
+      "fingerprint_sha256": "sha256:b49b0da9534e23cdf70c3c59dc1279783e1de2f4eea073162a2786e81615252b",
+      "worker_source_sha256": "sha256:34dbfc05a78e453209ace44e9f25509ab0ccebaff8367b1dc3d3fe346d4e469a"
+    }
+  },
+  "elapsed_seconds": 700.147,
+  "last_event": {
+    "seq": 456,
+    "event_type": "stream_end",
+    "tool_name": null
+  },
+  "checkpoint_count": 128,
+  "formal_score": null,
+  "artifacts": [
+    {
+      "file_name": "input_inventory.json",
+      "checksum": "sha256:4582dc99f94a342ee4580c21213bac92cc74727c63eec7deb9666eaaccfbe27c",
+      "size_bytes": 139916
+    },
+    {
+      "file_name": "s4_yfp_agent_search_fallback_attempt_2.json",
+      "checksum": "sha256:5c9518e936c5ec1dceeb791918276311cce1caf9775e199b56ca3131042dfbfd",
+      "size_bytes": 666
+    },
+    {
+      "file_name": "s4_yfp_ena_nucleotide_candidates.json",
+      "checksum": "sha256:9f30eeeb6c47cb1cd4d8e717756f97899cc18efbe4059aadc11417121765e6f2",
+      "size_bytes": 1711
+    },
+    {
+      "file_name": "s4_yfp_uniprot_results.json",
+      "checksum": "sha256:9b072345e291e1f96b0c4bee52558cadffd545e916da8482cd33ddac0fe668c1",
+      "size_bytes": 1164
+    },
+    {
+      "file_name": "s4_yfp_uniprot_validation.json",
+      "checksum": "sha256:0862f1be8dd50214e9536b476c4bf059a74f54d1134cc44c2b332345756bfb22",
+      "size_bytes": 348
+    }
+  ]
+}

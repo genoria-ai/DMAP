@@ -1,0 +1,16 @@
+{
+  "schema_version": "skill_artifacts.v1",
+  "skill_name": "uploaded-input-inspection",
+  "artifacts": [
+    {
+      "id": "input_inventory",
+      "artifact_type": "input_inventory",
+      "stage": "input",
+      "path_match": {
+        "exact_names": [
+          "input_inventory.json"
+        ]
+      }
+    }
+  ]
+}

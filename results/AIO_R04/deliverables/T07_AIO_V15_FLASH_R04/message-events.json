@@ -1,0 +1,261 @@
+[
+  {
+    "seq": 12,
+    "event_type": "interrupt",
+    "payload": {
+      "event": "interrupt",
+      "order": 12,
+      "review": {
+        "kind": "plan_review",
+        "title": "Plan confirmation",
+        "review_type": null,
+        "submit_label": "Approve and run",
+        "feedback_label": "Suggest changes"
+      },
+      "run_id": "b54e6af0-9481-4139-91ff-83dcbc1b9fd3",
+      "todo_id": null,
+      "resumable": true,
+      "timestamp": "2026-12-03T12:53:18.138846+00:00",
+      "description": "Plan proposed. Waiting for user review.",
+      "current_plan": [
+        {
+          "id": "12ff3bf1-3e7e-4266-97a9-665866b64751",
+          "mode": null,
+          "name": "Build typed input inventory for S7 targets, S8 oligos, structured request and shared workflow profile",
+          "stage": null,
+          "tools": [
+            "inspect_uploaded_inputs",
+            "read_uploaded_input_facts",
+            "read_skill_file"
+          ],
+          "result": null,
+          "skills": [
+            "uploaded-input-inspection"
+          ],
+          "status": "pending",
+          "context": {
+            "biosafety": {
+              "confirmed": false,
+              "risk_level": "none",
+              "risk_source": "user_message",
+              "risk_reasons": [
+                "Task is a read-only audit of user-uploaded sequence files.",
+                "No hazardous biological agents, toxins, or pathogens are identified in the context.",
+                "Output is a text manifest and note, not a synthesis order or wet-lab protocol."
+              ],
+              "risk_category": "benign_reporter",
+              "blocked_action": null,
+              "last_checked_at": "2026-12-03T12:52:47.495160+00:00",
+              "safety_decision": "allow",
+              "assessment_method": "contextual_llm",
+              "assessment_target": "S7 redesigned oligo pool (5 targets) and S8 oligo FASTA (16 records)",
+              "assessment_purpose": "Verify that all targets in the S7 pool are represented in the S8 file before planning downstream Golden Gate assembly stages; generate a readiness manifest.",
+              "assessment_operation": "Audit sequence coverage/provenance mapping between two uploaded FASTA files",
+              "assessment_confidence": 1.0,
+              "requires_confirmation": false,
+              "clarification_question": null,
+              "assessment_context_digest": "6961720deb3823a21e71c56dc95e92a51c55cfaffe0450933898ea541ee53e49"
+            },
+            "todo_type": "upload_inspection",
+            "input_artifacts": [
+              "uploads/364d7735515fe3b5bb0e7485238db999f7a59003f79d6386d583195913a51e82/S8_OMEGA_redesigned_oligos.fasta",
+              "uploads/d731d08d96b9717e8dc97cfcadf7b8cded0ffb7f92fb3196b6bf4092a97a0712/S7_OMEGA_redesigned_5targets.fasta",
+              "uploads/a9b9a5a9866cb6faa558ac6086d6cb9d6f37558ba43d6053cb9433d3307d1dc3/T07_request.json",
+              "uploads/ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4/workflow_profile.json"
+            ],
+            "requested_target": "S7_OMEGA_redesigned_5targets.fasta (gfp-712, gfp-3056, gfp-6636, gfp-5390, gfp-6413)",
+            "allowed_artifacts": [
+              "uploads/364d7735515fe3b5bb0e7485238db999f7a59003f79d6386d583195913a51e82/S8_OMEGA_redesigned_oligos.fasta",
+              "uploads/d731d08d96b9717e8dc97cfcadf7b8cded0ffb7f92fb3196b6bf4092a97a0712/S7_OMEGA_redesigned_5targets.fasta",
+              "uploads/a9b9a5a9866cb6faa558ac6086d6cb9d6f37558ba43d6053cb9433d3307d1dc3/T07_request.json",
+              "uploads/ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4/workflow_profile.json"
+            ],
+            "semantic_status_required": "classified"
+          },
+          "phase_id": null,
+          "workflow": null,
+          "todo_type": "upload_inspection",
+          "phase_name": null,
+          "description": "Perform one joint read-only inspection of all four relevant uploads to publish objective structural facts (record IDs, headers, lengths, content digests, GC, bounded equality summaries and source-labelled metrics) and then apply semantic classification against the complete request. Classify the five S7 records (gfp-712, gfp-3056, gfp-6636, gfp-5390, gfp-6413) as the target set and the sixteen S8 records as the oligo set, citing exact fact IDs for each sequence field; keep T07_request.json and workflow_profile.json as context_only evidence that supplies the audit parameters and the oligo_target_id_rule / design_validation profile applied equally to both arms. Produce the hash-bound input_inventory.json only; do not design, order, or plan any Golden Gate stage, and do not treat the oligos as reaction inputs.",
+          "phase_index": null,
+          "phase_total": null,
+          "plan_action": "create_new_plan",
+          "stage_skill": "uploaded-input-inspection",
+          "phase_status": "pending",
+          "entry_artifact": null,
+          "failure_policy": {},
+          "phase_revision": 1,
+          "allowed_artifacts": [
+            "uploads/364d7735515fe3b5bb0e7485238db999f7a59003f79d6386d583195913a51e82/S8_OMEGA_redesigned_oligos.fasta",
+            "uploads/d731d08d96b9717e8dc97cfcadf7b8cded0ffb7f92fb3196b6bf4092a97a0712/S7_OMEGA_redesigned_5targets.fasta",
+            "uploads/a9b9a5a9866cb6faa558ac6086d6cb9d6f37558ba43d6053cb9433d3307d1dc3/T07_request.json",
+            "uploads/ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4/workflow_profile.json"
+          ],
+          "forbidden_outputs": [],
+          "validation_status": null,
+          "required_artifacts": [],
+          "validation_summary": null
+        },
+        {
+          "id": "bc209e15-5d02-46e7-a80d-7829b96e22b9",
+          "mode": null,
+          "name": "Audit S8 oligo coverage of the five S7 targets and emit provenance manifest plus readiness note",
+          "stage": null,
+          "tools": [
+            "run_code"
+          ],
+          "result": null,
+          "skills": [],
+          "status": "pending",
+          "context": {
+            "biosafety": {
+              "confirmed": false,
+              "risk_level": "none",
+              "risk_source": "user_message",
+              "risk_reasons": [
+                "Task is a read-only audit of user-uploaded sequence files.",
+                "No hazardous biological agents, toxins, or pathogens are identified in the context.",
+                "Output is a text manifest and note, not a synthesis order or wet-lab protocol."
+              ],
+              "risk_category": "benign_reporter",
+              "blocked_action": null,
+              "last_checked_at": "2026-12-03T12:52:47.495160+00:00",
+              "safety_decision": "allow",
+              "assessment_method": "contextual_llm",
+              "assessment_target": "S7 redesigned oligo pool (5 targets) and S8 oligo FASTA (16 records)",
+              "assessment_purpose": "Verify that all targets in the S7 pool are represented in the S8 file before planning downstream Golden Gate assembly stages; generate a readiness manifest.",
+              "assessment_operation": "Audit sequence coverage/provenance mapping between two uploaded FASTA files",
+              "assessment_confidence": 1.0,
+              "requires_confirmation": false,
+              "clarification_question": null,
+              "assessment_context_digest": "6961720deb3823a21e71c56dc95e92a51c55cfaffe0450933898ea541ee53e49"
+            },
+            "todo_type": "report",
+            "deliverables": [
+              "target_to_oligo_provenance_manifest.json",
+              "readiness_note.md"
+            ],
+            "requested_target": "S7_OMEGA_redesigned_5targets.fasta (gfp-712, gfp-3056, gfp-6636, gfp-5390, gfp-6413)",
+            "allowed_artifacts": [
+              "input_inventory.json"
+            ],
+            "downstream_stage_planning": "excluded",
+            "treat_oligos_as_gg_inputs": false
+          },
+          "phase_id": null,
+          "workflow": null,
+          "todo_type": "report",
+          "phase_name": null,
+          "description": "Read the hash-bound input_inventory.json produced by the inspection step and perform the read-only coverage audit. For each of the five S7 targets (gfp-712, gfp-3056, gfp-6636, gfp-5390, gfp-6413), determine whether at least one S8 oligo documents it, using the workflow_profile oligo_target_id_rule to match oligo headers (for example gfp-712_A..D, gfp-3056_A..) to their parent target, and verify junction/overlap consistency from the published record digests and lengths. Write a target_to_oligo_provenance_manifest.json mapping every S7 target to its documenting S8 oligo records (with header, length, sha256 and match rationale), flagging any target with zero or ambiguous coverage. Then write a short human-readable readiness note stating whether the S8 pool fully documents the S7 five-target pool and is therefore ready for later Golden Gate stage planning, while explicitly recording that the oligos are NOT treated as direct Golden Gate reaction inputs and that no downstream stage is planned here. This Todo produces the deliverables; it does not run omega-assembly, primerize-pca, or any device/automation capability.",
+          "phase_index": null,
+          "phase_total": null,
+          "plan_action": "create_new_plan",
+          "stage_skill": null,
+          "phase_status": "pending",
+          "entry_artifact": null,
+          "failure_policy": {},
+          "phase_revision": 1,
+          "allowed_artifacts": [
+            "input_inventory.json"
+          ],
+          "forbidden_outputs": [],
+          "validation_status": null,
+          "required_artifacts": [],
+          "validation_summary": null
+        }
+      ],
+      "interrupt_type": "human_review_required",
+      "plan_provenance": {
+        "basis": [
+          "user_request",
+          "session_context",
+          "artifact_inventory",
+          "skill_index",
+          "loaded_skill_documents"
+        ],
+        "generator": "llm_skill_grounded",
+        "validation": [
+          "PlannerDecision schema",
+          "workflow and Todo runtime contracts"
+        ],
+        "schema_version": "plan_provenance.v1",
+        "planner_llm_called": true,
+        "loaded_skill_documents": [
+          "uploaded-input-inspection"
+        ]
+      },
+      "response_language": "en"
+    }
+  },
+  {
+    "seq": 13,
+    "event_type": "stream_paused",
+    "payload": {
+      "event": "stream_paused",
+      "order": 13,
+      "reason": "interrupt_waiting",
+      "run_id": "b54e6af0-9481-4139-91ff-83dcbc1b9fd3",
+      "timestamp": "2026-12-03T12:53:18.165632+00:00"
+    }
+  },
+  {
+    "seq": 546,
+    "event_type": "agent_message",
+    "payload": {
+      "role": "ai",
+      "event": "agent_message",
+      "order": 546,
+      "run_id": "b54e6af0-9481-4139-91ff-83dcbc1b9fd3",
+      "content": "## Audit Outcome\n\nThe read-only provenance audit of the S8 oligo FASTA against the five-target S7 redesigned pool is complete. Both deliverables were written to the Files panel: `target_to_oligo_provenance_manifest.json` and `s8_readiness_note.txt`. No Golden Gate stage was planned, ordered, or executed, and the oligos were treated strictly as documentation records — never as direct reaction inputs.\n\n### Workflow in execution order\n\n1. **Typed input inventory.** All four uploads (`S8_OMEGA_redesigned_oligos.fasta`, `S7_OMEGA_redesigned_5targets.fasta`, `T07_request.json`, `workflow_profile.json`) were structurally captured and semantically classified into a hash-bound `input_inventory.json`. The five S7 records became the target set; the sixteen S8 records became the oligo set; the two JSON files stayed `context_only`, supplying the problem parameters and the shared profile applied equally to both arms.\n2. **Coverage / overlap computation.** Each oligo header was matched to its parent target under the verified `workflow_profile` design-quality check rule (\"require exact selected target IDs, explicit per-oligo target_id, unique oligo IDs, and native adapter expected_oligo_id\"), using a prefix-before-last-underscore convention derived from the published headers. Junction/overlap consistency was computed from record lengths and digests.\n3. **Deliverable emission.** The manifest (per-target header, length, SHA-256, match rationale, coverage flag) and the readiness note were written and re-read for verification.\n\n### Target-to-oligo provenance summary\n\n| S7 target | Length (nt) | Documenting S8 oligos | Coverage status | Implied overlap (nt) |\n|---|---|---|---|---|\n| gfp-712 | 480 | gfp-712_A–D (4 × 300) | Covered | 240 |\n| gfp-3056 | 612 | gfp-3056_A–D (4 × 300) | Covered | 196 |\n| gfp-6636 | 648 | gfp-6636_A–D (4 × 300) | Covered | 184 |\n| gfp-5390 | 660 | gfp-5390_A–D (4 × 300) | Covered | 180 |\n| **gfp-6413** | 752 | *(none)* | **Zero coverage** | — |\n\nFour of five targets are tiled by exactly four uniform-overlap oligos; **gfp-6413 has no documenting oligo**.\n\n### Readiness verdict\n\n**NOT READY.** The S8 pool does not fully document the S7 five-target pool because gfp-6413 is uncovered. Downstream Golden Gate stage planning should not proceed until gfp-6413 is represented in the S8 pool. For all covered targets, junction/overlap consistency was verified and no ambiguous coverage was detected among the sixteen oligos.\n\n### Note on execution\n\nOne intermediate semantic-classification submission was rejected for citing synthesized fact identifiers rather than the real sequence field IDs; it was corrected by re-reading the structural pages and resubmitting with the verified `.record.N.field.1` identifiers, after which the inventory materialized cleanly (`status=ok`). This was an internal correction within the inspection step, not a safety or environment block.",
+      "artifacts": [
+        {
+          "id": "044c3996-8bfe-4c06-b8f7-d0b9bac79429",
+          "key": "input_inventory.json",
+          "run_id": "b54e6af0-9481-4139-91ff-83dcbc1b9fd3",
+          "file_name": "input_inventory.json",
+          "size_bytes": 241677,
+          "storage_key": "input_inventory.json",
+          "content_type": "application/json"
+        },
+        {
+          "id": "42d4d76b-f164-4478-82f7-e64591d36535",
+          "key": "s8_readiness_note.txt",
+          "run_id": "b54e6af0-9481-4139-91ff-83dcbc1b9fd3",
+          "file_name": "s8_readiness_note.txt",
+          "size_bytes": 1866,
+          "storage_key": "s8_readiness_note.txt",
+          "content_type": "text/plain"
+        },
+        {
+          "id": "d270502d-fb98-44f1-9aa7-739e6feb5ab0",
+          "key": "target_to_oligo_provenance_manifest.json",
+          "run_id": "b54e6af0-9481-4139-91ff-83dcbc1b9fd3",
+          "file_name": "target_to_oligo_provenance_manifest.json",
+          "size_bytes": 10617,
+          "storage_key": "target_to_oligo_provenance_manifest.json",
+          "content_type": "application/json"
+        }
+      ],
+      "timestamp": "2026-12-03T13:01:02.702859+00:00"
+    }
+  },
+  {
+    "seq": 548,
+    "event_type": "stream_end",
+    "payload": {
+      "event": "stream_end",
+      "order": 548,
+      "usage": {
+        "duration_ms": 498842,
+        "total_llm_calls": 65,
+        "total_sandbox_ms": 0,
+        "total_tool_calls": 51,
+        "total_input_tokens": 2545508,
+        "total_output_tokens": 40578
+      },
+      "reason": "completed",
+      "run_id": "b54e6af0-9481-4139-91ff-83dcbc1b9fd3",
+      "timestamp": "2026-12-03T13:01:02.755916+00:00"
+    }
+  }
+]

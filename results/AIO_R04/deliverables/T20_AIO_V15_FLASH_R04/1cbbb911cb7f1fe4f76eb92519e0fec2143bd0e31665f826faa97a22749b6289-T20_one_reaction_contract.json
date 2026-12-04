@@ -1,0 +1,41 @@
+{
+  "task_id": "T20",
+  "document_type": "one_reaction_contract_specification",
+  "scope": "Single Golden Gate assembly reaction for the redesigned five-target OMEGA pool after amplification, correction and purification.",
+  "not_executable_script": true,
+  "source_recipe": "S2_GoldenGate_reaction_reference.json (Supplementary_Material.docx, Supplementary Table S2, OMEGA Assembly Protocol, GoldenGate Assembly rows 40-42; redesigned target IDs from Table S7)",
+  "target_set": {
+    "name": "redesigned_5target_subpool",
+    "fasta_source": "S7_OMEGA_redesigned_5targets.fasta",
+    "record_count": 5,
+    "insert_pool_target_ids": [
+      "gfp-712",
+      "gfp-3056",
+      "gfp-6636",
+      "gfp-5390",
+      "gfp-6413"
+    ]
+  },
+  "reaction_volume_breakdown_uL": {
+    "purified_insert_product": 5,
+    "plasmid_vector": 5,
+    "GoldenGate_mix": 10,
+    "total_reaction_uL": 20
+  },
+  "vector_requirement": "pET-28a(+) in the manuscript; verify approved lot and concentration before execution",
+  "enzyme_and_ligation_requirements_from_workflow_profile": {
+    "enzyme": "BsaI",
+    "ligation_data": "T4_18h_37C",
+    "upstream_bbsite": "CTAA",
+    "downstream_bbsite": "CATT",
+    "applies_to": "Both arms equally per T20_request.json shared workflow profile"
+  },
+  "constraints_not_supplied": [
+    "actual purified insert stock ID and volume",
+    "vector and mix stock IDs and available volumes",
+    "deck and well map",
+    "device adapter and API profile"
+  ],
+  "provenance_limit": "Table S8 lists oligos for four of five S7 targets and cannot by itself reconstruct the complete physical insert pool.",
+  "replicates": 1
+}

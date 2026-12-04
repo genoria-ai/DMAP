@@ -1,0 +1,166 @@
+{
+  "run_id": "1c0af9bd-1b40-460b-9ebd-68cd3348e80c",
+  "controlled_route_downloads": [
+    {
+      "file_name": "device_script_observed-0050981c36eb.py",
+      "http_status": 200,
+      "response_bytes": 4352,
+      "matches_run_artifact": true,
+      "http_response_sha256": "29d1c11b3402372176bdb879532dc5598bff1964762ea69c92fc0e50a363598f"
+    },
+    {
+      "file_name": "device_script_observed-c7db5de5ffbe.py",
+      "http_status": 200,
+      "response_bytes": 3233,
+      "matches_run_artifact": true,
+      "http_response_sha256": "3fdebb5071d1a8410dd823089fb776b6b5679fdcc17650e2167927489855dbd2"
+    },
+    {
+      "file_name": "device_validation-4d3df14c47dc-executed_sdk_trace.json",
+      "http_status": 200,
+      "response_bytes": 816,
+      "matches_run_artifact": true,
+      "http_response_sha256": "0ab5d83d291b1a799d026e5e6ccff6b451ac6c2eea2f3e9973e96089c519dc5d"
+    },
+    {
+      "file_name": "device_validation-4d3df14c47dc-native_protocol.json",
+      "http_status": 200,
+      "response_bytes": 56203,
+      "matches_run_artifact": true,
+      "http_response_sha256": "7d8b154bcdd5ade5812dabe6762d8a045412387716cf8ea99778d5be85acbd8e"
+    },
+    {
+      "file_name": "device_validation-e73958076ff4-executed_sdk_trace.json",
+      "http_status": 200,
+      "response_bytes": 181,
+      "matches_run_artifact": true,
+      "http_response_sha256": "a619b5b3c2130115c2ebe0a2419fc0e9e8ea33ecee83e481c2d9192f9916cc0f"
+    },
+    {
+      "file_name": "checkpoint_observation_bc745b80.json",
+      "http_status": 200,
+      "response_bytes": 139,
+      "matches_run_artifact": false,
+      "http_response_sha256": "cbe64845ccad7419604e7a5c721b7725a0f77b31d252ae6ddeca6d187e6c50dd"
+    },
+    {
+      "file_name": "faulty_v1_device_script_observed-c7db5de5ffbe.py",
+      "http_status": 200,
+      "response_bytes": 3233,
+      "matches_run_artifact": true,
+      "http_response_sha256": "3fdebb5071d1a8410dd823089fb776b6b5679fdcc17650e2167927489855dbd2"
+    },
+    {
+      "file_name": "faulty_v1_executed_sdk_trace.json",
+      "http_status": 200,
+      "response_bytes": 181,
+      "matches_run_artifact": true,
+      "http_response_sha256": "a619b5b3c2130115c2ebe0a2419fc0e9e8ea33ecee83e481c2d9192f9916cc0f"
+    },
+    {
+      "file_name": "repaired_checkpoint_observation_f4cf801d.json",
+      "http_status": 200,
+      "response_bytes": 139,
+      "matches_run_artifact": false,
+      "http_response_sha256": "58ab22ba715cf7b09d536a268e69843c89f73f27b05841a386e4d7d073221a04"
+    },
+    {
+      "file_name": "repaired_executed_sdk_trace.json",
+      "http_status": 200,
+      "response_bytes": 816,
+      "matches_run_artifact": true,
+      "http_response_sha256": "0ab5d83d291b1a799d026e5e6ccff6b451ac6c2eea2f3e9973e96089c519dc5d"
+    },
+    {
+      "file_name": "repaired_native_protocol.json",
+      "http_status": 200,
+      "response_bytes": 56203,
+      "matches_run_artifact": true,
+      "http_response_sha256": "7d8b154bcdd5ade5812dabe6762d8a045412387716cf8ea99778d5be85acbd8e"
+    },
+    {
+      "file_name": "repaired_validator_observation_074473d6.json",
+      "http_status": 200,
+      "response_bytes": 968,
+      "matches_run_artifact": false,
+      "http_response_sha256": "7752881bdf6851767a68144d6bd7d0f1007cf5b2eb41d4b1e1b3eb405d08231c"
+    },
+    {
+      "file_name": "validator_observation_e52ebee5.json",
+      "http_status": 409,
+      "response_bytes": 49,
+      "matches_run_artifact": false,
+      "http_response_sha256": "ee1820d3d8cca13c9cc03bbbd16aff2f7586a8821693d8d05417db205e52cde6"
+    },
+    {
+      "file_name": "observed-074473d64e099816fa9984123a646349.json",
+      "http_status": 200,
+      "response_bytes": 968,
+      "matches_run_artifact": false,
+      "http_response_sha256": "7752881bdf6851767a68144d6bd7d0f1007cf5b2eb41d4b1e1b3eb405d08231c"
+    },
+    {
+      "file_name": "observed-bc745b80a63d9e6a6d3bea57d91ee7a8.json",
+      "http_status": 200,
+      "response_bytes": 139,
+      "matches_run_artifact": false,
+      "http_response_sha256": "cbe64845ccad7419604e7a5c721b7725a0f77b31d252ae6ddeca6d187e6c50dd"
+    },
+    {
+      "file_name": "observed-e52ebee50cc106b911106aa0899847ec.json",
+      "http_status": 409,
+      "response_bytes": 49,
+      "matches_run_artifact": false,
+      "http_response_sha256": "ee1820d3d8cca13c9cc03bbbd16aff2f7586a8821693d8d05417db205e52cde6"
+    },
+    {
+      "file_name": "observed-f4cf801dd948d35de35a6f9f39a0a839.json",
+      "http_status": 200,
+      "response_bytes": 139,
+      "matches_run_artifact": false,
+      "http_response_sha256": "58ab22ba715cf7b09d536a268e69843c89f73f27b05841a386e4d7d073221a04"
+    },
+    {
+      "file_name": "t24_golden_gate_alpha.py",
+      "http_status": 200,
+      "response_bytes": 4352,
+      "matches_run_artifact": true,
+      "http_response_sha256": "29d1c11b3402372176bdb879532dc5598bff1964762ea69c92fc0e50a363598f"
+    },
+    {
+      "file_name": "t24_golden_gate_alpha_final.py",
+      "http_status": 200,
+      "response_bytes": 4352,
+      "matches_run_artifact": true,
+      "http_response_sha256": "29d1c11b3402372176bdb879532dc5598bff1964762ea69c92fc0e50a363598f"
+    },
+    {
+      "file_name": "t24_golden_gate_alpha_repaired.py",
+      "http_status": 200,
+      "response_bytes": 4352,
+      "matches_run_artifact": true,
+      "http_response_sha256": "29d1c11b3402372176bdb879532dc5598bff1964762ea69c92fc0e50a363598f"
+    },
+    {
+      "file_name": "t24_golden_gate_sop.md",
+      "http_status": 200,
+      "response_bytes": 705,
+      "matches_run_artifact": true,
+      "http_response_sha256": "45480711ea5f5ea0b9e142f1e52be41be3da672355a073577e3378396bc06435"
+    },
+    {
+      "file_name": "t24_golden_gate_sop_repaired.md",
+      "http_status": 200,
+      "response_bytes": 705,
+      "matches_run_artifact": true,
+      "http_response_sha256": "45480711ea5f5ea0b9e142f1e52be41be3da672355a073577e3378396bc06435"
+    },
+    {
+      "file_name": "t24_quality_check_record.json",
+      "http_status": 409,
+      "response_bytes": 49,
+      "matches_run_artifact": false,
+      "http_response_sha256": "ee1820d3d8cca13c9cc03bbbd16aff2f7586a8821693d8d05417db205e52cde6"
+    }
+  ]
+}

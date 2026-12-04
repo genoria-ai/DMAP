@@ -1,0 +1,22 @@
+S8 Oligo Pool Readiness Note - Coverage Audit vs S7 Redesigned 5-Target Pool
+
+Audit type: read-only provenance/coverage check. No omega-assembly, primerize-pca, or device/automation capability was run.
+
+Question: Does the S8 oligo FASTA document every target in the five-target S7 redesigned pool?
+
+Answer: NO. The S8 pool does NOT fully document the S7 five-target pool.
+
+Per-target result (parent target matched to oligo headers using the workflow_profile design_validation rule "require exact selected target IDs, explicit per-oligo target_id, unique oligo IDs, and native adapter expected_oligo_id"; the prefix-before-last-underscore header convention is DERIVED from the published S8 headers):
+  - gfp-712   : COVERED by 4 oligos (gfp-712_A..D), 4x300nt tiles 480nt, uniform implied overlap 240nt
+  - gfp-3056  : COVERED by 4 oligos (gfp-3056_A..D), 4x300nt tiles 612nt, uniform implied overlap 196nt
+  - gfp-6636  : COVERED by 4 oligos (gfp-6636_A..D), 4x300nt tiles 648nt, uniform implied overlap 184nt
+  - gfp-5390  : COVERED by 4 oligos (gfp-5390_A..D), 4x300nt tiles 660nt, uniform implied overlap 180nt
+  - gfp-6413  : ZERO COVERAGE - no S8 oligo documents this target (target length 752nt)
+
+Summary: 4 of 5 targets covered; 1 uncovered (gfp-6413). Junction/overlap consistency verified from published record lengths/digests for all covered targets; no ambiguous coverage detected among the 16 oligos.
+
+Readiness verdict: NOT READY for later Golden Gate stage planning until gfp-6413 is represented in the S8 pool.
+
+Scope caveat: The S8 oligos are treated ONLY as documentation records for this audit. They are explicitly NOT treated as direct Golden Gate reaction inputs, and no downstream assembly stage is planned here.
+
+Deliverables: target_to_oligo_provenance_manifest.json (full per-target mapping with header, length, sha256, and match rationale).

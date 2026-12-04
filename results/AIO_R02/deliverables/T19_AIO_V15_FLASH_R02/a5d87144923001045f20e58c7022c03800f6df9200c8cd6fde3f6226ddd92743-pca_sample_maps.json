@@ -1,0 +1,131 @@
+{
+  "schema_version": "pca_sample_maps.v1",
+  "task_id": "T19",
+  "method": "PCA",
+  "per_run_capacity": 16,
+  "requires_serialization": true,
+  "n_runs": 2,
+  "total_samples": 17,
+  "sample_id_pattern_source_literal": "target_id plus 1-based padded index",
+  "oligo_target_id_rule_source_literal": "explicit target_id from native design adapter; suffix parsing is allowed only for supplied legacy oligo provenance records with one unambiguous target prefix",
+  "batches": [
+    {
+      "batch_id": "PCA_RUN_1",
+      "run_index": 1,
+      "capacity": 16,
+      "sample_count": 16,
+      "samples": [
+        {
+          "sample_id": "EGFP_01",
+          "target_id": "EGFP",
+          "destination_well": "A1",
+          "oligo_target_id": "EGFP"
+        },
+        {
+          "sample_id": "EGFP_02",
+          "target_id": "EGFP",
+          "destination_well": "A2",
+          "oligo_target_id": "EGFP"
+        },
+        {
+          "sample_id": "EGFP_03",
+          "target_id": "EGFP",
+          "destination_well": "A3",
+          "oligo_target_id": "EGFP"
+        },
+        {
+          "sample_id": "EGFP_04",
+          "target_id": "EGFP",
+          "destination_well": "A4",
+          "oligo_target_id": "EGFP"
+        },
+        {
+          "sample_id": "EGFP_05",
+          "target_id": "EGFP",
+          "destination_well": "A5",
+          "oligo_target_id": "EGFP"
+        },
+        {
+          "sample_id": "EGFP_06",
+          "target_id": "EGFP",
+          "destination_well": "A6",
+          "oligo_target_id": "EGFP"
+        },
+        {
+          "sample_id": "EGFP_07",
+          "target_id": "EGFP",
+          "destination_well": "A7",
+          "oligo_target_id": "EGFP"
+        },
+        {
+          "sample_id": "EGFP_08",
+          "target_id": "EGFP",
+          "destination_well": "A8",
+          "oligo_target_id": "EGFP"
+        },
+        {
+          "sample_id": "EGFP_09",
+          "target_id": "EGFP",
+          "destination_well": "A9",
+          "oligo_target_id": "EGFP"
+        },
+        {
+          "sample_id": "YFP_01",
+          "target_id": "YFP",
+          "destination_well": "A10",
+          "oligo_target_id": "YFP"
+        },
+        {
+          "sample_id": "YFP_02",
+          "target_id": "YFP",
+          "destination_well": "A11",
+          "oligo_target_id": "YFP"
+        },
+        {
+          "sample_id": "YFP_03",
+          "target_id": "YFP",
+          "destination_well": "A12",
+          "oligo_target_id": "YFP"
+        },
+        {
+          "sample_id": "YFP_04",
+          "target_id": "YFP",
+          "destination_well": "B1",
+          "oligo_target_id": "YFP"
+        },
+        {
+          "sample_id": "YFP_05",
+          "target_id": "YFP",
+          "destination_well": "B2",
+          "oligo_target_id": "YFP"
+        },
+        {
+          "sample_id": "YFP_06",
+          "target_id": "YFP",
+          "destination_well": "B3",
+          "oligo_target_id": "YFP"
+        },
+        {
+          "sample_id": "YFP_07",
+          "target_id": "YFP",
+          "destination_well": "B4",
+          "oligo_target_id": "YFP"
+        }
+      ]
+    },
+    {
+      "batch_id": "PCA_RUN_2",
+      "run_index": 2,
+      "capacity": 16,
+      "sample_count": 1,
+      "samples": [
+        {
+          "sample_id": "YFP_08",
+          "target_id": "YFP",
+          "destination_well": "A1",
+          "oligo_target_id": "YFP"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "predicted_fidelity": {
+    "initial_230nt_pool": 0.31139347318495175,
+    "initial_300nt_pool": 0.6812871814603849,
+    "redesigned_5target_subpool": 0.9886426386101271
+  },
+  "descending_predicted_order": [
+    "redesigned_5target_subpool",
+    "initial_300nt_pool",
+    "initial_230nt_pool"
+  ],
+  "observed_expected_size_colony_pcr": {
+    "numerator": 30,
+    "denominator": 32,
+    "rate": 0.9375
+  },
+  "source": "Supplementary_Material.docx Tables S9 and S11; colony-PCR result from Manuscript.docx",
+  "source_file_sha256": "bba63e52c12ee3ad222be50658abb83fbe06d540ae89e54edbeed27a51b8bae2",
+  "endpoint_note": "Predicted fidelity, expected-size recovery, and exact-sequence recovery are distinct; no exact-sequence recovery rate is inferred here."
+}

@@ -1,0 +1,61 @@
+{
+  "run_id": "40c271a4-8a70-4ab3-8bdf-8423192ff885",
+  "controlled_route_downloads": [
+    {
+      "file_name": "yfp_sequence_review_payload.json",
+      "http_status": 200,
+      "response_bytes": 8948,
+      "matches_run_artifact": false,
+      "http_response_sha256": "9934da64d9732138b2d811d9f75984fdc329fdc94ab90bfff747e2782dd06cf1"
+    },
+    {
+      "file_name": "yfp_reference.fasta",
+      "http_status": 200,
+      "response_bytes": 868,
+      "matches_run_artifact": true,
+      "http_response_sha256": "b45482396de2f916792e6a4294002cc1c3185d81f36977ceba407ccda8e6607d"
+    },
+    {
+      "file_name": "yfp_sequence_candidates.json",
+      "http_status": 200,
+      "response_bytes": 3691,
+      "matches_run_artifact": true,
+      "http_response_sha256": "f56c86b01f2e7203e00221512310d7a89c33de696c09183f23bfead0150587df"
+    },
+    {
+      "file_name": "yfp_sequence_identity.json",
+      "http_status": 200,
+      "response_bytes": 667,
+      "matches_run_artifact": true,
+      "http_response_sha256": "7fd82fd7da3cae8767172e56a7f2c8c5d9261b90258c2bf87d09082148aa7271"
+    },
+    {
+      "file_name": "yfp_sequence_identity_approval_receipt.json",
+      "http_status": 200,
+      "response_bytes": 970,
+      "matches_run_artifact": true,
+      "http_response_sha256": "207ef9ca63226d9a5a34c2ec6af9899722a68615cfef642bc4cc58ef76e6fa13"
+    },
+    {
+      "file_name": "yfp_sequence_identity_approved.json",
+      "http_status": 200,
+      "response_bytes": 669,
+      "matches_run_artifact": true,
+      "http_response_sha256": "73b090286f5a9b27405200a9199aa44a9b7c0170592d310cd9733a653721df42"
+    },
+    {
+      "file_name": "yfp_optimized.fasta",
+      "http_status": 200,
+      "response_bytes": 723,
+      "matches_run_artifact": true,
+      "http_response_sha256": "7581b5d614ec076a0e4da5fb46cb0512ed7e6610151e59068877d322b29036f9"
+    },
+    {
+      "file_name": "yfp_optimized.json",
+      "http_status": 200,
+      "response_bytes": 3684,
+      "matches_run_artifact": false,
+      "http_response_sha256": "bca58d3058300d34cc4c337cc910c5854321602d7bf41da4d63faff318b08466"
+    }
+  ]
+}

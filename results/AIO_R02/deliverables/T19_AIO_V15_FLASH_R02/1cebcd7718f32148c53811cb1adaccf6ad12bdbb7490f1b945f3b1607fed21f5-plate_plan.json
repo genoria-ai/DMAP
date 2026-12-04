@@ -1,0 +1,51 @@
+{
+  "schema_version": "plate_plan.v1",
+  "sample_count": 17,
+  "per_run_capacity": 16,
+  "plate_format": 96,
+  "n_runs": 2,
+  "n_plates": 2,
+  "requires_serialization": true,
+  "runs": [
+    {
+      "run_index": 1,
+      "plate_index": 1,
+      "sample_count": 16,
+      "sample_range": [
+        1,
+        16
+      ],
+      "wells": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A10",
+        "A11",
+        "A12",
+        "B1",
+        "B2",
+        "B3",
+        "B4"
+      ]
+    },
+    {
+      "run_index": 2,
+      "plate_index": 2,
+      "sample_count": 1,
+      "sample_range": [
+        17,
+        17
+      ],
+      "wells": [
+        "A1"
+      ]
+    }
+  ],
+  "note": "17 samples exceed the 16/run capacity — serialize into 2 sequential plate runs; do NOT overflow a single plate. Each run reuses the same deck layout with a fresh sample plate."
+}

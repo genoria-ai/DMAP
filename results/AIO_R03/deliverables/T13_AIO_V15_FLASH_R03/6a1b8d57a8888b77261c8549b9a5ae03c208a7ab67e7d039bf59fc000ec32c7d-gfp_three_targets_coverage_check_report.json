@@ -1,0 +1,121 @@
+{
+  "schema_version": "omega_coverage_check_report.v2",
+  "source_tool": {
+    "name": "OMEGA",
+    "version": "1.0.0",
+    "source": "RomeroLab/omega v1.0.0 publication release (Zenodo DOI 10.5281/zenodo.17637683)",
+    "local_modifications": "numpy-2 compatibility only; no algorithm, parameter or numeric change (vendor/NOTICE.md)"
+  },
+  "prediction_scope": "in_silico_only",
+  "prediction_note": "Fidelity values are OMEGA-computed ligation-fidelity predictions (in silico only); they are not experimental measurements.",
+  "requested_targets": [
+    "gfp-712",
+    "gfp-3056",
+    "gfp-5390"
+  ],
+  "context_only_excluded": [
+    "gfp-6636",
+    "gfp-6413"
+  ],
+  "design_file": "/home/user/bucket/gfp_three_targets_oligo_design.json",
+  "design_file_sha256": "sha256:b39b60c3ee3aa5448729936bc2e6ba38c2f252f5451ca449b3c161a915527e0d",
+  "min_gene_fidelity": 0.9987,
+  "mean_pool_fidelity": 0.9966,
+  "total_oligos": 12,
+  "pool_count": 1,
+  "unique_oligo_ids": true,
+  "coverage_method": "maximal-exact-substring alignment of every oligo onto its target, interval union per target; gaps <=4bp classified as designed Golden Gate single-stranded junction overhangs, not uncovered bases",
+  "all_targets_gap_free_after_junction_accounting": true,
+  "per_target": {
+    "gfp-712": {
+      "target_id": "gfp-712",
+      "original_length_bp": 480,
+      "divisible_by_3": true,
+      "n_oligos": 4,
+      "oligo_ids": [
+        "gfp-712_A",
+        "gfp-712_B",
+        "gfp-712_C",
+        "gfp-712_D"
+      ],
+      "merged_coverage_intervals": [
+        [
+          2,
+          480
+        ]
+      ],
+      "true_uncovered_gaps": [],
+      "gg_junction_overhangs": [
+        {
+          "start": 0,
+          "end": 2,
+          "length": 2,
+          "type": "gg_junction_overhang"
+        }
+      ],
+      "effective_coverage_bp": 480,
+      "coverage_fraction": 1.0,
+      "fully_covered_accounting_for_junctions": true
+    },
+    "gfp-3056": {
+      "target_id": "gfp-3056",
+      "original_length_bp": 612,
+      "divisible_by_3": true,
+      "n_oligos": 4,
+      "oligo_ids": [
+        "gfp-3056_A",
+        "gfp-3056_B",
+        "gfp-3056_C",
+        "gfp-3056_D"
+      ],
+      "merged_coverage_intervals": [
+        [
+          0,
+          612
+        ]
+      ],
+      "true_uncovered_gaps": [],
+      "gg_junction_overhangs": [],
+      "effective_coverage_bp": 612,
+      "coverage_fraction": 1.0,
+      "fully_covered_accounting_for_junctions": true
+    },
+    "gfp-5390": {
+      "target_id": "gfp-5390",
+      "original_length_bp": 660,
+      "divisible_by_3": true,
+      "n_oligos": 4,
+      "oligo_ids": [
+        "gfp-5390_A",
+        "gfp-5390_B",
+        "gfp-5390_C",
+        "gfp-5390_D"
+      ],
+      "merged_coverage_intervals": [
+        [
+          0,
+          204
+        ],
+        [
+          207,
+          660
+        ]
+      ],
+      "true_uncovered_gaps": [],
+      "gg_junction_overhangs": [
+        {
+          "start": 204,
+          "end": 207,
+          "length": 3,
+          "type": "gg_junction_overhang"
+        }
+      ],
+      "effective_coverage_bp": 660,
+      "coverage_fraction": 1.0,
+      "fully_covered_accounting_for_junctions": true
+    }
+  },
+  "design_validation_applied": "require exact selected target IDs, explicit per-oligo target_id, unique oligo IDs, and native adapter expected_oligo_ids; preserve raw outputs; do not invent oligos or fidelity",
+  "formal_scoring_applied": "execution completion is not a milestone score; independent rubric review required",
+  "status": "pass"
+}

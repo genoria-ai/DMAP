@@ -1,0 +1,15 @@
+{
+  "schema_version": "skill_execution_contract.v1",
+  "skill_name": "offline-device-script",
+  "tool_boundary": "extend_declared",
+  "required_tools": [
+    "read_skill_file",
+    "run_command"
+  ],
+  "optional_tools": [
+    "run_code",
+    "read_uploaded_input_facts",
+    "inspect_uploaded_inputs"
+  ],
+  "forbidden_tools": []
+}

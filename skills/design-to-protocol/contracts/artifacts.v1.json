@@ -1,0 +1,54 @@
+{
+  "schema_version": "skill_artifacts.v1",
+  "skill_name": "design-to-protocol",
+  "artifacts": [
+    {
+      "id": "experiment_protocol",
+      "artifact_type": "protocol",
+      "stage": "protocol",
+      "identity_projection": "code_design_context",
+      "path_match": {
+        "exact_names": [
+          "filled_protocol.md"
+        ],
+        "name_globs": [
+          "*_experiment_protocol.md"
+        ]
+      }
+    },
+    {
+      "id": "experiment_context",
+      "artifact_type": "experiment_context",
+      "stage": "protocol",
+      "identity_projection": "code_design_context",
+      "path_match": {
+        "exact_names": [
+          "experiment_context.json"
+        ]
+      }
+    },
+    {
+      "id": "protocol_parameter_manifest",
+      "artifact_type": "protocol_parameter_manifest",
+      "stage": "protocol",
+      "identity_projection": "code_design_context",
+      "path_match": {
+        "exact_names": [
+          "protocol_parameter_manifest.json"
+        ]
+      },
+      "content_match": {
+        "all": [
+          {
+            "field_path": [
+              "schema_version"
+            ],
+            "equals": [
+              "protocol_parameter_manifest.v1"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

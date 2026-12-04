@@ -1,0 +1,142 @@
+{
+  "schema_version": "skill_execution_contract.v1",
+  "skill_name": "primerize-pca",
+  "tool_boundary": "extend_declared",
+  "required_tools": [
+    "read_skill_file",
+    "run_command"
+  ],
+  "optional_tools": [
+    "run_code",
+    "download_file_from_server_to_sandbox",
+    "upload_file_from_sandbox_to_server",
+    "request_expert_review"
+  ],
+  "forbidden_tools": [],
+  "run_command": {
+    "entrypoints": [
+      {
+        "path": "scripts/run_primerize.py",
+        "allowed_options": [
+          "--input",
+          "--min-tm",
+          "--min-length",
+          "--max-length",
+          "--output-dir",
+          "--assembly-mode",
+          "--vector-design",
+          "--engine",
+          "--native-max-bp",
+          "--disable-quality-recovery"
+        ],
+        "required_options": [
+          "--input",
+          "--output-dir",
+          "--assembly-mode"
+        ],
+        "argv_template": [
+          "--input",
+          "/home/user/bucket/{sequence_output_slug}_optimized.fasta",
+          "--output-dir",
+          "/home/user/bucket",
+          "--assembly-mode",
+          "{assembly_mode}",
+          "--vector-design",
+          "{vector_design_artifact_path}"
+        ],
+        "exact_cli_bindings": [
+          {
+            "option": "--assembly-mode",
+            "input_field": "assembly_mode"
+          }
+        ],
+        "template_bindings": [
+          {
+            "placeholder": "vector_design_artifact_path",
+            "context_path": [
+              "vector_design_artifact",
+              "path"
+            ]
+          }
+        ],
+        "conditional_options": [
+          {
+            "option": "--vector-design",
+            "input_field": "assembly_mode",
+            "equals": "vector_cloning"
+          }
+        ],
+        "binding_scope": {
+          "workflow": "gene-assembly-workflow",
+          "phase_id": "assembly-primer-design"
+        }
+      },
+      {
+        "path": "scripts/validate_primers.py",
+        "allowed_options": [
+          "--input",
+          "--design-json",
+          "--sequence"
+        ],
+        "required_options": [
+          "--input"
+        ],
+        "argv_template": [
+          "--input",
+          "/home/user/bucket/{sequence_output_slug}_primer_design.json"
+        ]
+      },
+      {
+        "path": "scripts/plan_split_strategies.py",
+        "allowed_options": [
+          "--input",
+          "--count",
+          "--output",
+          "--gene-name",
+          "--host",
+          "--vector",
+          "--allow-remote-evidence"
+        ],
+        "required_options": [
+          "--input",
+          "--count",
+          "--output",
+          "--gene-name",
+          "--host",
+          "--vector"
+        ],
+        "argv_template": [
+          "--input",
+          "/home/user/bucket/{sequence_output_slug}_optimized.fasta",
+          "--count",
+          "3",
+          "--output",
+          "/home/user/bucket/{sequence_output_slug}_split_strategy_comparison.json",
+          "--gene-name",
+          "{requested_target}",
+          "--host",
+          "{confirmed_expression_host}",
+          "--vector",
+          "{target_vector}"
+        ],
+        "exact_cli_bindings": [
+          {
+            "option": "--host",
+            "input_field": "confirmed_expression_host"
+          },
+          {
+            "option": "--vector",
+            "input_field": "target_vector"
+          }
+        ],
+        "binding_scope": {
+          "workflow": "gene-assembly-workflow",
+          "phase_id": "assembly-strategy-comparison"
+        }
+      }
+    ],
+    "activation": "stage_skill",
+    "shell_policy": "literal_quotes",
+    "lineage_checks": []
+  }
+}

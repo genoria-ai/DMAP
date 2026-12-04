@@ -1,0 +1,12 @@
+{
+  "task_id": "T16",
+  "request_schema": "dmap-rule-request-1",
+  "goal": "tip_schedule",
+  "method": "Golden Gate",
+  "inputs": {
+    "sequence": "fixtures/S7_OMEGA_redesigned_5targets.fasta",
+    "recipe": "fixtures/S2_GoldenGate_reaction_reference.json"
+  },
+  "replicates": 8,
+  "tip_mode": "eight_channel"
+}

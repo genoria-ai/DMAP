@@ -1,0 +1,30 @@
+{
+  "task_id": "T14",
+  "request_schema": "dmap-rule-request-1",
+  "goal": "artifact_repair",
+  "method": null,
+  "input_sha256": {
+    "scenario": "ef28ff8f50e131ce885c3251bcac9a16fe4df70f023cf7f1f20225236a39732a"
+  },
+  "request_sha256": "0ff79dc2939344c535e3b6b088186f80d563166f6494fa29e2104bba6d0c8934",
+  "workflow_profile_sha256": "ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4",
+  "repair_profile_sha256": "6a0d8407ea707f2516069dd08dfec74818267f72ad9d8bab50f38d198bfdfad4",
+  "tools_config_sha256": "fae41004c90030363f495e1b7bfad6517ac5c34b2290c7b717957bd7c1545eee",
+  "source_sha256": {
+    "rule_baseline/common.py": "9c8596558c6437569c69434431ee753c39eb9576c49bdf2f7d53e0d734cbc1a1",
+    "rule_baseline/design_adapter.py": "713478749a9e5db58b32b1827cb1c7cc20fe78c77e5502c58392be0fc75325b5",
+    "rule_baseline/device_renderer.py": "9f4be14c148be599fecfb59d981d73918c2723916c619186ea4257a668d12cbe",
+    "rule_baseline/device_workflow.py": "1ef5fc2430cc1e1d3bf82378e5bffebf0d3ed6f77fec72d42f48daa65be69643",
+    "rule_baseline/dnachisel_adapter.py": "dadbf1221480ad9df410b584459917df1b4920844047975f0433ef6b6f2097dd",
+    "rule_baseline/generic_rule.py": "ffa2aaf32a2f64b9c110d5f1b5672e1ecad9017dcad0b90c05a209ab63f47264",
+    "rule_baseline/operations.py": "be75d9dd61445f97668dd8cac5813f4cdad4b18b8cd2c3a587c78005e4b72359",
+    "rule_baseline/run_workflow.py": "604a0ae61fdaa3f0c5c7d79d93f01274a59598548d210a1c3d8946fb86b50285",
+    "rule_baseline/runtime.py": "87b76ee0640c92a84b74b0810c6af27fef73a00c190d71ae42825950a9fa435d",
+    "shared_tools/device_contract.py": "0c0a453f3d7499fb640b1aa01a1bfdf34dcd453bc6533ea4bd8375466bb9d30d",
+    "shared_tools/device_validator.py": "c2d8084f2afe4708e40025c36afdfa7ae56f4ffbf70ecef1f4b6c7c85a1616ec"
+  },
+  "python": "3.12.10",
+  "run_kind": "development_or_new_prospective_run_not_historical_S13",
+  "tool_match_to_dmap": "unverified_until_DMAP_uses_same_sources_and_settings",
+  "formal_score_status": "pending_independent_review"
+}

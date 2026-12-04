@@ -1,0 +1,61 @@
+{
+  "run_id": "9773795a-0209-4bc1-a2a8-2b934a32930e",
+  "controlled_route_downloads": [
+    {
+      "file_name": "yfp_sequence_review_payload.json",
+      "http_status": 200,
+      "response_bytes": 8951,
+      "matches_run_artifact": false,
+      "http_response_sha256": "f91e02af1ba867082466b48d3f9e0199296446429e15f1f4af49664fbe42fb5d"
+    },
+    {
+      "file_name": "yfp_reference.fasta",
+      "http_status": 200,
+      "response_bytes": 1433,
+      "matches_run_artifact": true,
+      "http_response_sha256": "0fc361bdb09e5b93812eb43148aeb877d27d752c1410db193f5783bf432388cc"
+    },
+    {
+      "file_name": "yfp_sequence_candidates.json",
+      "http_status": 200,
+      "response_bytes": 3707,
+      "matches_run_artifact": true,
+      "http_response_sha256": "cf98d406fe44c2f3a56e296bdcf80957f75767fb9dc393eeddf9a73ea250d15a"
+    },
+    {
+      "file_name": "yfp_sequence_identity.json",
+      "http_status": 200,
+      "response_bytes": 668,
+      "matches_run_artifact": true,
+      "http_response_sha256": "3f66ccd49a26228703acc65558ef579467efc867cf135e323e0773b633ca70af"
+    },
+    {
+      "file_name": "yfp_sequence_identity_approval_receipt.json",
+      "http_status": 200,
+      "response_bytes": 970,
+      "matches_run_artifact": true,
+      "http_response_sha256": "efce58ea87c59f3bbacad6af9fe1434bf5d42357dca4cd68a93df15b896540e5"
+    },
+    {
+      "file_name": "yfp_sequence_identity_approved.json",
+      "http_status": 200,
+      "response_bytes": 670,
+      "matches_run_artifact": true,
+      "http_response_sha256": "494951cf1c43f067b42bab2daa36500429f595ecd1f64e920e5d6854353178dc"
+    },
+    {
+      "file_name": "yfp_optimized.fasta",
+      "http_status": 200,
+      "response_bytes": 1281,
+      "matches_run_artifact": true,
+      "http_response_sha256": "21534f662ecac3b1e6571cd073a60cd21d6baa71e6286fcb0f80a889057a8ca6"
+    },
+    {
+      "file_name": "yfp_optimized.json",
+      "http_status": 200,
+      "response_bytes": 4245,
+      "matches_run_artifact": false,
+      "http_response_sha256": "47a468ef0783556faa619fe69bf39b46258dd091a63bb6a2726ffd75b1a2cbbc"
+    }
+  ]
+}

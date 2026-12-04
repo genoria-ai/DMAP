@@ -1,0 +1,543 @@
+{
+  "schema_version": "skill_interaction_contract.v1",
+  "contract_id": "vector-assembly-design.interactions.v1",
+  "owner_skill": "vector-assembly-design",
+  "parameter_catalog": {
+    "vector_name_or_accession": {
+      "label": "Exact vector name, version, or accession",
+      "type": "text",
+      "required": true,
+      "placeholder": "For example, an exact catalog name or INSDC accession"
+    },
+    "vector_name": {
+      "label": "Vector name or record identifier",
+      "type": "text",
+      "required": true,
+      "placeholder": "Exact vector name and version"
+    },
+    "site_5": {
+      "label": "5-prime linearization site",
+      "type": "text",
+      "required": true,
+      "placeholder": "Restriction site or exact junction identifier"
+    },
+    "site_3": {
+      "label": "3-prime linearization site",
+      "type": "text",
+      "required": true,
+      "placeholder": "Restriction site or exact junction identifier"
+    },
+    "site_5_position": {
+      "label": "5-prime site position (zero-based)",
+      "type": "number",
+      "required": true,
+      "coerce": "integer",
+      "min": 0,
+      "step": 1
+    },
+    "site_3_position": {
+      "label": "3-prime site position (zero-based)",
+      "type": "number",
+      "required": true,
+      "coerce": "integer",
+      "min": 0,
+      "step": 1
+    },
+    "junction_start": {
+      "label": "Replacement start or insertion coordinate (zero-based)",
+      "type": "number",
+      "required": true,
+      "coerce": "integer",
+      "min": 0,
+      "step": 1
+    },
+    "junction_end": {
+      "label": "Replacement end coordinate (zero-based)",
+      "type": "number",
+      "required": true,
+      "coerce": "integer",
+      "min": 0,
+      "step": 1
+    },
+    "n_terminal_tag": {
+      "label": "N-terminal tag or fusion",
+      "type": "select",
+      "required": true,
+      "coerce": "boolean",
+      "options": [
+        {
+          "label": "No N-terminal tag or fusion",
+          "value": "false"
+        },
+        {
+          "label": "N-terminal tag or fusion is present",
+          "value": "true"
+        }
+      ]
+    },
+    "c_terminal_tag": {
+      "label": "C-terminal tag or fusion",
+      "type": "select",
+      "required": true,
+      "coerce": "boolean",
+      "options": [
+        {
+          "label": "No C-terminal tag or fusion",
+          "value": "false"
+        },
+        {
+          "label": "C-terminal tag or fusion is present",
+          "value": "true"
+        }
+      ]
+    },
+    "expect_insert_start": {
+      "label": "Insert retains its start codon",
+      "type": "select",
+      "required": true,
+      "coerce": "boolean",
+      "options": [
+        {
+          "label": "Retain the insert start codon",
+          "value": "true"
+        },
+        {
+          "label": "Omit the insert start codon",
+          "value": "false"
+        }
+      ]
+    },
+    "expect_insert_stop": {
+      "label": "Insert retains its stop codon",
+      "type": "select",
+      "required": true,
+      "coerce": "boolean",
+      "options": [
+        {
+          "label": "Retain the insert stop codon",
+          "value": "true"
+        },
+        {
+          "label": "Omit the insert stop codon",
+          "value": "false"
+        }
+      ]
+    },
+    "bases_before_insert": {
+      "label": "Coding bases before the insert (multiple of three)",
+      "type": "number",
+      "required": true,
+      "coerce": "integer",
+      "multiple_of": 3,
+      "min": 0,
+      "step": 1
+    },
+    "frame_offset": {
+      "label": "Reading-frame offset",
+      "type": "number",
+      "required": true,
+      "coerce": "integer",
+      "min": 0,
+      "max": 0,
+      "step": 1
+    },
+    "selection_marker": {
+      "label": "Vector selection marker",
+      "type": "text",
+      "required": true,
+      "placeholder": "Marker encoded by the exact vector record"
+    },
+    "plate_antibiotic": {
+      "label": "Selection-plate antibiotic",
+      "type": "text",
+      "required": true,
+      "placeholder": "For example: kanamycin"
+    },
+    "plate_antibiotic_concentration_ug_ml": {
+      "label": "Plate antibiotic concentration (micrograms per milliliter)",
+      "type": "number",
+      "required": true,
+      "min": 0.1,
+      "step": 0.1
+    },
+    "selection_confirmation_basis": {
+      "label": "Selection evidence or confirmation basis",
+      "type": "select",
+      "required": true,
+      "options": [
+        {
+          "label": "Vector map",
+          "value": "vector_map"
+        },
+        {
+          "label": "Resolved vector record",
+          "value": "resolved_vector_record"
+        },
+        {
+          "label": "Explicit user confirmation",
+          "value": "user_confirmed"
+        }
+      ]
+    },
+    "selection_evidence_reference": {
+      "label": "Selection evidence reference",
+      "type": "textarea",
+      "required": true,
+      "placeholder": "Identify the vector map, resolved record, or explicit laboratory confirmation supporting the marker and plate condition."
+    }
+  },
+  "interactions": {
+    "junction_definition": {
+      "kind": "input",
+      "review_type": "vector_input_required",
+      "summary": "A verified insertion junction is required",
+      "reasoning": "Define the junction on the exact resolved circular vector using a restriction-site pair or exact zero-based coordinates. This input is used by the canonical junction producer and is not treated as sequence evidence.",
+      "required_field_policy": "exact",
+      "required_fields": [
+        "junction_sites_or_coordinates"
+      ],
+      "actions": [
+        {
+          "id": "provide_vector_junction",
+          "label": "Choose the insertion junction",
+          "description": "Use a restriction-site pair or exact zero-based coordinates on the resolved circular vector. Equal coordinates describe a one-point insertion.",
+          "variant": "primary",
+          "resume_kind": "typed_params",
+          "input_kind": "insertion_junction",
+          "conditional_requirements": [
+            {
+              "when": {
+                "field": "junction_mode",
+                "equals": "restriction_sites"
+              },
+              "required": [
+                "site_5",
+                "site_3"
+              ]
+            },
+            {
+              "when": {
+                "field": "junction_mode",
+                "equals": "coordinates"
+              },
+              "required": [
+                "junction_start",
+                "junction_end"
+              ]
+            }
+          ],
+          "params": [
+            {
+              "name": "junction_mode",
+              "label": "Junction definition",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "label": "Restriction-site pair",
+                  "value": "restriction_sites"
+                },
+                {
+                  "label": "Exact coordinates",
+                  "value": "coordinates"
+                }
+              ]
+            },
+            {
+              "name": "site_5",
+              "label": "5-prime site name or motif",
+              "type": "text",
+              "required": false
+            },
+            {
+              "name": "site_3",
+              "label": "3-prime site name or motif",
+              "type": "text",
+              "required": false
+            },
+            {
+              "name": "junction_start",
+              "label": "Replacement start or insertion coordinate (zero-based)",
+              "type": "number",
+              "required": false,
+              "coerce": "integer",
+              "min": 0,
+              "step": 1
+            },
+            {
+              "name": "junction_end",
+              "label": "Replacement end coordinate (zero-based)",
+              "type": "number",
+              "required": false,
+              "coerce": "integer",
+              "min": 0,
+              "step": 1
+            }
+          ]
+        }
+      ]
+    },
+    "vector_configuration": {
+      "kind": "input",
+      "review_type": "vector_input_required",
+      "summary": "Vector configuration requires explicit evidence",
+      "reasoning": "Provide only the unresolved cloning, frame, tag, and selection facts listed below. The canonical skill scripts verify these values against the exact vector and insert artifacts before design continues.",
+      "required_field_policy": "subset_of_parameter_catalog",
+      "required_fields": [],
+      "actions": [
+        {
+          "id": "provide_vector_configuration",
+          "label": "Provide vector configuration",
+          "description": "Enter the exact unresolved vector-cloning facts and their supporting evidence.",
+          "variant": "primary",
+          "resume_kind": "typed_params",
+          "input_kind": "vector_configuration",
+          "parameter_source": "declared_required_fields"
+        }
+      ]
+    },
+    "private_vector_configuration": {
+      "kind": "input",
+      "review_type": "vector_input_required",
+      "summary": "The exact private vector needs a reviewed configuration",
+      "reasoning": "No installed junction profile matches these exact vector bytes. Choose sites or coordinates and confirm the remaining frame and selection facts; the producer will verify them before final design approval.",
+      "required_field_policy": "exact",
+      "required_fields": [
+        "private_vector_configuration"
+      ],
+      "actions": [
+        {
+          "id": "provide_vector_configuration",
+          "label": "Confirm private-vector configuration",
+          "description": "Confirm the junction, coding-frame assumptions and selection facts for this exact uploaded vector.",
+          "variant": "primary",
+          "resume_kind": "typed_params",
+          "input_kind": "vector_configuration",
+          "conditional_requirements": [
+            {
+              "when": {
+                "field": "junction_mode",
+                "equals": "restriction_sites"
+              },
+              "required": [
+                "site_5",
+                "site_3"
+              ]
+            },
+            {
+              "when": {
+                "field": "junction_mode",
+                "equals": "coordinates"
+              },
+              "required": [
+                "junction_start",
+                "junction_end"
+              ]
+            }
+          ],
+          "params": [
+            {
+              "name": "junction_mode",
+              "label": "Junction definition",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "label": "Restriction-site pair",
+                  "value": "restriction_sites"
+                },
+                {
+                  "label": "Exact coordinates",
+                  "value": "coordinates"
+                }
+              ]
+            },
+            {
+              "name": "site_5",
+              "label": "5-prime site name or motif",
+              "type": "text",
+              "required": false
+            },
+            {
+              "name": "site_3",
+              "label": "3-prime site name or motif",
+              "type": "text",
+              "required": false
+            },
+            {
+              "name": "junction_start",
+              "label": "Replacement start or insertion coordinate (zero-based)",
+              "type": "number",
+              "required": false,
+              "coerce": "integer",
+              "min": 0,
+              "step": 1
+            },
+            {
+              "name": "junction_end",
+              "label": "Replacement end coordinate (zero-based)",
+              "type": "number",
+              "required": false,
+              "coerce": "integer",
+              "min": 0,
+              "step": 1
+            },
+            {
+              "name": "n_terminal_tag",
+              "label": "N-terminal tag or fusion",
+              "type": "select",
+              "required": true,
+              "coerce": "boolean",
+              "options": [
+                {
+                  "label": "No N-terminal tag or fusion",
+                  "value": "false"
+                },
+                {
+                  "label": "N-terminal tag or fusion is present",
+                  "value": "true"
+                }
+              ]
+            },
+            {
+              "name": "c_terminal_tag",
+              "label": "C-terminal tag or fusion",
+              "type": "select",
+              "required": true,
+              "coerce": "boolean",
+              "options": [
+                {
+                  "label": "No C-terminal tag or fusion",
+                  "value": "false"
+                },
+                {
+                  "label": "C-terminal tag or fusion is present",
+                  "value": "true"
+                }
+              ]
+            },
+            {
+              "name": "bases_before_insert",
+              "label": "Coding bases before the insert (multiple of three)",
+              "type": "number",
+              "required": true,
+              "coerce": "integer",
+              "multiple_of": 3,
+              "min": 0,
+              "step": 1
+            },
+            {
+              "name": "expect_insert_start",
+              "label": "Insert retains its start codon",
+              "type": "select",
+              "required": true,
+              "coerce": "boolean",
+              "options": [
+                {
+                  "label": "Retain the insert start codon",
+                  "value": "true"
+                },
+                {
+                  "label": "Omit the insert start codon",
+                  "value": "false"
+                }
+              ]
+            },
+            {
+              "name": "expect_insert_stop",
+              "label": "Insert retains its stop codon",
+              "type": "select",
+              "required": true,
+              "coerce": "boolean",
+              "options": [
+                {
+                  "label": "Retain the insert stop codon",
+                  "value": "true"
+                },
+                {
+                  "label": "Omit the insert stop codon",
+                  "value": "false"
+                }
+              ]
+            },
+            {
+              "name": "selection_marker",
+              "label": "Vector selection marker",
+              "type": "text",
+              "required": true,
+              "placeholder": "Marker encoded by the exact vector record"
+            },
+            {
+              "name": "plate_antibiotic",
+              "label": "Selection-plate antibiotic",
+              "type": "text",
+              "required": true,
+              "placeholder": "For example: kanamycin"
+            },
+            {
+              "name": "plate_antibiotic_concentration_ug_ml",
+              "label": "Plate antibiotic concentration (micrograms per milliliter)",
+              "type": "number",
+              "required": true,
+              "min": 0.1,
+              "step": 0.1
+            },
+            {
+              "name": "selection_confirmation_basis",
+              "label": "Selection evidence or confirmation basis",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "label": "Vector map",
+                  "value": "vector_map"
+                },
+                {
+                  "label": "Resolved vector record",
+                  "value": "resolved_vector_record"
+                },
+                {
+                  "label": "Explicit user confirmation",
+                  "value": "user_confirmed"
+                }
+              ]
+            },
+            {
+              "name": "selection_evidence_reference",
+              "label": "Selection evidence reference",
+              "type": "textarea",
+              "required": true,
+              "placeholder": "Identify the vector map, resolved record, or explicit laboratory confirmation supporting the marker and plate condition."
+            }
+          ]
+        }
+      ]
+    },
+    "final_design_approval": {
+      "kind": "review",
+      "review_type": "vector_frame_review",
+      "summary": "The exact vector-cloning PCA target is ready for review",
+      "reasoning": "The vector authority, exact circular vector, verified junction, reading-frame report, vector design, and physical PCA-target FASTA form one hash-bound evidence chain. Approval applies only to that exact chain.",
+      "required_field_policy": "none",
+      "required_fields": [],
+      "actions": [
+        {
+          "id": "approved",
+          "label": "Approve the exact vector design and continue",
+          "variant": "primary",
+          "resume_kind": "decision",
+          "effect": "approve",
+          "conditional_requirements": []
+        },
+        {
+          "id": "cancel",
+          "label": "Cancel",
+          "variant": "danger",
+          "resume_kind": "decision",
+          "effect": "cancel",
+          "conditional_requirements": []
+        }
+      ]
+    }
+  }
+}

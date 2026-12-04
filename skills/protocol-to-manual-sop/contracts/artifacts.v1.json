@@ -1,0 +1,40 @@
+{
+  "schema_version": "skill_artifacts.v1",
+  "skill_name": "protocol-to-manual-sop",
+  "artifacts": [
+    {
+      "id": "manual_sop",
+      "artifact_type": "manual_sop",
+      "stage": "manual_sop",
+      "identity_projection": "code_design_context",
+      "path_match": {
+        "name_globs": [
+          "*_manual_sop.md",
+          "*_pca_manual_sop.md"
+        ]
+      }
+    },
+    {
+      "id": "stage1_bundle_manifest",
+      "artifact_type": "stage1_bundle_manifest",
+      "stage": "manual_sop",
+      "identity_projection": "code_design_context",
+      "path_match": {
+        "exact_names": [
+          "stage1_bundle_manifest.json"
+        ]
+      }
+    },
+    {
+      "id": "stage1_review_result",
+      "artifact_type": "stage1_review_result",
+      "stage": "manual_sop",
+      "identity_projection": "code_design_context",
+      "path_match": {
+        "exact_names": [
+          "stage1_review_result.json"
+        ]
+      }
+    }
+  ]
+}

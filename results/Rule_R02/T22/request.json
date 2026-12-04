@@ -1,0 +1,16 @@
+{
+  "task_id": "T22",
+  "request_schema": "dmap-rule-request-1",
+  "goal": "device_workflow",
+  "method": "OMEGA",
+  "include_design": true,
+  "device_protocol": "Golden Gate",
+  "inputs": {
+    "sequence": "fixtures/S7_OMEGA_redesigned_5targets.fasta",
+    "recipe": "fixtures/S2_GoldenGate_reaction_reference.json",
+    "device_profile": "shared_rules/device_profile.json",
+    "approved_contract": "device_contracts/T22_approved_contract.json"
+  },
+  "select_ids": "all",
+  "replicates": 4
+}

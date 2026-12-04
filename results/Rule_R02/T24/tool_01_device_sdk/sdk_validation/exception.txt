@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/tmp/aio-dna-v15-rule-20261126/package/shared_tools/device_validator.py", line 115, in validate
+    context = namespace["build_protocol"]()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/aio-dna-v15-rule-20261126/package/runs/Rule_R02_20261126/T24/device_attempt_1_faulted_faulted.py", line 17, in build_protocol
+    getattr(pip, step['method'])(volume=step['volume_uL'], source_wells=sources[step['source']], dest_wells=plate[step['destination']], tiprack=tips, use_new_tip='always', aspirate_flow_rate=5, dispense_flow_rate=5)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Pipette' object has no attribute 'transfer_invalid'

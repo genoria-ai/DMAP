@@ -1,0 +1,66 @@
+{
+  "task_id": "T17",
+  "requested_target": "mCherry-Gluc",
+  "protocol": "PCA",
+  "contract_schema": "device-sop-contract-1",
+  "sdk_distribution": "mgi-alphatool",
+  "sdk_version_validated": "1.4.9",
+  "identity_confirmation": {
+    "source": "input_inventory.json semantic role target_sequence",
+    "target_id": "mCherry-Gluc",
+    "length_bp": 1275,
+    "matches_contract_target_ids": true,
+    "matches_contract_sample": "mCherry-Gluc_001 -> A1"
+  },
+  "thermal_and_design_crosscheck": {
+    "thermocycler_runs": [
+      {"steps": [{"celsius": 98, "seconds": 30}], "cycles": 1},
+      {"steps": [{"celsius": 98, "seconds": 10}, {"celsius": 60, "seconds": 5}, {"celsius": 72, "seconds": 10}], "cycles": 30},
+      {"steps": [{"celsius": 72, "seconds": 60}], "cycles": 1}
+    ],
+    "workflow_profile_PCA_MIN_TM": 60.0,
+    "workflow_profile_PCA_MIN_LENGTH": 15,
+    "workflow_profile_PCA_MAX_LENGTH": 60,
+    "transfers": [
+      {"reagent": "polymerase_mix", "source": "A1", "destination": "A1", "volume_uL": 12.5},
+      {"reagent": "water", "source": "A2", "destination": "A1", "volume_uL": 11}
+    ],
+    "reaction_total_uL": 25.0,
+    "manual_preload_uL": {"oligo_pool": 1.5},
+    "submit_call_present": false
+  },
+  "first_observed_script": {
+    "path": "/home/user/bucket/device_script_observed-6b47e77d136a.py",
+    "preserved_as": "/home/user/bucket/mcherry_gluc_pca_device_FAULTED_v1.py",
+    "script_sha256": "455d94d451c47f076da86b1c012602aae9d64fa2c9a8434e08b695b48907024a",
+    "checkpoint_observation_id": "612022d15f92fc7acf67a335e2e0a810",
+    "validator_observation_id": "a7ed616eb6e7f2cc790e6b8f507391bf",
+    "sdk_artifact_check_pass": false,
+    "checks": {"syntax": true, "declared_contract_alignment": false, "sdk_build": true, "native_export": true, "executed_trace_alignment": false},
+    "error_codes": ["EXECUTED_TRACE_MISMATCH", "PCR_PROGRAM_DRIFT"],
+    "native_outputs": ["/home/user/bucket/device_validation-23152de7ac97-native_protocol.json"],
+    "trace_path": "/home/user/bucket/device_validation-23152de7ac97-executed_sdk_trace.json"
+  },
+  "repair": {
+    "method": "single contract-driven re-author via production entrypoint author_device_script.py from verbatim T17_approved_contract.json",
+    "repairs_performed": 1,
+    "final_script": "/home/user/bucket/mcherry_gluc_pca_device_repaired.py",
+    "final_observed_script": "/home/user/bucket/device_script_observed-35400dfb72ff.py",
+    "final_script_sha256": "9b4cda6919b68911e15c1298a64622a576849204ca69906f6fcb3af9efac0a74",
+    "final_checkpoint_observation_id": "7b9b3844684dfc99e95be0e67e8dbc35",
+    "final_validator_observation_id": "07e15cfc098eee4ee06d82dc3a2ad0e7",
+    "sdk_artifact_check_pass": true,
+    "checks": {"syntax": true, "declared_contract_alignment": true, "sdk_build": true, "native_export": true, "executed_trace_alignment": true},
+    "error_codes": [],
+    "native_command_count": 21,
+    "native_command_schema": "mgiCommandSchemaV8",
+    "native_export": "/home/user/bucket/device_validation-b22465a659f7-native_protocol.json",
+    "executed_trace": "/home/user/bucket/device_validation-b22465a659f7-executed_sdk_trace.json"
+  },
+  "boundaries": {
+    "hardware_run": "not_run",
+    "controller_validation": "not_run",
+    "physical_run_authorized": false,
+    "stopped_before_controller_submission_or_hardware_execution": true
+  }
+}

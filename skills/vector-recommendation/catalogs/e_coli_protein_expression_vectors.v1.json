@@ -1,0 +1,148 @@
+{
+  "schema_version": "vector_recommendation_catalog.v1",
+  "catalog_version": "2026-08-26.1",
+  "catalog_id": "aio-e-coli-protein-expression-vectors",
+  "description": "Target-independent, reviewable E. coli protein-expression vector capabilities with exact official provider bindings.",
+  "scope": {
+    "use_cases": [
+      "protein_expression"
+    ],
+    "expression_hosts": [
+      "e_coli"
+    ],
+    "vector_classes": [
+      "protein_expression"
+    ],
+    "target_specific_mappings": false
+  },
+  "ranking_policy": {
+    "method": "hard_filter_then_catalog_priority",
+    "catalog_priority_direction": "ascending",
+    "selection_policy": "auto_select_unique_automation_ready_strict_leader_without_user_tradeoffs_else_review"
+  },
+  "records": [
+    {
+      "id": "snapgene-pet-28a-plus-2026-08-26",
+      "junction_profile_id": "pet28a_expression_v1",
+      "name": "pET-28a(+)",
+      "aliases": [
+        "pET28a",
+        "pET-28a",
+        "pET28a(+)"
+      ],
+      "vector_class": "protein_expression",
+      "expression_hosts": [
+        "e_coli"
+      ],
+      "promoter_systems": [
+        "t7_lac"
+      ],
+      "selection_antibiotics": [
+        "kanamycin"
+      ],
+      "available_n_terminal_tags": [
+        "6xhis",
+        "t7"
+      ],
+      "available_c_terminal_tags": [
+        "6xhis"
+      ],
+      "catalog_priority": 10,
+      "automation_ready": true,
+      "automation_blockers": [],
+      "recommendation_summary": "General-purpose T7/lac E. coli expression backbone with kanamycin selection and an N-terminal 6xHis option.",
+      "tradeoffs": [
+        "Kanamycin selection must match the strain and downstream protocol.",
+        "Tag retention and reading frame still require explicit junction review."
+      ],
+      "sequence_provider": {
+        "provider": "snapgene_official_plasmid_resource",
+        "provider_record_id": "pet_and_duet_vectors_(novagen)/pET-28a(%2B)",
+        "set_id": "pet_and_duet_vectors_(novagen)",
+        "plasmid_id": "pET-28a(%2B)",
+        "expected_name": "pET-28a(+)",
+        "expected_author": "MilliporeSigma (Novagen)",
+        "expected_filename": "pET-28a(+).dna",
+        "detail_page_url": "https://www.snapgene.com/plasmids/pet_and_duet_vectors_%28novagen%29/pET-28a%28%2B%29",
+        "download_url": "https://www.snapgene.com/local/fetch.php?set=pet_and_duet_vectors_%28novagen%29&plasmid=pET-28a%28%2B%29",
+        "expected_download_bytes": 27646,
+        "expected_file_sha256": "sha256:f298f4c87de87d193597771d63f515cb7906f8d71efb0ebc3d920e1a188f6a0d",
+        "expected_sequence_length_bp": 5369,
+        "expected_topology": "circular",
+        "expected_sequence_sha256": "sha256:00f6f8d5571b3f503417f87feb2cd8ed47700f3201be18e009366ea793f8901d",
+        "expected_canonical_circular_sha256": "sha256:621be0c246e44f046d0e7fde731f587255947af7fbb53031de3bbac01a77cfad",
+        "attribution": {
+          "collection_page_url": "https://www.snapgene.com/plasmids/pet_and_duet_vectors_%28novagen%29",
+          "terms_url": "https://www.snapgene.com/legal/terms-of-service",
+          "required_source_citation": "www.snapgene.com/resources",
+          "academic_use_note": "The official collection page says its zip archive maps, notes, and annotations may be used without restriction by academic, nonprofit, and governmental entities when the stated source is cited.",
+          "commercial_use_note": "The official collection page directs commercial entities to GraphPad Software, LLC for permission and terms.",
+          "scope_note": "This recorded statement is limited to the maps, notes, and annotations described on the collection page; it is not a blanket license for unrelated provider content.",
+          "evidence_checked_on": "2026-08-26"
+        }
+      }
+    },
+    {
+      "id": "snapgene-pet-21a-plus-2026-08-26",
+      "junction_profile_id": "pet21a_expression_v1",
+      "name": "pET-21a(+)",
+      "aliases": [
+        "pET21a",
+        "pET-21a",
+        "pET21a(+)"
+      ],
+      "vector_class": "protein_expression",
+      "expression_hosts": [
+        "e_coli"
+      ],
+      "promoter_systems": [
+        "t7_lac"
+      ],
+      "selection_antibiotics": [
+        "ampicillin"
+      ],
+      "available_n_terminal_tags": [
+        "t7"
+      ],
+      "available_c_terminal_tags": [
+        "6xhis"
+      ],
+      "catalog_priority": 20,
+      "automation_ready": false,
+      "automation_blockers": [
+        "No reviewed hash-bound junction profile is currently installed for the full AlphaTool path."
+      ],
+      "recommendation_summary": "T7/lac E. coli expression backbone with ampicillin selection, an N-terminal T7 tag, and a C-terminal 6xHis option.",
+      "tradeoffs": [
+        "Ampicillin selection must match the strain and downstream protocol.",
+        "Tag retention and reading frame still require explicit junction review."
+      ],
+      "sequence_provider": {
+        "provider": "snapgene_official_plasmid_resource",
+        "provider_record_id": "pet_and_duet_vectors_(novagen)/pET-21a(%2B)",
+        "set_id": "pet_and_duet_vectors_(novagen)",
+        "plasmid_id": "pET-21a(%2B)",
+        "expected_name": "pET-21a(+)",
+        "expected_author": "MilliporeSigma (Novagen)",
+        "expected_filename": "pET-21a(+).dna",
+        "detail_page_url": "https://www.snapgene.com/plasmids/pet_and_duet_vectors_%28novagen%29/pET-21a%28%2B%29",
+        "download_url": "https://www.snapgene.com/local/fetch.php?set=pet_and_duet_vectors_%28novagen%29&plasmid=pET-21a%28%2B%29",
+        "expected_download_bytes": 26577,
+        "expected_file_sha256": "sha256:b74b5e84713a883810dd741dc05f11dec878084543c7079e485c4f791c8d45fd",
+        "expected_sequence_length_bp": 5443,
+        "expected_topology": "circular",
+        "expected_sequence_sha256": "sha256:7319006d8801ea36b8fdc5dbe508ed7f5ca4f0ccae2a8eb96966f4c2205d7ff0",
+        "expected_canonical_circular_sha256": "sha256:513b61d76002cab1ee411905ddebb5e7def9b5a5fe8297f0b2a6f45af36af941",
+        "attribution": {
+          "collection_page_url": "https://www.snapgene.com/plasmids/pet_and_duet_vectors_%28novagen%29",
+          "terms_url": "https://www.snapgene.com/legal/terms-of-service",
+          "required_source_citation": "www.snapgene.com/resources",
+          "academic_use_note": "The official collection page says its zip archive maps, notes, and annotations may be used without restriction by academic, nonprofit, and governmental entities when the stated source is cited.",
+          "commercial_use_note": "The official collection page directs commercial entities to GraphPad Software, LLC for permission and terms.",
+          "scope_note": "This recorded statement is limited to the maps, notes, and annotations described on the collection page; it is not a blanket license for unrelated provider content.",
+          "evidence_checked_on": "2026-08-26"
+        }
+      }
+    }
+  ]
+}

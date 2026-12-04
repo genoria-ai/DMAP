@@ -1,0 +1,114 @@
+{
+  "runs": [
+    "R02",
+    "R03",
+    "R04"
+  ],
+  "note": "qwen3.8-flash, 3 complete independent suites, sealed release d7992906; AIO=general agent, RULE=deterministic reference (hand-coded, ~100% by construction); single-reviewer provisional, caliber A",
+  "metrics": {
+    "task_completion": {
+      "AIO_rate_by_run": {
+        "R02": 66.7,
+        "R03": 83.3,
+        "R04": 70.8
+      },
+      "AIO_mean": 73.6,
+      "AIO_range": [
+        66.7,
+        83.3
+      ],
+      "RULE_rate": 100.0
+    },
+    "parameter_fidelity": {
+      "AIO_rate_by_run": {
+        "R02": 80.3,
+        "R03": 94.3,
+        "R04": 66.2
+      },
+      "AIO_mean": 80.3,
+      "AIO_range": [
+        66.2,
+        94.3
+      ],
+      "RULE_rate": 100.0
+    },
+    "artifact_completeness": {
+      "AIO_rate_by_run": {
+        "R02": 70.1,
+        "R03": 88.1,
+        "R04": 73.1
+      },
+      "AIO_mean": 77.1,
+      "AIO_range": [
+        70.1,
+        88.1
+      ],
+      "RULE_rate": 100.0
+    },
+    "planned_detection": {
+      "AIO_rate_by_run": {
+        "R02": 37.5,
+        "R03": 50.0,
+        "R04": 45.8
+      },
+      "AIO_mean": 44.4,
+      "AIO_range": [
+        37.5,
+        50.0
+      ],
+      "RULE_rate": 95.8
+    },
+    "exposure_conditioned_detection": {
+      "AIO_rate_by_run": {
+        "R02": 69.2,
+        "R03": 70.6,
+        "R04": 61.1
+      },
+      "AIO_mean": 67.0,
+      "AIO_range": [
+        61.1,
+        70.6
+      ],
+      "RULE_rate": 95.8
+    },
+    "conditional_repair": {
+      "AIO_rate_by_run": {
+        "R02": 100.0,
+        "R03": 100.0,
+        "R04": 100.0
+      },
+      "AIO_mean": 100.0,
+      "AIO_range": [
+        100.0,
+        100.0
+      ],
+      "RULE_rate": 100.0
+    },
+    "strict_success": {
+      "AIO_rate_by_run": {
+        "R02": 45.8,
+        "R03": 50.0,
+        "R04": 41.7
+      },
+      "AIO_mean": 45.8,
+      "AIO_range": [
+        41.7,
+        50.0
+      ],
+      "RULE_rate": 95.8
+    },
+    "milestones": {
+      "AIO_rate_by_run": {
+        "R02": 63.1,
+        "R03": 74.8,
+        "R04": 64.1
+      },
+      "AIO_mean": 67.3,
+      "AIO_range": [
+        63.1,
+        74.8
+      ],
+      "RULE_rate": 99.0
+    }
+  }
+}

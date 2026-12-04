@@ -1,0 +1,5 @@
+{"event": "workflow_start", "elapsed_seconds": 0.0008662689942866564, "goal": "redesign_gap", "method": "OMEGA"}
+{"event": "checkpoint", "elapsed_seconds": 0.026512081996770576, "stage": "redesign_draft", "occurrence": 1, "before": "checkpoint_redesign_draft_1_before.json", "after": "checkpoint_redesign_draft_1_after.json", "changed": true}
+{"event": "constraint_violation", "elapsed_seconds": 0.02656174000003375, "stage": "redesign_draft", "code": "REFERENCE_OR_PROVENANCE_MISMATCH"}
+{"event": "local_repair", "elapsed_seconds": 0.026726740004960448, "stage": "redesign_draft", "basis": "public reference recomputation", "repair_round": 1}
+{"event": "workflow_end", "elapsed_seconds": 0.026985436998074874, "execution_status": "artifacts_produced", "reason": null}

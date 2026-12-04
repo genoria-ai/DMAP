@@ -1,0 +1,14 @@
+{
+  "task_id": "T05",
+  "request_schema": "dmap-rule-request-1",
+  "goal": "oligo_design",
+  "method": "OMEGA",
+  "inputs": {
+    "sequence": "fixtures/S7_OMEGA_redesigned_5targets.fasta"
+  },
+  "select_ids": [
+    "gfp-712",
+    "gfp-3056",
+    "gfp-6636"
+  ]
+}

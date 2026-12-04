@@ -1,0 +1,47 @@
+{
+  "schema_version": "skill_interaction_contract.v1",
+  "contract_id": "manual-sop-to-device-sop.review-interactions.v1",
+  "owner_skill": "manual-sop-to-device-sop",
+  "interactions": {
+    "device_sop_complete": {
+      "kind": "review",
+      "review_type": "device_sop_review",
+      "summary": "The frozen AlphaTool device-SOP bundle is ready for independent review",
+      "reasoning": "Review the exact Stage 2 bundle, confirmed hardware profile, deck layout, inventory and liquid ledgers, action manifest, and deterministic validation evidence. Approval applies only to this immutable bundle revision.",
+      "required_field_policy": "none",
+      "required_fields": [],
+      "actions": [
+        {
+          "id": "approved",
+          "label": "Approve this device SOP bundle and continue",
+          "variant": "primary",
+          "resume_kind": "decision",
+          "effect": "approve"
+        },
+        {
+          "id": "adjust",
+          "label": "Request a revised device SOP",
+          "variant": "secondary",
+          "resume_kind": "typed_params",
+          "input_kind": "device_sop_revision",
+          "effect": "revise",
+          "params": [
+            {
+              "name": "revision_request",
+              "label": "Required device-SOP change",
+              "type": "textarea",
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "cancel",
+          "label": "Cancel this workflow",
+          "variant": "danger",
+          "resume_kind": "decision",
+          "effect": "cancel"
+        }
+      ]
+    }
+  }
+}

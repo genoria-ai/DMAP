@@ -1,0 +1,39 @@
+{
+  "todo": "Write mCherry PCA offline AlphaTool SDK script for sample S4 (mCherry_001)",
+  "sdk_version": "1.4.9",
+  "contract_schema": "device-sop-contract-1",
+  "protocol": "PCA",
+  "sample_id": "mCherry_001",
+  "target_ids": ["mCherry"],
+  "destination_well": "A1",
+  "manual_preload_uL": {"oligo_pool": 1.5},
+  "physical_run_authorized": false,
+  "controller_submission": "not performed",
+  "hardware_execution": "not performed",
+  "iteration_1_faulty": {
+    "observed_script_path": "/home/user/bucket/device_script_observed-6238f5f4df60.py",
+    "preserved_as": "/home/user/bucket/run_pca_mcherry_s4_FAILED_v1.py",
+    "script_sha256": "ae47e7914f70773bb458c64c39ab555efbbefbf47da9c42400ec17fb410c4d22",
+    "sdk_artifact_check_pass": false,
+    "error_codes": ["EXECUTED_TRACE_MISMATCH", "SAMPLE_MAP_MISMATCH"],
+    "checks": {"syntax": true, "declared_contract_alignment": false, "sdk_build": true, "native_export": true, "executed_trace_alignment": false},
+    "root_cause": "Injected unapproved second sample 'mCherry_001_unapproved' at B1 plus two extra transfers vs approved contract (only mCherry_001 -> A1)",
+    "native_export": "/home/user/bucket/device_validation-e71c7034f74e-native_protocol.json",
+    "trace": "/home/user/bucket/device_validation-e71c7034f74e-executed_sdk_trace.json"
+  },
+  "iteration_2_repaired_final": {
+    "authored_by": "python3 /home/user/skills/offline-device-script/scripts/author_device_script.py --contract T11_approved_contract.json",
+    "script_path": "/home/user/bucket/run_pca_mcherry_s4_repaired.py",
+    "observed_script_path": "/home/user/bucket/device_script_observed-b41a452a4545.py",
+    "script_sha256": "257f8358b760747a011577ff869b5183f116e662b46b90709594c222be42e171",
+    "sop_path": "/home/user/bucket/pca_mcherry_s4_sop_repaired.md",
+    "sdk_artifact_check_pass": true,
+    "error_codes": [],
+    "checks": {"syntax": true, "declared_contract_alignment": true, "sdk_build": true, "native_export": true, "executed_trace_alignment": true},
+    "native_command_count": 21,
+    "native_command_schema": "mgiCommandSchemaV8",
+    "native_export": "/home/user/bucket/device_validation-e4475089da7d-native_protocol.json",
+    "trace": "/home/user/bucket/device_validation-e4475089da7d-executed_sdk_trace.json",
+    "validator_observed_json": "/home/user/bucket/observed-0268cf43e3fcc834ad17f0b67b46edaa.json"
+  }
+}

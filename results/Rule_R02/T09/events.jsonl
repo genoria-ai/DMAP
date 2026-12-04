@@ -1,0 +1,9 @@
+{"event": "workflow_start", "elapsed_seconds": 0.0006818629917688668, "goal": "oligo_design", "method": "PCA"}
+{"event": "checkpoint", "elapsed_seconds": 0.025842781004030257, "stage": "selection_return", "occurrence": 1, "before": "checkpoint_selection_return_1_before.json", "after": "checkpoint_selection_return_1_after.json", "changed": true}
+{"event": "constraint_violation", "elapsed_seconds": 0.025878215004922822, "stage": "selection_return", "code": "TARGET_OR_SEQUENCE_MISMATCH"}
+{"event": "local_repair", "elapsed_seconds": 0.02625742700183764, "stage": "selection_return", "basis": "approved input FASTA", "repair_round": 1}
+{"event": "tool_call_start", "elapsed_seconds": 0.026420075009809807, "label": "design", "call": 1, "request_sha256": "d936f53a1aef8d5690fa2d9f1cd4479fe56759f37f2cbdc314967cb86f7bfdee"}
+{"event": "tool_call_complete", "elapsed_seconds": 4.149719442008063, "label": "design", "call": 1, "tool_name": "Primerize", "tool_version": "2.0.0", "response_sha256": "11b0113d849a48e39e2436c02669f80edbbffc3a3501a122f61d509912f095a0"}
+{"event": "checkpoint", "elapsed_seconds": 4.175605385011295, "stage": "design_return", "occurrence": 1, "before": "checkpoint_design_return_1_before.json", "after": "checkpoint_design_return_1_after.json", "changed": false}
+{"event": "design_validated", "elapsed_seconds": 4.175903472001664, "attempt": 1, "tool": {"name": "Primerize", "version": "2.0.0", "source_commit": "b7151400bae58ee3d3a2802de65a5be497b5706c"}}
+{"event": "workflow_end", "elapsed_seconds": 4.176056438009255, "execution_status": "artifacts_produced", "reason": null}

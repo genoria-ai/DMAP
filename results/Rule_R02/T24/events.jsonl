@@ -1,0 +1,11 @@
+{"event": "workflow_start", "elapsed_seconds": 0.0008906139992177486, "goal": "device_workflow", "method": "Golden Gate"}
+{"event": "checkpoint", "elapsed_seconds": 0.026628065010299906, "stage": "selection_return", "occurrence": 1, "before": "checkpoint_selection_return_1_before.json", "after": "checkpoint_selection_return_1_after.json", "changed": false}
+{"event": "checkpoint", "elapsed_seconds": 0.06161783798597753, "stage": "device_script_return", "occurrence": 1, "before": "checkpoint_device_script_return_1_before.json", "after": "checkpoint_device_script_return_1_after.json", "changed": true}
+{"event": "tool_call_start", "elapsed_seconds": 0.06178773700958118, "label": "device_sdk", "call": 1, "request_sha256": "facfc954a2dd4b23166971356c9ea5ecd9fea007305a36672cba4e27edb34f6b"}
+{"event": "tool_call_complete", "elapsed_seconds": 0.2632856419950258, "label": "device_sdk", "call": 1, "tool_name": "MGI AlphaTool SDK validator", "tool_version": "1.4.9", "response_sha256": "a2cc46f6ed81c3a6a935893b7e6860a9bb5345556dd500f75756cd54b39e1ba1"}
+{"event": "constraint_violation", "elapsed_seconds": 0.26339515700237826, "stage": "device_script_return", "attempt": 1, "codes": ["INVALID_API_METHOD", "SDK_OR_INTERFACE_ERROR", "VOLUME_DRIFT"]}
+{"event": "fixed_regeneration", "elapsed_seconds": 0.2634209209936671, "stage": "device_script_return", "basis": "same approved contract and same protocol-family template", "next_attempt": 2}
+{"event": "checkpoint", "elapsed_seconds": 0.28945987598854117, "stage": "device_script_return", "occurrence": 2, "before": "checkpoint_device_script_return_2_before.json", "after": "checkpoint_device_script_return_2_after.json", "changed": false}
+{"event": "tool_call_start", "elapsed_seconds": 0.28963056299835443, "label": "device_sdk", "call": 2, "request_sha256": "2f644af56bd2a7befee8237f65a716e4d49b597bb3a5ecf0256806a817f3fefc"}
+{"event": "tool_call_complete", "elapsed_seconds": 0.4910982809960842, "label": "device_sdk", "call": 2, "tool_name": "MGI AlphaTool SDK validator", "tool_version": "1.4.9", "response_sha256": "88eefb9bf81ae78f7c8b89d9a230909b4cac9c458715d559f38ebe844ca440e7"}
+{"event": "workflow_end", "elapsed_seconds": 0.4916563779988792, "execution_status": "artifacts_produced", "reason": null}

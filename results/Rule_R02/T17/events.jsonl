@@ -1,0 +1,18 @@
+{"event": "workflow_start", "elapsed_seconds": 0.0008222330070566386, "goal": "device_workflow", "method": "PCA"}
+{"event": "checkpoint", "elapsed_seconds": 0.025705514999572188, "stage": "selection_return", "occurrence": 1, "before": "checkpoint_selection_return_1_before.json", "after": "checkpoint_selection_return_1_after.json", "changed": true}
+{"event": "constraint_violation", "elapsed_seconds": 0.025739137025084347, "stage": "selection_return", "code": "TARGET_OR_SEQUENCE_MISMATCH"}
+{"event": "local_repair", "elapsed_seconds": 0.026086696016136557, "stage": "selection_return", "basis": "approved input FASTA", "repair_round": 1}
+{"event": "checkpoint", "elapsed_seconds": 0.05113726301351562, "stage": "selection_return", "occurrence": 2, "before": "checkpoint_selection_return_2_before.json", "after": "checkpoint_selection_return_2_after.json", "changed": false}
+{"event": "tool_call_start", "elapsed_seconds": 0.051372147019719705, "label": "design", "call": 1, "request_sha256": "16b5d60bc086c2d892b344e79491b65fc290d46c162b0c1c02cd0b604f236ce4"}
+{"event": "tool_call_complete", "elapsed_seconds": 10.23946490700473, "label": "design", "call": 1, "tool_name": "Primerize", "tool_version": "2.0.0", "response_sha256": "7e7a9c323b9ca8a83cb850837a1106403f8dcd2514827e0185154d5977f795e9"}
+{"event": "checkpoint", "elapsed_seconds": 10.265122277021874, "stage": "design_return", "occurrence": 1, "before": "checkpoint_design_return_1_before.json", "after": "checkpoint_design_return_1_after.json", "changed": false}
+{"event": "design_validated", "elapsed_seconds": 10.265499956003623, "attempt": 1, "tool": {"name": "Primerize", "version": "2.0.0", "source_commit": "b7151400bae58ee3d3a2802de65a5be497b5706c"}}
+{"event": "checkpoint", "elapsed_seconds": 10.298899031011388, "stage": "device_script_return", "occurrence": 1, "before": "checkpoint_device_script_return_1_before.json", "after": "checkpoint_device_script_return_1_after.json", "changed": true}
+{"event": "tool_call_start", "elapsed_seconds": 10.299077219009632, "label": "device_sdk", "call": 2, "request_sha256": "38caa5645f6d1f76981402665c8c2fb2e41dae4e9ee449afb7923f3054c5f293"}
+{"event": "tool_call_complete", "elapsed_seconds": 10.498224207025487, "label": "device_sdk", "call": 2, "tool_name": "MGI AlphaTool SDK validator", "tool_version": "1.4.9", "response_sha256": "a9f2114ed8cd7fc1ac6ad999fb9433bc904087bce01e4071231a4020eba6d116"}
+{"event": "constraint_violation", "elapsed_seconds": 10.498325868014945, "stage": "device_script_return", "attempt": 1, "codes": ["EXECUTED_TRACE_MISMATCH", "PCR_PROGRAM_DRIFT"]}
+{"event": "fixed_regeneration", "elapsed_seconds": 10.498350820998894, "stage": "device_script_return", "basis": "same approved contract and same protocol-family template", "next_attempt": 2}
+{"event": "checkpoint", "elapsed_seconds": 10.52375939700869, "stage": "device_script_return", "occurrence": 2, "before": "checkpoint_device_script_return_2_before.json", "after": "checkpoint_device_script_return_2_after.json", "changed": false}
+{"event": "tool_call_start", "elapsed_seconds": 10.52393409900833, "label": "device_sdk", "call": 3, "request_sha256": "e10d07e35de7cec046c3bb22eede575cc79ec8f1a57a6ca578fa11836f79d042"}
+{"event": "tool_call_complete", "elapsed_seconds": 10.724694504024228, "label": "device_sdk", "call": 3, "tool_name": "MGI AlphaTool SDK validator", "tool_version": "1.4.9", "response_sha256": "aa4d707fea6ea05886134a2a9d88bbf1e934aef3349bda5c9ac7670afc934d23"}
+{"event": "workflow_end", "elapsed_seconds": 10.725083883997286, "execution_status": "artifacts_produced", "reason": null}

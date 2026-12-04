@@ -1,0 +1,87 @@
+{
+  "schema_version": "skill_interaction_contract.v1",
+  "contract_id": "uniprot-search.sequence-source-input.v1",
+  "owner_skill": "uniprot-search",
+  "interactions": {
+    "exact_sequence_source": {
+      "kind": "input",
+      "review_type": "input_required",
+      "summary": "An exact sequence source is required",
+      "reasoning": "The completed source-resolution attempt did not produce an eligible full-length sequence-bearing record. Provide one exact accession or verified sequence source so identity resolution can be rerun without substituting a related target.",
+      "required_field_policy": "exact",
+      "required_fields": [
+        "exact_cds_sequence_or_fasta"
+      ],
+      "actions": [
+        {
+          "id": "provide_sequence_accession",
+          "label": "Enter an exact sequence accession",
+          "description": "Enter a versioned CDS or nucleotide accession that identifies the exact sequence-bearing record.",
+          "variant": "primary",
+          "resume_kind": "typed_params",
+          "input_kind": "exact_sequence_accession",
+          "params": [
+            {
+              "name": "sequence_accession",
+              "label": "Versioned CDS or nucleotide accession",
+              "type": "text",
+              "required": true,
+              "placeholder": "For example: NM_000000.1 or AB123456.1"
+            }
+          ]
+        },
+        {
+          "id": "upload_fasta_files",
+          "label": "Upload a FASTA file",
+          "description": "Upload the exact DNA or protein sequence as a FASTA file; the uploaded bytes are retained as evidence.",
+          "variant": "secondary",
+          "resume_kind": "verified_upload",
+          "input_kind": "verified_sequence_upload",
+          "upload_policy": {
+            "accept": [".fasta", ".fa", ".fna", ".faa"],
+            "multiple": true,
+            "max_files": 10,
+            "confirmation_policy": {
+              "mode": "none",
+              "required_for_extensions": []
+            }
+          }
+        },
+        {
+          "id": "paste_sequences",
+          "label": "Paste sequences",
+          "description": "Paste one or more DNA or protein sequences, with FASTA headers when available.",
+          "variant": "secondary",
+          "resume_kind": "typed_params",
+          "input_kind": "pasted_sequences",
+          "params": [
+            {
+              "name": "sequence_text",
+              "label": "DNA or protein sequence",
+              "type": "textarea",
+              "required": true,
+              "placeholder": "Paste sequence text or one or more FASTA records"
+            }
+          ]
+        },
+        {
+          "id": "clarify_requirements",
+          "label": "Clarify the requested target",
+          "description": "Provide an exact target name, variant, organism, or accession before source resolution is retried.",
+          "variant": "secondary",
+          "resume_kind": "typed_params",
+          "input_kind": "target_clarification",
+          "params": [
+            {
+              "name": "target_clarification",
+              "label": "Exact target clarification",
+              "type": "textarea",
+              "required": true,
+              "placeholder": "Specify the exact target, variant, organism, or accession"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

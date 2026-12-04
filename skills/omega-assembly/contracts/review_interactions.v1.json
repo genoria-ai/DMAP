@@ -1,0 +1,47 @@
+{
+  "schema_version": "skill_interaction_contract.v1",
+  "contract_id": "omega-assembly.review-interactions.v1",
+  "owner_skill": "omega-assembly",
+  "interactions": {
+    "design_complete": {
+      "kind": "review",
+      "review_type": "assembly_review",
+      "summary": "The validated multi-part assembly design is ready for review",
+      "reasoning": "Review the exact construct targets, junctions, oligos, reconstruction checks, and provenance evidence. Approval applies only to the complete validated design revision shown on this card.",
+      "required_field_policy": "none",
+      "required_fields": [],
+      "actions": [
+        {
+          "id": "approved",
+          "label": "Approve this assembly design and continue",
+          "variant": "primary",
+          "resume_kind": "decision",
+          "effect": "approve"
+        },
+        {
+          "id": "adjust",
+          "label": "Request a revised assembly design",
+          "variant": "secondary",
+          "resume_kind": "typed_params",
+          "input_kind": "assembly_design_revision",
+          "effect": "revise",
+          "params": [
+            {
+              "name": "revision_request",
+              "label": "Required design change",
+              "type": "textarea",
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "cancel",
+          "label": "Cancel this assembly design",
+          "variant": "danger",
+          "resume_kind": "decision",
+          "effect": "cancel"
+        }
+      ]
+    }
+  }
+}

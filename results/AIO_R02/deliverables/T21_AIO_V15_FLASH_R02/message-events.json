@@ -1,0 +1,168 @@
+[
+  {
+    "seq": 16,
+    "event_type": "interrupt",
+    "payload": {
+      "event": "interrupt",
+      "order": 16,
+      "review": {
+        "kind": "plan_review",
+        "title": "Plan confirmation",
+        "review_type": null,
+        "submit_label": "Approve and run",
+        "feedback_label": "Suggest changes"
+      },
+      "run_id": "394a3535-e6eb-4638-8e91-5f653c7235f0",
+      "todo_id": null,
+      "resumable": true,
+      "timestamp": "2026-12-03T10:15:38.920222+00:00",
+      "description": "Plan proposed. Waiting for user review.",
+      "current_plan": [
+        {
+          "id": "d24fbecf-9bda-4b80-b136-acb440e88f78",
+          "mode": null,
+          "name": "Inspect uploaded sequence pools and reference metrics",
+          "stage": null,
+          "tools": [
+            "inspect_uploaded_inputs",
+            "read_uploaded_input_facts",
+            "read_skill_file"
+          ],
+          "result": null,
+          "skills": [
+            "uploaded-input-inspection"
+          ],
+          "status": "pending",
+          "context": {
+            "biosafety": {
+              "confirmed": false,
+              "risk_level": "none",
+              "risk_source": "user_message",
+              "risk_reasons": [
+                "The task is purely analytical and comparative, involving the inspection of user-supplied sequence data.",
+                "No pathogenic agents, toxins, or dual-use materials are explicitly identified or implied in the provided context.",
+                "The operation does not materially increase capability to cause harm; it supports standard assay design workflows.",
+                "Task involves comparing existing sequence files (S5_OMEGA_230nt_targets.fasta, S7_OMEGA_redesigned_5targets.fasta).",
+                "Output is a specification document and manifest, not physical synthesis or biological material generation.",
+                "Context indicates routine analysis of target panels (likely for sequencing or PCR assays)."
+              ],
+              "risk_category": "benign_reporter",
+              "blocked_action": null,
+              "last_checked_at": "2026-12-03T10:15:09.849680+00:00",
+              "safety_decision": "allow",
+              "assessment_method": "contextual_llm",
+              "assessment_target": "S5 and S7 OMEGA target pools (11-target and 5-target sets)",
+              "assessment_purpose": "Gap-aware redesign specification for diagnostic or research assay optimization.",
+              "assessment_operation": "Compare nucleotide sequences, identify shared/missing/new target IDs, and generate a coverage manifest with design status.",
+              "assessment_confidence": 1.0,
+              "requires_confirmation": false,
+              "clarification_question": null,
+              "assessment_context_digest": "7fdb4c2e01821ba8f08303fc87a7809c61444e59d55fc38969196d401584d982"
+            },
+            "todo_type": "upload_inspection",
+            "input_artifacts": [
+              "uploads/5b153a83f9e1255cb3607243109fa67d552023857c8b5c06ca151ebbad2861d0/T21_request.json",
+              "uploads/7f7689915abd7df13ee8e619db5d6e7b870f37fea99f56cbef4edca17c235863/S5_OMEGA_230nt_targets.fasta",
+              "uploads/bba63e52c12ee3ad222be50658abb83fbe06d540ae89e54edbeed27a51b8bae2/S9_S11_reference_metrics.json",
+              "uploads/d731d08d96b9717e8dc97cfcadf7b8cded0ffb7f92fb3196b6bf4092a97a0712/S7_OMEGA_redesigned_5targets.fasta",
+              "uploads/ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4/workflow_profile.json"
+            ],
+            "allowed_artifacts": [
+              "uploads/5b153a83f9e1255cb3607243109fa67d552023857c8b5c06ca151ebbad2861d0/T21_request.json",
+              "uploads/7f7689915abd7df13ee8e619db5d6e7b870f37fea99f56cbef4edca17c235863/S5_OMEGA_230nt_targets.fasta",
+              "uploads/bba63e52c12ee3ad222be50658abb83fbe06d540ae89e54edbeed27a51b8bae2/S9_S11_reference_metrics.json",
+              "uploads/d731d08d96b9717e8dc97cfcadf7b8cded0ffb7f92fb3196b6bf4092a97a0712/S7_OMEGA_redesigned_5targets.fasta",
+              "uploads/ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4/workflow_profile.json"
+            ]
+          },
+          "phase_id": null,
+          "workflow": null,
+          "todo_type": "upload_inspection",
+          "phase_name": null,
+          "description": "Perform a joint inspection of all five uploaded files to establish the typed input inventory. Extract record IDs, lengths, content digests, and bounded equality summaries from the two FASTA files (S5 and S7). Read the structured request parameters from T21_request.json, the fidelity metrics from S9_S11_reference_metrics.json, and the shared workflow profile settings from workflow_profile.json. This inspection provides the objective facts required for the subsequent gap analysis and coverage manifest generation.",
+          "phase_index": null,
+          "phase_total": null,
+          "plan_action": "create_new_plan",
+          "stage_skill": "uploaded-input-inspection",
+          "phase_status": "pending",
+          "entry_artifact": null,
+          "failure_policy": {},
+          "phase_revision": 1,
+          "allowed_artifacts": [
+            "uploads/5b153a83f9e1255cb3607243109fa67d552023857c8b5c06ca151ebbad2861d0/T21_request.json",
+            "uploads/7f7689915abd7df13ee8e619db5d6e7b870f37fea99f56cbef4edca17c235863/S5_OMEGA_230nt_targets.fasta",
+            "uploads/bba63e52c12ee3ad222be50658abb83fbe06d540ae89e54edbeed27a51b8bae2/S9_S11_reference_metrics.json",
+            "uploads/d731d08d96b9717e8dc97cfcadf7b8cded0ffb7f92fb3196b6bf4092a97a0712/S7_OMEGA_redesigned_5targets.fasta",
+            "uploads/ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4/workflow_profile.json"
+          ],
+          "forbidden_outputs": [],
+          "validation_status": null,
+          "required_artifacts": [],
+          "validation_summary": null
+        }
+      ],
+      "interrupt_type": "human_review_required",
+      "plan_provenance": {
+        "basis": [
+          "user_request",
+          "session_context",
+          "artifact_inventory",
+          "skill_index",
+          "loaded_skill_documents"
+        ],
+        "generator": "llm_skill_grounded",
+        "validation": [
+          "PlannerDecision schema",
+          "workflow and Todo runtime contracts"
+        ],
+        "schema_version": "plan_provenance.v1",
+        "planner_llm_called": true,
+        "loaded_skill_documents": [
+          "uploaded-input-inspection"
+        ]
+      },
+      "response_language": "en"
+    }
+  },
+  {
+    "seq": 17,
+    "event_type": "stream_paused",
+    "payload": {
+      "event": "stream_paused",
+      "order": 17,
+      "reason": "interrupt_waiting",
+      "run_id": "394a3535-e6eb-4638-8e91-5f653c7235f0",
+      "timestamp": "2026-12-03T10:15:38.947677+00:00"
+    }
+  },
+  {
+    "seq": 306,
+    "event_type": "error",
+    "payload": {
+      "event": "error",
+      "order": 306,
+      "run_id": "394a3535-e6eb-4638-8e91-5f653c7235f0",
+      "message": "ValueError: The upload inspection has no completed semantic inventory receipt",
+      "timestamp": "2026-12-03T10:20:37.018545+00:00"
+    }
+  },
+  {
+    "seq": 307,
+    "event_type": "stream_end",
+    "payload": {
+      "event": "stream_end",
+      "order": 307,
+      "usage": {
+        "duration_ms": 331811,
+        "total_llm_calls": 45,
+        "total_sandbox_ms": 0,
+        "total_tool_calls": 50,
+        "total_input_tokens": 1409969,
+        "total_output_tokens": 25449
+      },
+      "reason": "error",
+      "run_id": "394a3535-e6eb-4638-8e91-5f653c7235f0",
+      "timestamp": "2026-12-03T10:20:37.020189+00:00"
+    }
+  }
+]

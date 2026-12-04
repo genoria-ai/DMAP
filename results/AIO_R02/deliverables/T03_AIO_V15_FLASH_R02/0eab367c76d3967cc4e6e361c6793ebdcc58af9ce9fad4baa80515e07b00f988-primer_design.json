@@ -1,0 +1,352 @@
+{
+  "schema_version": "primerize_pca.v1",
+  "strategy": "PCA",
+  "assembly_method": "PCA",
+  "assembly_mode": "gene_only_pca",
+  "construct_intent": {
+    "mode": "gene_only_pca",
+    "source": "explicit_cli"
+  },
+  "gene_id": "mCherry",
+  "gene_slug": "mcherry",
+  "gene_length": 708,
+  "sequence_checksum": "sha256:138441fa7a7691a68069d406f2be10c188aff767c55fb54d6fc9816aa27dd2b5",
+  "input_sequence_sha256": "sha256:138441fa7a7691a68069d406f2be10c188aff767c55fb54d6fc9816aa27dd2b5",
+  "core_insert": {
+    "scope": "approved_optimized_core_insert",
+    "length_bp": 708,
+    "sequence_sha256": "sha256:138441fa7a7691a68069d406f2be10c188aff767c55fb54d6fc9816aa27dd2b5",
+    "target_start_0_based": 0,
+    "target_end_0_based": 708,
+    "input_binding": {
+      "status": "inferred",
+      "source": "input_only",
+      "length": 708,
+      "sha256": "sha256:138441fa7a7691a68069d406f2be10c188aff767c55fb54d6fc9816aa27dd2b5",
+      "optimization_identity_lineage": null,
+      "sequence_identity_approval": null,
+      "warnings": [
+        "upstream_sequence_hash_missing; inferred from actual primer input"
+      ]
+    }
+  },
+  "assembly_target": {
+    "scope": "core_insert",
+    "encoding_mode": "identity_target",
+    "length_bp": 708,
+    "sequence_sha256": "sha256:138441fa7a7691a68069d406f2be10c188aff767c55fb54d6fc9816aa27dd2b5",
+    "composition": {
+      "order": [
+        "core_insert"
+      ]
+    }
+  },
+  "primer_set_sha256": "sha256:167738c515411baffc77d2230a18bfbf623dc925365974a066001474630d8953",
+  "input_binding": {
+    "status": "inferred",
+    "source": "input_only",
+    "length": 708,
+    "sha256": "sha256:138441fa7a7691a68069d406f2be10c188aff767c55fb54d6fc9816aa27dd2b5",
+    "optimization_identity_lineage": null,
+    "sequence_identity_approval": null,
+    "warnings": [
+      "upstream_sequence_hash_missing; inferred from actual primer input"
+    ]
+  },
+  "design_parameters": {
+    "requested_engine": "auto",
+    "selected_engine": "primerize",
+    "native_max_bp": 1000,
+    "min_tm_c": 60.0,
+    "min_length_bp": 15,
+    "max_length_bp": 60,
+    "quality_recovery_enabled": true
+  },
+  "design_search": {
+    "schema_version": "primerize_design_search.v1",
+    "policy": "bounded_hard_quality_recovery_v1",
+    "status": "not_needed",
+    "requested_engine": "auto",
+    "selected_engine": "primerize",
+    "selected_attempt": 1,
+    "selected_primer_set_sha256": "sha256:167738c515411baffc77d2230a18bfbf623dc925365974a066001474630d8953",
+    "selected_reconstructed_target_sha256": "sha256:138441fa7a7691a68069d406f2be10c188aff767c55fb54d6fc9816aa27dd2b5",
+    "attempt_count": 1,
+    "max_attempts": 2,
+    "authoritative_validation_required": true,
+    "attempts": [
+      {
+        "attempt": 1,
+        "engine": "primerize",
+        "parameters": {
+          "min_tm_c": 60.0,
+          "min_length_bp": 15,
+          "max_length_bp": 60
+        },
+        "primer_count": 18,
+        "primer_set_sha256": "sha256:167738c515411baffc77d2230a18bfbf623dc925365974a066001474630d8953",
+        "reconstruction_status": "verified",
+        "reconstructed_target": {
+          "status": "verified",
+          "length": 708,
+          "sha256": "sha256:138441fa7a7691a68069d406f2be10c188aff767c55fb54d6fc9816aa27dd2b5",
+          "expected_length": 708,
+          "expected_sha256": "sha256:138441fa7a7691a68069d406f2be10c188aff767c55fb54d6fc9816aa27dd2b5",
+          "matches_expected": true
+        },
+        "vector_homology": {
+          "required": false,
+          "encoding_mode": "not_required",
+          "terminal_tail_status": "not_required",
+          "first_tail_sha256": "",
+          "last_tail_sha256": "",
+          "junction_binding_status": "not_required"
+        },
+        "annealing_length_conformance": {
+          "status": "verified",
+          "requested_min_bp": 15,
+          "requested_max_bp": 60,
+          "observed_min_bp": 41,
+          "observed_max_bp": 60,
+          "nonconforming_primer_indexes": []
+        },
+        "hard_quality_risk_count": 0,
+        "hard_quality_risks": [],
+        "selected": true
+      }
+    ]
+  },
+  "sequence_reconstruction": {
+    "status": "verified",
+    "reason": "ordered_oligos_reconstruct_target",
+    "length": 708,
+    "sha256": "sha256:138441fa7a7691a68069d406f2be10c188aff767c55fb54d6fc9816aa27dd2b5"
+  },
+  "source_input": "/home/user/bucket/mcherry_optimized.fasta",
+  "source_input_file_sha256": "sha256:0e5a365f7de287eb9a66f4303ea2c1d0ebd608521021cc00438f17bdb87d4d1a",
+  "source_record_id": "mCherry",
+  "preferred_record_ids": [],
+  "provenance": {
+    "sequence_identity": null,
+    "sequence_identity_approval": null,
+    "optimization_report": null,
+    "vector_design": null,
+    "vector_homology_junction": null
+  },
+  "primer_count": 18,
+  "metrics": {
+    "gene_id": "mCherry",
+    "gene_slug": "mcherry",
+    "strategy": "PCA",
+    "gene_length": 708,
+    "sequence_checksum": "sha256:138441fa7a7691a68069d406f2be10c188aff767c55fb54d6fc9816aa27dd2b5",
+    "input_sequence_sha256": "sha256:138441fa7a7691a68069d406f2be10c188aff767c55fb54d6fc9816aa27dd2b5",
+    "core_insert_length_bp": 708,
+    "core_insert_sequence_sha256": "sha256:138441fa7a7691a68069d406f2be10c188aff767c55fb54d6fc9816aa27dd2b5",
+    "assembly_target_length_bp": 708,
+    "assembly_target_sequence_sha256": "sha256:138441fa7a7691a68069d406f2be10c188aff767c55fb54d6fc9816aa27dd2b5",
+    "assembly_target_scope": "core_insert",
+    "primer_set_sha256": "sha256:167738c515411baffc77d2230a18bfbf623dc925365974a066001474630d8953",
+    "input_binding_status": "inferred",
+    "sequence_reconstruction_status": "verified",
+    "vector_homology_status": "not_required",
+    "terminal_primer_pair_status": "not_required",
+    "assembly_mode": "gene_only_pca",
+    "design_engine": "primerize",
+    "design_search_status": "not_needed",
+    "primer_count": 18,
+    "min_length": 41,
+    "max_length": 60,
+    "min_tm": 69.0,
+    "max_tm": 77.6,
+    "assembly_steps": "18 primers -> 9 -> 5 -> 3 -> 2 -> 1 full-length gene"
+  },
+  "success": true,
+  "primers": [
+    {
+      "name": "mCherry-1F",
+      "sequence": "ATGGTTAGCAAAGGCGAAGAGGATAACATGGCGATCATCAAAGAATTTATGCGCTTCAAA",
+      "direction": "F",
+      "length": 60,
+      "tm": 69.4,
+      "gc": 0.4,
+      "target_start": 0,
+      "target_end": 60
+    },
+    {
+      "name": "mCherry-2R",
+      "sequence": "TCGTGGCCGTTAACGGAGCCTTCCATATGCACTTTGAAGCGCATAAATTCTTTGATGAT",
+      "direction": "R",
+      "length": 59,
+      "tm": 71.1,
+      "gc": 0.4407,
+      "target_start": 33,
+      "target_end": 92
+    },
+    {
+      "name": "mCherry-3F",
+      "sequence": "CGTTAACGGCCACGAATTCGAAATCGAAGGCGAAGGTGAAGGTCGTCCGTACGAAGGTAC",
+      "direction": "F",
+      "length": 60,
+      "tm": 73.6,
+      "gc": 0.5333,
+      "target_start": 77,
+      "target_end": 137
+    },
+    {
+      "name": "mCherry-4R",
+      "sequence": "AGCGGACCGCCTTTAGTAACTTTCAGTTTCGCAGTCTGCGTACCTTCGTACGGACGAC",
+      "direction": "R",
+      "length": 58,
+      "tm": 73.7,
+      "gc": 0.5345,
+      "target_start": 118,
+      "target_end": 176
+    },
+    {
+      "name": "mCherry-5F",
+      "sequence": "AGGCGGTCCGCTGCCTTTCGCATGGGATATTCTGTCTCCACAGTTCATGTACGGTA",
+      "direction": "F",
+      "length": 56,
+      "tm": 73.9,
+      "gc": 0.5357,
+      "target_start": 164,
+      "target_end": 220
+    },
+    {
+      "name": "mCherry-6R",
+      "sequence": "AGTCTGGGATGTCTGCCGGATGCTTTACGTACGCTTTGCTACCGTACATGAACTGTGGA",
+      "direction": "R",
+      "length": 59,
+      "tm": 73.2,
+      "gc": 0.5085,
+      "target_start": 200,
+      "target_end": 259
+    },
+    {
+      "name": "mCherry-7F",
+      "sequence": "GGCAGACATCCCAGACTACCTGAAACTGTCCTTCCCGGAGGGCTTCAAGTGGGAGCGTGT",
+      "direction": "F",
+      "length": 60,
+      "tm": 75.9,
+      "gc": 0.5833,
+      "target_start": 242,
+      "target_end": 302
+    },
+    {
+      "name": "mCherry-8R",
+      "sequence": "GACAACGCCACCGTCCTCAAAGTTCATTACACGCTCCCACTTGA",
+      "direction": "R",
+      "length": 44,
+      "tm": 70.2,
+      "gc": 0.5227,
+      "target_start": 286,
+      "target_end": 330
+    },
+    {
+      "name": "mCherry-9F",
+      "sequence": "GACGGTGGCGTTGTCACTGTTACTCAGGACAGCTCTCTGCAGGACGGTGAATTCATCTAT",
+      "direction": "F",
+      "length": 60,
+      "tm": 73.0,
+      "gc": 0.5167,
+      "target_start": 315,
+      "target_end": 375
+    },
+    {
+      "name": "mCherry-10R",
+      "sequence": "TGCCGCGCAGCTTCACTTTATAGATGAATTCACCGTCCTGC",
+      "direction": "R",
+      "length": 41,
+      "tm": 69.0,
+      "gc": 0.5122,
+      "target_start": 353,
+      "target_end": 394
+    },
+    {
+      "name": "mCherry-11F",
+      "sequence": "GCTGCGCGGCACCAATTTCCCGTCCGATGGTCCGGTGATGCAGAAAAAGACCATGGGCTG",
+      "direction": "F",
+      "length": 60,
+      "tm": 77.6,
+      "gc": 0.6,
+      "target_start": 383,
+      "target_end": 443
+    },
+    {
+      "name": "mCherry-12R",
+      "sequence": "CGCACCATCTTCCGGATACATACGTTCGCTGGATGCCTCCCAGCCCATGGTCTTTTTCT",
+      "direction": "R",
+      "length": 59,
+      "tm": 74.4,
+      "gc": 0.5424,
+      "target_start": 424,
+      "target_end": 483
+    },
+    {
+      "name": "mCherry-13F",
+      "sequence": "CCGGAAGATGGTGCGCTGAAGGGTGAGATCAAACAGCGTCTGAAACTGAAAGACGGTGGT",
+      "direction": "F",
+      "length": 60,
+      "tm": 74.4,
+      "gc": 0.5333,
+      "target_start": 468,
+      "target_end": 528
+    },
+    {
+      "name": "mCherry-14R",
+      "sequence": "GCCTTGTAGGTCGTTTTCACTTCTGCGTCGTAGTGACCACCGTCTTTCAGTTTCAGA",
+      "direction": "R",
+      "length": 57,
+      "tm": 71.6,
+      "gc": 0.4912,
+      "target_start": 506,
+      "target_end": 563
+    },
+    {
+      "name": "mCherry-15F",
+      "sequence": "TGAAAACGACCTACAAGGCTAAAAAACCAGTTCAGCTGCCGGGTGCATATAACGTGAACA",
+      "direction": "F",
+      "length": 60,
+      "tm": 71.5,
+      "gc": 0.45,
+      "target_start": 544,
+      "target_end": 604
+    },
+    {
+      "name": "mCherry-16R",
+      "sequence": "CCTCGTTGTGGGAGGTGATGTCCAGTTTGATGTTCACGTTATATGCACCCG",
+      "direction": "R",
+      "length": 51,
+      "tm": 70.6,
+      "gc": 0.5098,
+      "target_start": 583,
+      "target_end": 634
+    },
+    {
+      "name": "mCherry-17F",
+      "sequence": "ACCTCCCACAACGAGGATTATACCATCGTCGAGCAATATGAGCGCGCTGAAGGCCGTCA",
+      "direction": "F",
+      "length": 59,
+      "tm": 74.8,
+      "gc": 0.5424,
+      "target_start": 618,
+      "target_end": 677
+    },
+    {
+      "name": "mCherry-18R",
+      "sequence": "CTTGTACAGTTCGTCCATGCCGCCAGTAGAGTGACGGCCTTCAGCGCGCTCAT",
+      "direction": "R",
+      "length": 53,
+      "tm": 75.3,
+      "gc": 0.5849,
+      "target_start": 655,
+      "target_end": 708
+    }
+  ],
+  "assembly_steps": "18 primers -> 9 -> 5 -> 3 -> 2 -> 1 full-length gene",
+  "validation": {
+    "status": "not_run",
+    "recommended_command": "python /home/user/skills/primerize-pca/scripts/validate_primers.py --input /home/user/bucket/mcherry_primer_design.json"
+  }
+}

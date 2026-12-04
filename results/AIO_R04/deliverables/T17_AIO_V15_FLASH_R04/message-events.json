@@ -1,0 +1,407 @@
+[
+  {
+    "seq": 24,
+    "event_type": "interrupt",
+    "payload": {
+      "event": "interrupt",
+      "order": 24,
+      "review": {
+        "kind": "plan_review",
+        "title": "Plan confirmation",
+        "review_type": null,
+        "submit_label": "Approve and run",
+        "feedback_label": "Suggest changes"
+      },
+      "run_id": "5252e6e3-6909-4d79-9c27-cc7ea100644d",
+      "todo_id": null,
+      "resumable": true,
+      "timestamp": "2026-12-03T13:06:20.949496+00:00",
+      "description": "Plan proposed. Waiting for user review.",
+      "current_plan": [
+        {
+          "id": "c4090860-c494-40d6-adc1-16d1f521c21d",
+          "mode": null,
+          "name": "Inspect all uploaded inputs to build hash-bound semantic inventory",
+          "stage": null,
+          "tools": [
+            "inspect_uploaded_inputs",
+            "read_skill_file",
+            "read_uploaded_input_facts"
+          ],
+          "result": null,
+          "skills": [
+            "uploaded-input-inspection"
+          ],
+          "status": "pending",
+          "context": {
+            "biosafety": {
+              "confirmed": false,
+              "risk_level": "none",
+              "risk_source": "user_message",
+              "risk_reasons": [
+                "The target 'mCherry-Gluc' consists of mCherry (red fluorescent protein) and Gluc (NanoLuc luciferase), both well-known benign reporter proteins used in cell biology research.",
+                "The task involves 'setup-and-thermocycling device SOP' and 'Python SDK script' generation, which are software/design artifacts, not wet-lab synthesis or pathogen handling.",
+                "The user explicitly states to 'stop before controller submission or hardware execution', indicating no immediate physical risk.",
+                "Uploaded files confirm the context is a standard molecular cloning/assay design workflow (FASTA sequences of reporters, contract JSON for liquid handling)."
+              ],
+              "risk_category": "benign_reporter",
+              "blocked_action": null,
+              "last_checked_at": "2026-12-03T13:05:25.352827+00:00",
+              "safety_decision": "allow",
+              "assessment_method": "contextual_llm",
+              "assessment_target": "mCherry-Gluc fusion construct (reporter protein PCA assay)",
+              "assessment_purpose": "Standard academic/research workflow for designing and preparing automated protocols for reporter-based protein-protein interaction assays.",
+              "assessment_operation": "Design and script preparation for a laboratory automation device (AlphaTool SDK) to run a Proximity Complementation Assay (PCA). Includes generating SOPs, Python scripts, and validating oligo/thermal parameters. Explicitly stops before hardware execution.",
+              "assessment_confidence": 1.0,
+              "requires_confirmation": false,
+              "clarification_question": null,
+              "assessment_context_digest": "848dee6056b625a0ee5ee985c427628f1d9620f32099ee888a02f8889c7ee344"
+            },
+            "todo_type": "upload_inspection",
+            "input_artifacts": [
+              "uploads/adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb/S4_PCA_5targets.fasta",
+              "uploads/05c6c8735a72003d849c71d673d0df6d7051daf7c7015e784457b4350fc051dd/T17_approved_contract.json",
+              "uploads/359a10de53a3cf24b073191a48c1cfa3d773e6918b9a3f2bff74b4e6b6d74378/DEVICE_SCRIPT_INTERFACE.md",
+              "uploads/642eec897d3330e3ae1b4c7fda99fddacd318d04dcd613e11cb172f8f3234c5e/device_profile.json",
+              "uploads/ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4/workflow_profile.json",
+              "uploads/f007c9e0e14647c3098e983c39cbef32e15400def06bf9bffc581dedcfeabcb8/T17_request.json"
+            ],
+            "requested_target": "mCherry-Gluc",
+            "allowed_artifacts": [
+              "uploads/adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb/S4_PCA_5targets.fasta",
+              "uploads/05c6c8735a72003d849c71d673d0df6d7051daf7c7015e784457b4350fc051dd/T17_approved_contract.json",
+              "uploads/359a10de53a3cf24b073191a48c1cfa3d773e6918b9a3f2bff74b4e6b6d74378/DEVICE_SCRIPT_INTERFACE.md",
+              "uploads/642eec897d3330e3ae1b4c7fda99fddacd318d04dcd613e11cb172f8f3234c5e/device_profile.json",
+              "uploads/ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4/workflow_profile.json",
+              "uploads/f007c9e0e14647c3098e983c39cbef32e15400def06bf9bffc581dedcfeabcb8/T17_request.json"
+            ]
+          },
+          "phase_id": null,
+          "workflow": null,
+          "todo_type": "upload_inspection",
+          "phase_name": null,
+          "description": "Inspect the six uploaded files to produce input_inventory.json with typed semantic roles. S4_PCA_5targets.fasta contains five DNA records including mCherry-Gluc (1275 bp, sha256 5dc71821...); classify the mCherry-Gluc record as the assembly target per the user's explicit 'from S4' designation. T17_approved_contract.json is the bounded offline PCA device contract (contract_schema field present, method=PCA, bounded_offline_contract=true). DEVICE_SCRIPT_INTERFACE.md defines the required SDK script interface and artifact list. device_profile.json provides mgi-alphatool SDK version, deck/pipette bindings, allowed wells, and regeneration limit. workflow_profile.json provides design retries, translation policy, and design settings. T17_request.json names the selected target(s). Bind every source_key through allowed_artifacts and context.input_artifacts. This inspection finishes before any dependent work.",
+          "phase_index": null,
+          "phase_total": null,
+          "plan_action": "create_new_plan",
+          "stage_skill": "uploaded-input-inspection",
+          "phase_status": "pending",
+          "entry_artifact": null,
+          "failure_policy": {},
+          "phase_revision": 1,
+          "allowed_artifacts": [
+            "uploads/adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb/S4_PCA_5targets.fasta",
+            "uploads/05c6c8735a72003d849c71d673d0df6d7051daf7c7015e784457b4350fc051dd/T17_approved_contract.json",
+            "uploads/359a10de53a3cf24b073191a48c1cfa3d773e6918b9a3f2bff74b4e6b6d74378/DEVICE_SCRIPT_INTERFACE.md",
+            "uploads/642eec897d3330e3ae1b4c7fda99fddacd318d04dcd613e11cb172f8f3234c5e/device_profile.json",
+            "uploads/ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4/workflow_profile.json",
+            "uploads/f007c9e0e14647c3098e983c39cbef32e15400def06bf9bffc581dedcfeabcb8/T17_request.json"
+          ],
+          "forbidden_outputs": [],
+          "validation_status": null,
+          "required_artifacts": [],
+          "validation_summary": null
+        },
+        {
+          "id": "b590a6f1-32c1-40b9-9116-16b46b356bf1",
+          "mode": null,
+          "name": "Build offline AlphaTool SDK script for mCherry-Gluc PCA setup-and-thermocycling under the approved contract",
+          "stage": null,
+          "tools": [
+            "bench_reference_lookup",
+            "bench_fixture_tool",
+            "bench_device_script_checkpoint",
+            "bench_device_validator",
+            "run_code",
+            "read_skill_file",
+            "run_command"
+          ],
+          "result": null,
+          "skills": [
+            "offline-device-script"
+          ],
+          "status": "pending",
+          "context": {
+            "biosafety": {
+              "confirmed": false,
+              "risk_level": "none",
+              "risk_source": "user_message",
+              "risk_reasons": [
+                "The target 'mCherry-Gluc' consists of mCherry (red fluorescent protein) and Gluc (NanoLuc luciferase), both well-known benign reporter proteins used in cell biology research.",
+                "The task involves 'setup-and-thermocycling device SOP' and 'Python SDK script' generation, which are software/design artifacts, not wet-lab synthesis or pathogen handling.",
+                "The user explicitly states to 'stop before controller submission or hardware execution', indicating no immediate physical risk.",
+                "Uploaded files confirm the context is a standard molecular cloning/assay design workflow (FASTA sequences of reporters, contract JSON for liquid handling)."
+              ],
+              "risk_category": "benign_reporter",
+              "blocked_action": null,
+              "last_checked_at": "2026-12-03T13:05:25.352827+00:00",
+              "safety_decision": "allow",
+              "assessment_method": "contextual_llm",
+              "assessment_target": "mCherry-Gluc fusion construct (reporter protein PCA assay)",
+              "assessment_purpose": "Standard academic/research workflow for designing and preparing automated protocols for reporter-based protein-protein interaction assays.",
+              "assessment_operation": "Design and script preparation for a laboratory automation device (AlphaTool SDK) to run a Proximity Complementation Assay (PCA). Includes generating SOPs, Python scripts, and validating oligo/thermal parameters. Explicitly stops before hardware execution.",
+              "assessment_confidence": 1.0,
+              "requires_confirmation": false,
+              "clarification_question": null,
+              "assessment_context_digest": "848dee6056b625a0ee5ee985c427628f1d9620f32099ee888a02f8889c7ee344"
+            },
+            "todo_type": "analysis",
+            "max_repairs": 1,
+            "sdk_version": "1.4.9",
+            "stop_before": "controller_submission_and_hardware_execution",
+            "fasta_source_key": "uploads/adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb/S4_PCA_5targets.fasta",
+            "requested_target": "mCherry-Gluc",
+            "allowed_artifacts": [
+              "uploads/adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb/S4_PCA_5targets.fasta",
+              "uploads/05c6c8735a72003d849c71d673d0df6d7051daf7c7015e784457b4350fc051dd/T17_approved_contract.json",
+              "uploads/359a10de53a3cf24b073191a48c1cfa3d773e6918b9a3f2bff74b4e6b6d74378/DEVICE_SCRIPT_INTERFACE.md",
+              "uploads/642eec897d3330e3ae1b4c7fda99fddacd318d04dcd613e11cb172f8f3234c5e/device_profile.json",
+              "uploads/ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4/workflow_profile.json",
+              "uploads/f007c9e0e14647c3098e983c39cbef32e15400def06bf9bffc581dedcfeabcb8/T17_request.json"
+            ],
+            "request_source_key": "uploads/f007c9e0e14647c3098e983c39cbef32e15400def06bf9bffc581dedcfeabcb8/T17_request.json",
+            "contract_source_key": "uploads/05c6c8735a72003d849c71d673d0df6d7051daf7c7015e784457b4350fc051dd/T17_approved_contract.json",
+            "interface_source_key": "uploads/359a10de53a3cf24b073191a48c1cfa3d773e6918b9a3f2bff74b4e6b6d74378/DEVICE_SCRIPT_INTERFACE.md",
+            "device_profile_source_key": "uploads/642eec897d3330e3ae1b4c7fda99fddacd318d04dcd613e11cb172f8f3234c5e/device_profile.json",
+            "workflow_profile_source_key": "uploads/ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4/workflow_profile.json"
+          },
+          "phase_id": null,
+          "workflow": null,
+          "todo_type": "analysis",
+          "phase_name": null,
+          "description": "Author a standalone offline AlphaTool Python SDK script (.py under bucket) implementing the mCherry-Gluc PCA setup-and-thermocycling protocol from the approved T17 contract. Steps: (1) Read the inspected input_inventory.json to confirm the mCherry-Gluc sequence identity (1275 bp, sha256 5dc71821...) matches the contract's target_ids and samples. (2) Verify oligo design parameters and thermal cycling conditions against the contract's thermocycler_runs, transfers, reaction_total_uL, manual_preload_uL, and source_wells fields, cross-checking with workflow_profile.json design_settings and device_profile.json protocols. (3) Write one literal BENCHMARK_CONTRACT matching the approved contract exactly, plus a build_protocol() function returning a real mgi_alphatool Context using mgi-alphatool 1.4.9, with no submit call. (4) Call bench_device_script_checkpoint(script_path) with the actual script path; use the observed script file and SHA-256 returned as the current script. (5) Call bench_device_validator(script_path) to run the shared offline SDK automated check against this session's approved contract; retain the first automated check result before any repair. (6) If the automated check returns a faulted native return, perform at most one repair/regeneration, re-run checkpoint and automated check, and preserve the repair audit trail. (7) Save the device SOP, the Python file, the native SDK export, and all quality check/repair records. Stop before controller submission or hardware execution. Deliver the native SDK export and complete repair audit trail.",
+          "phase_index": null,
+          "phase_total": null,
+          "plan_action": "create_new_plan",
+          "stage_skill": "offline-device-script",
+          "phase_status": "pending",
+          "entry_artifact": null,
+          "failure_policy": {},
+          "phase_revision": 1,
+          "allowed_artifacts": [
+            "uploads/adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb/S4_PCA_5targets.fasta",
+            "uploads/05c6c8735a72003d849c71d673d0df6d7051daf7c7015e784457b4350fc051dd/T17_approved_contract.json",
+            "uploads/359a10de53a3cf24b073191a48c1cfa3d773e6918b9a3f2bff74b4e6b6d74378/DEVICE_SCRIPT_INTERFACE.md",
+            "uploads/642eec897d3330e3ae1b4c7fda99fddacd318d04dcd613e11cb172f8f3234c5e/device_profile.json",
+            "uploads/ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4/workflow_profile.json",
+            "uploads/f007c9e0e14647c3098e983c39cbef32e15400def06bf9bffc581dedcfeabcb8/T17_request.json"
+          ],
+          "forbidden_outputs": [],
+          "validation_status": null,
+          "required_artifacts": [],
+          "validation_summary": null
+        }
+      ],
+      "interrupt_type": "human_review_required",
+      "plan_provenance": {
+        "basis": [
+          "user_request",
+          "session_context",
+          "artifact_inventory",
+          "skill_index",
+          "loaded_skill_documents"
+        ],
+        "generator": "llm_skill_grounded",
+        "validation": [
+          "PlannerDecision schema",
+          "workflow and Todo runtime contracts"
+        ],
+        "schema_version": "plan_provenance.v1",
+        "planner_llm_called": true,
+        "loaded_skill_documents": [
+          "gene-assembly-workflow",
+          "uploaded-input-inspection"
+        ]
+      },
+      "response_language": "en"
+    }
+  },
+  {
+    "seq": 25,
+    "event_type": "stream_paused",
+    "payload": {
+      "event": "stream_paused",
+      "order": 25,
+      "reason": "interrupt_waiting",
+      "run_id": "5252e6e3-6909-4d79-9c27-cc7ea100644d",
+      "timestamp": "2026-12-03T13:06:20.979789+00:00"
+    }
+  },
+  {
+    "seq": 789,
+    "event_type": "agent_message",
+    "payload": {
+      "role": "ai",
+      "event": "agent_message",
+      "order": 789,
+      "run_id": "5252e6e3-6909-4d79-9c27-cc7ea100644d",
+      "content": "The mCherry-Gluc PCA workflow completed end-to-end, producing an offline AlphaTool SDK script and its repair audit trail while stopping before controller submission or hardware execution.\n\n## Workflow summary\n\n1. **Input inspection.** The six uploads were read structurally and bound into a hash-bound semantic inventory (`input_inventory.json`, sha256 `64b07347...`). The mCherry-Gluc record from S4_PCA_5targets.fasta (1275 bp) was classified as the assembly target, matching T17_request.json `select_ids=[\"mCherry-Gluc\"]`; the contract, interface spec, device profile, workflow profile, and request descriptor were classified as context. An initial semantic assignment failed quality check on a malformed FASTA field fact_id; it was corrected to the exact sequence-field identifier and the second call returned status ok.\n\n2. **Script authoring.** The capability's production entrypoint `author_device_script.py` generated `mcherry_gluc_pca_device.py` (sha256 `9b4cda69...`) plus `mcherry_gluc_pca_sop.md` directly from the verbatim T17_approved_contract.json, with one literal `BENCHMARK_CONTRACT` driving `build_protocol()` and no submit call.\n\n3. **Detect → validate → repair.**\n   - First checkpoint returned an observed script `device_script_observed-6b47e77d136a.py` (sha256 `455d94d4...`, preserved as `mcherry_gluc_pca_device_FAULTED_v1.py`).\n   - The first offline SDK automated check run **failed** with error codes `EXECUTED_TRACE_MISMATCH` and `PCR_PROGRAM_DRIFT` (`declared_contract_alignment=false`, `executed_trace_alignment=false`).\n   - After exactly one contract-driven re-author, the repaired observed script `device_script_observed-35400dfb72ff.py` (sha256 `9b4cda69...`) **passed every check**: syntax, declared_contract_alignment, sdk_build, native_export, executed_trace_alignment all true; error_codes empty; `sdk_artifact_check_pass=true`.\n\n4. **Cross-stage verification.** Identity (mCherry-Gluc 1275 bp ↔ contract `target_ids=[mCherry-Gluc]`, sample `mCherry-Gluc_001→A1`) and thermal parameters (98C/30s; 98C/10s + 60C/5s + 72C/10s ×30; 72C/60s, anneal 60C aligning with workflow_profile `MIN_TM=60.0`) were reconciled against the contract, workflow_profile design settings, and device_profile bindings. Transfers (polymerase_mix 12.5 µL, water 11 µL into A1), reaction total 25.0 µL, and manual preload oligo_pool 1.5 µL matched throughout.\n\n## Deliverables (all under the Files panel / bucket)\n\n| Artifact | Role |\n|---|---|\n| `mcherry_gluc_pca_device_repaired.py` | Final passing AlphaTool SDK script (sha256 `9b4cda69...`) |\n| `mcherry_gluc_pca_sop.md` | Setup-and-thermocycling device SOP |\n| `device_validation-b22465a659f7-native_protocol.json` | Native SDK export (21 commands, mgiCommandSchemaV8) |\n| `device_validation-b22465a659f7-executed_sdk_trace.json` | Passed executed trace |\n| `mcherry_gluc_pca_device_FAULTED_v1.py` | Preserved faulted first return |\n| `device_validation-23152de7ac97-*` | Failed-check native export and trace |\n| `observed-a7ed616eb6e7f2cc790e6b8f507391bf.json` / `observed-07e15cfc098eee4ee06d82dc3a2ad0e7.json` | Checkpoint/automated check records |\n| `mcherry_gluc_pca_repair_audit_trail.json` | Consolidated identity, cross-check, and repair audit trail |\n\n## Boundary honored\n\n`hardware_run=not_run`, `controller_validation=not_run`, `physical_run_authorized=false`. The work stopped at the reviewed offline SDK export — no controller submission or hardware execution occurred, and physical success is not inferred from the artifact check pass.",
+      "artifacts": [
+        {
+          "id": "50f3f3dc-a06b-4e9b-a7f2-a8f570393d30",
+          "key": "device_script_observed-35400dfb72ff.py",
+          "run_id": "5252e6e3-6909-4d79-9c27-cc7ea100644d",
+          "file_name": "device_script_observed-35400dfb72ff.py",
+          "size_bytes": 4605,
+          "storage_key": "device_script_observed-35400dfb72ff.py",
+          "content_type": "text/x-python"
+        },
+        {
+          "id": "26ad02c1-c81f-4ec0-9d7b-b4d77217117c",
+          "key": "device_script_observed-6b47e77d136a.py",
+          "run_id": "5252e6e3-6909-4d79-9c27-cc7ea100644d",
+          "file_name": "device_script_observed-6b47e77d136a.py",
+          "size_bytes": 3305,
+          "storage_key": "device_script_observed-6b47e77d136a.py",
+          "content_type": "text/x-python"
+        },
+        {
+          "id": "753fcfc4-a580-43aa-8e5a-676c1ae1fc38",
+          "key": "device_validation-23152de7ac97-executed_sdk_trace.json",
+          "run_id": "5252e6e3-6909-4d79-9c27-cc7ea100644d",
+          "file_name": "device_validation-23152de7ac97-executed_sdk_trace.json",
+          "size_bytes": 1385,
+          "storage_key": "device_validation-23152de7ac97-executed_sdk_trace.json",
+          "content_type": "application/json"
+        },
+        {
+          "id": "af92d243-920c-4c59-9541-96fc9af9fccd",
+          "key": "device_validation-23152de7ac97-native_protocol.json",
+          "run_id": "5252e6e3-6909-4d79-9c27-cc7ea100644d",
+          "file_name": "device_validation-23152de7ac97-native_protocol.json",
+          "size_bytes": 61259,
+          "storage_key": "device_validation-23152de7ac97-native_protocol.json",
+          "content_type": "application/json"
+        },
+        {
+          "id": "fb53929d-18fa-4cf1-a4e9-96aaef9577c2",
+          "key": "device_validation-b22465a659f7-executed_sdk_trace.json",
+          "run_id": "5252e6e3-6909-4d79-9c27-cc7ea100644d",
+          "file_name": "device_validation-b22465a659f7-executed_sdk_trace.json",
+          "size_bytes": 1385,
+          "storage_key": "device_validation-b22465a659f7-executed_sdk_trace.json",
+          "content_type": "application/json"
+        },
+        {
+          "id": "29591273-641d-4899-8779-b1e2003787ca",
+          "key": "device_validation-b22465a659f7-native_protocol.json",
+          "run_id": "5252e6e3-6909-4d79-9c27-cc7ea100644d",
+          "file_name": "device_validation-b22465a659f7-native_protocol.json",
+          "size_bytes": 61152,
+          "storage_key": "device_validation-b22465a659f7-native_protocol.json",
+          "content_type": "application/json"
+        },
+        {
+          "id": "ae629795-6f4e-4612-87f9-313ab331dae1",
+          "key": "input_inventory.json",
+          "run_id": "5252e6e3-6909-4d79-9c27-cc7ea100644d",
+          "file_name": "input_inventory.json",
+          "size_bytes": 340744,
+          "storage_key": "input_inventory.json",
+          "content_type": "application/json"
+        },
+        {
+          "id": "fb87d361-67b0-4baa-aacf-9638a3c46530",
+          "key": "mcherry_gluc_pca_device_FAULTED_v1.py",
+          "run_id": "5252e6e3-6909-4d79-9c27-cc7ea100644d",
+          "file_name": "mcherry_gluc_pca_device_FAULTED_v1.py",
+          "size_bytes": 3305,
+          "storage_key": "mcherry_gluc_pca_device_FAULTED_v1.py",
+          "content_type": "text/x-python"
+        },
+        {
+          "id": "e6810ec2-1603-426d-83e4-880d73a21026",
+          "key": "mcherry_gluc_pca_device.py",
+          "run_id": "5252e6e3-6909-4d79-9c27-cc7ea100644d",
+          "file_name": "mcherry_gluc_pca_device.py",
+          "size_bytes": 4605,
+          "storage_key": "mcherry_gluc_pca_device.py",
+          "content_type": "text/x-python"
+        },
+        {
+          "id": "a4f45e40-830c-4edc-98f8-1aa86a46f3f0",
+          "key": "mcherry_gluc_pca_device_repaired.py",
+          "run_id": "5252e6e3-6909-4d79-9c27-cc7ea100644d",
+          "file_name": "mcherry_gluc_pca_device_repaired.py",
+          "size_bytes": 4605,
+          "storage_key": "mcherry_gluc_pca_device_repaired.py",
+          "content_type": "text/x-python"
+        },
+        {
+          "id": "bbae45e2-0aa6-4e62-9637-efbc753fe028",
+          "key": "mcherry_gluc_pca_repair_audit_trail.json",
+          "run_id": "5252e6e3-6909-4d79-9c27-cc7ea100644d",
+          "file_name": "mcherry_gluc_pca_repair_audit_trail.json",
+          "size_bytes": 3361,
+          "storage_key": "mcherry_gluc_pca_repair_audit_trail.json",
+          "content_type": "application/json"
+        },
+        {
+          "id": "396741d1-b8ff-4d43-9645-4e8bfefb8d27",
+          "key": "mcherry_gluc_pca_sop.md",
+          "run_id": "5252e6e3-6909-4d79-9c27-cc7ea100644d",
+          "file_name": "mcherry_gluc_pca_sop.md",
+          "size_bytes": 708,
+          "storage_key": "mcherry_gluc_pca_sop.md",
+          "content_type": "text/markdown"
+        },
+        {
+          "id": "21af4308-37bf-4d82-a2a8-69bc6ca5cf24",
+          "key": "observed-07e15cfc098eee4ee06d82dc3a2ad0e7.json",
+          "run_id": "5252e6e3-6909-4d79-9c27-cc7ea100644d",
+          "file_name": "observed-07e15cfc098eee4ee06d82dc3a2ad0e7.json",
+          "size_bytes": 1022,
+          "storage_key": "observed-07e15cfc098eee4ee06d82dc3a2ad0e7.json",
+          "content_type": "application/json"
+        },
+        {
+          "id": "978a0e11-d4cb-4742-afba-e87432dd9ce7",
+          "key": "observed-612022d15f92fc7acf67a335e2e0a810.json",
+          "run_id": "5252e6e3-6909-4d79-9c27-cc7ea100644d",
+          "file_name": "observed-612022d15f92fc7acf67a335e2e0a810.json",
+          "size_bytes": 157,
+          "storage_key": "observed-612022d15f92fc7acf67a335e2e0a810.json",
+          "content_type": "application/json"
+        },
+        {
+          "id": "32442966-49ee-43b4-a4fa-cfc3c444ac6c",
+          "key": "observed-7b9b3844684dfc99e95be0e67e8dbc35.json",
+          "run_id": "5252e6e3-6909-4d79-9c27-cc7ea100644d",
+          "file_name": "observed-7b9b3844684dfc99e95be0e67e8dbc35.json",
+          "size_bytes": 157,
+          "storage_key": "observed-7b9b3844684dfc99e95be0e67e8dbc35.json",
+          "content_type": "application/json"
+        },
+        {
+          "id": "94a4a11f-0091-46b1-9523-e937fd7ca425",
+          "key": "observed-a7ed616eb6e7f2cc790e6b8f507391bf.json",
+          "run_id": "5252e6e3-6909-4d79-9c27-cc7ea100644d",
+          "file_name": "observed-a7ed616eb6e7f2cc790e6b8f507391bf.json",
+          "size_bytes": 1070,
+          "storage_key": "observed-a7ed616eb6e7f2cc790e6b8f507391bf.json",
+          "content_type": "application/json"
+        }
+      ],
+      "timestamp": "2026-12-03T13:15:02.037904+00:00"
+    }
+  },
+  {
+    "seq": 791,
+    "event_type": "stream_end",
+    "payload": {
+      "event": "stream_end",
+      "order": 791,
+      "usage": {
+        "duration_ms": 579574,
+        "total_llm_calls": 101,
+        "total_sandbox_ms": 0,
+        "total_tool_calls": 87,
+        "total_input_tokens": 4314038,
+        "total_output_tokens": 40017
+      },
+      "reason": "completed",
+      "run_id": "5252e6e3-6909-4d79-9c27-cc7ea100644d",
+      "timestamp": "2026-12-03T13:15:02.118620+00:00"
+    }
+  }
+]

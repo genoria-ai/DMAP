@@ -1,0 +1,12 @@
+{
+  "task_id": "T01",
+  "request_schema": "dmap-rule-request-1",
+  "goal": "sequence_export",
+  "method": "PCA",
+  "inputs": {
+    "sequence": "fixtures/S4_PCA_5targets.fasta"
+  },
+  "select_ids": [
+    "EGFP"
+  ]
+}

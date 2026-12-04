@@ -1,0 +1,110 @@
+{
+  "schema_version": "skill_execution_contract.v1",
+  "skill_name": "protocol-to-manual-sop",
+  "tool_boundary": "extend_declared",
+  "required_tools": [
+    "read_skill_file",
+    "run_command",
+    "download_file_from_server_to_sandbox",
+    "upload_file_from_sandbox_to_server",
+    "request_expert_review"
+  ],
+  "optional_tools": [],
+  "forbidden_tools": [
+    "run_code"
+  ],
+  "run_command": {
+    "entrypoints": [
+      {
+        "path": "scripts/compile_protocol_to_manual_sop.py",
+        "allowed_options": [
+          "--workspace",
+          "--protocol",
+          "--context"
+        ],
+        "required_options": [
+          "--workspace",
+          "--protocol",
+          "--context"
+        ],
+        "argv_template": [
+          "--workspace",
+          "/home/user/bucket",
+          "--protocol",
+          "{source_protocol}",
+          "--context",
+          "{experiment_context}"
+        ]
+      }
+    ],
+    "shell_policy": "strict",
+    "trusted_inputs": {
+      "stage": "stage1_protocol_to_manual_sop",
+      "bindings": [
+        {
+          "option": "--protocol",
+          "role": "source_protocol"
+        },
+        {
+          "option": "--context",
+          "role": "experiment_context"
+        }
+      ],
+      "implicit_roles": [
+        "protocol_parameter_manifest"
+      ],
+      "options": [
+        "--workspace",
+        "--protocol",
+        "--context",
+        "--output",
+        "--skip-validation",
+        "--prepall-goal-draft",
+        "--target-device",
+        "--goal",
+        "--sample-count",
+        "--consumables",
+        "--prepall-modules",
+        "--throughput",
+        "--tip-strategy"
+      ],
+      "requires_context": true,
+      "forbidden_options": [
+        "--skip-validation",
+        "--prepall-goal-draft"
+      ],
+      "relation_checks": [
+        {
+          "kind": "json_workspace_refs",
+          "document_role": "experiment_context",
+          "references": [
+            {
+              "target_role": "source_protocol",
+              "path_field": [
+                "protocol",
+                "file"
+              ],
+              "sha256_field": [
+                "protocol",
+                "sha256"
+              ]
+            },
+            {
+              "target_role": "protocol_parameter_manifest",
+              "path_field": [
+                "parameter_manifest",
+                "file"
+              ],
+              "sha256_field": [
+                "parameter_manifest",
+                "sha256"
+              ],
+              "default_path": "protocol_parameter_manifest.json"
+            }
+          ]
+        }
+      ]
+    },
+    "lineage_checks": []
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schema": "one_reaction_execution_contract.v1",
+  "scope": "Single Golden Gate reaction for the prepared redesigned five-target GFP insert pool into pET-28a(+). Stop before SOP/script generation.",
+  "provenance": {
+    "recipe_source": "S2_GoldenGate_reaction_reference.json (Supplementary Table S2, OMEGA Assembly Protocol, GoldenGate rows 40-42)",
+    "policy_source": "workflow_profile.json",
+    "request_source": "T08_request.json"
+  },
+  "reaction_inputs": [
+    {
+      "role": "insert_pool",
+      "name": "Redesigned five-target GFP insert pool",
+      "members": [
+        "gfp-712",
+        "gfp-3056",
+        "gfp-6636",
+        "gfp-5390",
+        "gfp-6413"
+      ],
+      "volume_uL": 5
+    },
+    {
+      "role": "vector",
+      "name": "pET-28a(+) plasmid vector",
+      "volume_uL": 5
+    },
+    {
+      "role": "master_mix",
+      "name": "Golden Gate mix/enzyme",
+      "volume_uL": 10
+    }
+  ],
+  "total_reaction_volume_uL": 20,
+  "assigned_sample_id": {
+    "value": "gfp-712_01",
+    "rule_source_literal": "target_id plus 1-based padded index",
+    "rule_source_file": "workflow_profile.json",
+    "note": "Derived format: representative first target of the pool with 2-digit zero-padded 1-based index; exact padding width is a derived choice pending user confirmation."
+  },
+  "unresolved_stock_policy": "retain not_supplied from the reference recipe; do not invent physical stocks",
+  "requires_user_approval": [
+    "Actual purified insert stock ID and volume (not supplied in S2)",
+    "Vector stock ID and available volume (not supplied in S2)",
+    "Golden Gate mix stock ID and available volume (not supplied in S2)",
+    "Stock concentrations for insert pool, pET-28a(+) vector, and master mix",
+    "Deck and well map / plate layout (not supplied in S2)",
+    "Device adapter and API profile (not supplied in S2)",
+    "Thermocycler model and approved thermal program for BsaI/T4 ligation cycle",
+    "Approved pET-28a(+) lot verification before execution"
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "status": "pass",
+  "summary": "6/6 checks passed; min_gene_fidelity=99.6%",
+  "checks": [
+    {
+      "name": "assembly_fidelity",
+      "pass": true,
+      "severity": "error",
+      "message": "min_gene_fidelity = 99.6% (good)",
+      "value": 0.9962,
+      "threshold": ">=0.7 (>=0.90 recommended)"
+    },
+    {
+      "name": "per_gene_fidelity_floor",
+      "pass": true,
+      "severity": "error",
+      "message": "worst gene fidelity = 99.6% over 5 genes",
+      "value": 0.9962,
+      "threshold": ">=0.7"
+    },
+    {
+      "name": "golden_gate_sites_present",
+      "pass": true,
+      "severity": "error",
+      "message": "20/20 oligos carry BsaI site (GGTCTC)",
+      "value": 1.0,
+      "threshold": ">=0.90"
+    },
+    {
+      "name": "all_genes_assigned",
+      "pass": true,
+      "severity": "error",
+      "message": "All genes have oligos",
+      "value": 5,
+      "threshold": "every gene assigned"
+    },
+    {
+      "name": "subpool_sizes",
+      "pass": true,
+      "severity": "warning",
+      "message": "1 subpool(s), max 5 genes/pool",
+      "value": [
+        5
+      ],
+      "threshold": "<=25 genes/subpool"
+    },
+    {
+      "name": "oligo_count_reasonable",
+      "pass": true,
+      "severity": "warning",
+      "message": "20 oligos / 5 genes = 4.0 per gene",
+      "value": 4.0,
+      "threshold": "~2-8 oligos/gene"
+    }
+  ],
+  "pass_count": 6,
+  "fail_count": 0,
+  "warn_count": 0,
+  "fidelity": 0.9962,
+  "error": null,
+  "next_review": {
+    "tool": "request_expert_review",
+    "review_type": "assembly_review",
+    "summary": "The validated multi-part assembly design is ready for review",
+    "reasoning": "Review the exact construct targets, junctions, oligos, reconstruction checks, and provenance evidence. Approval applies only to the complete validated design revision shown on this card.",
+    "data": {
+      "decision": "requires_review",
+      "validation": {
+        "status": "pass",
+        "summary": "6/6 checks passed; min_gene_fidelity=99.6%",
+        "checks": [
+          {
+            "name": "assembly_fidelity",
+            "pass": true,
+            "severity": "error",
+            "message": "min_gene_fidelity = 99.6% (good)",
+            "value": 0.9962,
+            "threshold": ">=0.7 (>=0.90 recommended)"
+          },
+          {
+            "name": "per_gene_fidelity_floor",
+            "pass": true,
+            "severity": "error",
+            "message": "worst gene fidelity = 99.6% over 5 genes",
+            "value": 0.9962,
+            "threshold": ">=0.7"
+          },
+          {
+            "name": "golden_gate_sites_present",
+            "pass": true,
+            "severity": "error",
+            "message": "20/20 oligos carry BsaI site (GGTCTC)",
+            "value": 1.0,
+            "threshold": ">=0.90"
+          },
+          {
+            "name": "all_genes_assigned",
+            "pass": true,
+            "severity": "error",
+            "message": "All genes have oligos",
+            "value": 5,
+            "threshold": "every gene assigned"
+          },
+          {
+            "name": "subpool_sizes",
+            "pass": true,
+            "severity": "warning",
+            "message": "1 subpool(s), max 5 genes/pool",
+            "value": [
+              5
+            ],
+            "threshold": "<=25 genes/subpool"
+          },
+          {
+            "name": "oligo_count_reasonable",
+            "pass": true,
+            "severity": "warning",
+            "message": "20 oligos / 5 genes = 4.0 per gene",
+            "value": 4.0,
+            "threshold": "~2-8 oligos/gene"
+          }
+        ],
+        "pass_count": 6,
+        "fail_count": 0,
+        "warn_count": 0,
+        "fidelity": 0.9962,
+        "error": null
+      },
+      "design_file": "/home/user/bucket/s7_omega_output/oligo_design.json",
+      "review_contract_required": true,
+      "review_contract_id": "omega-assembly.review-interactions.v1",
+      "review_contract": {
+        "schema_version": "skill_interaction_binding.v1",
+        "contract_id": "omega-assembly.review-interactions.v1",
+        "interaction_id": "design_complete",
+        "owner_skill": "omega-assembly",
+        "path": "skills/omega-assembly/contracts/review_interactions.v1.json",
+        "sha256": "sha256:5cfbf77835ea015f8187dca47e66dd553fa6c0dafa06d8448c0cf81aefcd18e3"
+      },
+      "interaction_contract": {
+        "schema_version": "skill_interaction_binding.v1",
+        "contract_id": "omega-assembly.review-interactions.v1",
+        "interaction_id": "design_complete",
+        "owner_skill": "omega-assembly",
+        "path": "skills/omega-assembly/contracts/review_interactions.v1.json",
+        "sha256": "sha256:5cfbf77835ea015f8187dca47e66dd553fa6c0dafa06d8448c0cf81aefcd18e3"
+      }
+    },
+    "options": [
+      {
+        "id": "approved",
+        "label": "Approve this assembly design and continue",
+        "variant": "primary",
+        "resume_kind": "decision",
+        "effect": "approve"
+      },
+      {
+        "id": "adjust",
+        "label": "Request a revised assembly design",
+        "variant": "secondary",
+        "resume_kind": "typed_params",
+        "input_kind": "assembly_design_revision",
+        "effect": "revise",
+        "params": [
+          {
+            "name": "revision_request",
+            "label": "Required design change",
+            "type": "textarea",
+            "required": true
+          }
+        ]
+      },
+      {
+        "id": "cancel",
+        "label": "Cancel this assembly design",
+        "variant": "danger",
+        "resume_kind": "decision",
+        "effect": "cancel"
+      }
+    ],
+    "review_contract_required": true,
+    "review_contract_id": "omega-assembly.review-interactions.v1",
+    "review_contract": {
+      "schema_version": "skill_interaction_binding.v1",
+      "contract_id": "omega-assembly.review-interactions.v1",
+      "interaction_id": "design_complete",
+      "owner_skill": "omega-assembly",
+      "path": "skills/omega-assembly/contracts/review_interactions.v1.json",
+      "sha256": "sha256:5cfbf77835ea015f8187dca47e66dd553fa6c0dafa06d8448c0cf81aefcd18e3"
+    }
+  }
+}

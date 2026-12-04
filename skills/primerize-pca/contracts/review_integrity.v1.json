@@ -1,0 +1,146 @@
+{
+  "schema_version": "skill_review_integrity.v1",
+  "skill_name": "primerize-pca",
+  "artifact_boundary": true,
+  "requires_validator": true,
+  "validator": {
+    "selectors": [
+      {"tool_name": "run_command", "command_script": "/home/user/skills/primerize-pca/scripts/validate_primer_design.py"},
+      {"tool_name": "run_command", "command_script": "/home/user/skills/primerize-pca/scripts/validate_primers.py"},
+      {"operation_kind": "validation"}
+    ],
+    "accepted_statuses": ["pass", "warn"]
+  },
+  "profiles": [
+    {
+      "review_type": "assembly_review",
+      "todo_scope": {
+        "workflow": "gene-assembly-workflow",
+        "phase_id": "assembly-primer-design"
+      },
+      "revision_policy": "latest_canonical_producer_attempt",
+      "snapshot_namespace": "primer_design",
+      "revision_missing_code": "latest_primer_design_artifact_revision",
+      "validation_missing_code": "latest_primer_design_validation",
+      "active_todo_only": true,
+      "producer": {
+        "selector": {
+          "tool_name": "run_command",
+          "command_script": "/home/user/skills/primerize-pca/scripts/run_primerize.py",
+          "exclude_sources": ["dbtl"]
+        },
+        "accepted_output_statuses": ["success", "pass", "warn"],
+        "required_artifacts": [
+          {
+            "role": "primer_design_json",
+            "required_count": 1,
+            "required_fields": ["path", "sha256", "schema_version"]
+          }
+        ]
+      },
+      "validator": {
+        "selectors": [
+          {
+            "tool_name": "run_command",
+            "command_script": "/home/user/skills/primerize-pca/scripts/validate_primers.py",
+            "exclude_sources": ["dbtl"]
+          }
+        ],
+        "accepted_statuses": ["pass", "warn"],
+        "input_argument": "--input",
+        "binds_to_role": "primer_design_json"
+      },
+      "evidence_roles": [
+        {
+          "role": "primer_design_json",
+          "required_count": 1,
+          "required_fields": ["path", "sha256", "schema_version"]
+        }
+      ]
+    },
+    {
+      "review_type": "assembly_strategy_review",
+      "todo_scope": {
+        "workflow": "gene-assembly-workflow",
+        "phase_id": "assembly-strategy-comparison"
+      },
+      "revision_policy": "latest_canonical_producer_attempt",
+      "snapshot_namespace": "assembly_strategy",
+      "revision_missing_code": "latest_assembly_strategy_artifact_revision",
+      "validation_missing_code": "latest_assembly_strategy_validation",
+      "active_todo_only": true,
+      "producer": {
+        "selector": {
+          "tool_name": "run_command",
+          "command_script": "/home/user/skills/primerize-pca/scripts/plan_split_strategies.py",
+          "exclude_sources": ["dbtl"]
+        },
+        "accepted_output_statuses": ["success", "pass"],
+        "required_artifacts": [
+          {
+            "role": "assembly_strategy_review_payload",
+            "required_count": 1,
+            "required_fields": ["path", "sha256", "schema_version"]
+          },
+          {
+            "role": "split_strategy_comparison_json",
+            "required_count": 1,
+            "required_fields": ["path", "sha256", "schema_version"]
+          },
+          {
+            "role": "evidence_pack_json",
+            "required_count": 1,
+            "required_fields": ["path", "sha256", "schema_version"]
+          },
+          {
+            "role": "difficulty_report_json",
+            "required_count": 1,
+            "required_fields": ["path", "sha256", "schema_version"]
+          },
+          {
+            "role": "strategy_report_md",
+            "required_count": 1,
+            "required_fields": ["path", "sha256", "schema_version"]
+          }
+        ]
+      },
+      "validator": {
+        "selectors": [
+          {
+            "tool_name": "run_command",
+            "command_script": "/home/user/skills/primerize-pca/scripts/plan_split_strategies.py",
+            "exclude_sources": ["dbtl"]
+          }
+        ],
+        "accepted_statuses": ["pass"]
+      },
+      "evidence_roles": [
+        {
+          "role": "assembly_strategy_review_payload",
+          "required_count": 1,
+          "required_fields": ["path", "sha256", "schema_version"]
+        },
+        {
+          "role": "split_strategy_comparison_json",
+          "required_count": 1,
+          "required_fields": ["path", "sha256", "schema_version"]
+        },
+        {
+          "role": "evidence_pack_json",
+          "required_count": 1,
+          "required_fields": ["path", "sha256", "schema_version"]
+        },
+        {
+          "role": "difficulty_report_json",
+          "required_count": 1,
+          "required_fields": ["path", "sha256", "schema_version"]
+        },
+        {
+          "role": "strategy_report_md",
+          "required_count": 1,
+          "required_fields": ["path", "sha256", "schema_version"]
+        }
+      ]
+    }
+  ]
+}

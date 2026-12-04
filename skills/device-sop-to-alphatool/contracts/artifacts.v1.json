@@ -1,0 +1,40 @@
+{
+  "schema_version": "skill_artifacts.v1",
+  "skill_name": "device-sop-to-alphatool",
+  "artifacts": [
+    {
+      "id": "device_code",
+      "artifact_type": "device_code",
+      "stage": "automation_build",
+      "path_match": {
+        "name_globs": [
+          "*_alphatool_v*.py",
+          "step3_*.py"
+        ]
+      }
+    },
+    {
+      "id": "output_protocol",
+      "artifact_type": "output_protocol",
+      "stage": "automation_build",
+      "path_match": {
+        "exact_names": [
+          "output_protocol.json"
+        ],
+        "name_globs": [
+          "output_protocol_v*.json"
+        ]
+      }
+    },
+    {
+      "id": "execution_handoff",
+      "artifact_type": "execution_handoff",
+      "stage": "execution",
+      "path_match": {
+        "exact_names": [
+          "execution_handoff.json"
+        ]
+      }
+    }
+  ]
+}

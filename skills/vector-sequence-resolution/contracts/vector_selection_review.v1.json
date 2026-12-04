@@ -1,0 +1,97 @@
+{
+  "schema_version": "skill_interaction_contract.v1",
+  "contract_id": "vector-sequence-resolution.vector-selection-review.v1",
+  "owner_skill": "vector-sequence-resolution",
+  "interactions": {
+    "exact_vector_selection": {
+      "kind": "selection",
+      "review_type": "vector_selection",
+      "summary": "Exact circular vector candidates require a source decision",
+      "reasoning": "Select one eligible exact vector record from the resolver output. The resolver must rerun with that candidate and produce a resolved_vector.v1 artifact before junction or homology-arm design begins.",
+      "required_field_policy": "none",
+      "required_fields": [],
+      "actions": [],
+      "selection": {
+        "schema_version": "skill_row_selection.v1",
+        "collection_field": "candidates",
+        "row_id_field": "candidate_id",
+        "cardinality": {
+          "min": 1,
+          "max": 1
+        },
+        "eligibility": {
+          "field": "eligible",
+          "eligible_value": true,
+          "exclusion_reason_field": "exclusion_reason",
+          "eligible_requirements": [
+            {
+              "source_fields": ["candidate_id"],
+              "format": "non_empty_string"
+            },
+            {
+              "source_fields": ["sequence_sha256"],
+              "format": "sha256_prefixed"
+            }
+          ],
+          "excluded_requirements": [
+            {
+              "source_fields": ["exclusion_reason"],
+              "format": "non_empty_string"
+            }
+          ]
+        },
+        "response": {
+          "shape": "scalar",
+          "selection_field": "selected_candidate_id",
+          "source_fields": ["candidate_id"],
+          "static_fields": {
+            "decision": "vector_candidate_selected",
+            "review_type": "vector_selection"
+          }
+        },
+        "display": {
+          "title": "Select the exact vector record",
+          "question": "Which eligible circular vector record should be resolved for this construct?",
+          "help": "Only the selected reviewed record and its sequence hash can be used for the resolver rerun. Junction design starts after exact vector resolution.",
+          "submit_label": "Use this vector record",
+          "selection_hint": "Select exactly one eligible vector record.",
+          "eligible_label": "Eligible",
+          "excluded_label": "Excluded",
+          "recommendation_field": "recommended_candidate_id",
+          "recommended_label": "Recommended match",
+          "columns": [
+            {
+              "label": "Record",
+              "kind": "text",
+              "source_fields": ["name", "id", "candidate_id"]
+            },
+            {
+              "label": "Length",
+              "kind": "length_bp",
+              "source_fields": ["length_bp"]
+            },
+            {
+              "label": "Topology",
+              "kind": "text",
+              "source_fields": ["topology"]
+            },
+            {
+              "label": "Source",
+              "kind": "text",
+              "source_fields": ["source_format"]
+            },
+            {
+              "label": "Sequence hash",
+              "kind": "short_hash",
+              "source_fields": ["sequence_sha256"]
+            },
+            {
+              "label": "Eligibility",
+              "kind": "eligibility"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

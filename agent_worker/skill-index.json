@@ -1,0 +1,1381 @@
+{
+  "generated_at": "2026-12-01T13:18:20.560630+00:00",
+  "source_root": "skills",
+  "skills": [
+    {
+      "name": "adaptyv",
+      "description": "Cloud laboratory platform for automated protein testing and validation. Use when designing proteins and needing experimental validation including binding assays, expression testing, thermostability measurements, enzyme activity assays, or protein sequence optimization. Also use for submitting experiments via API, tracking experiment status, downloading results, optimizing protein sequences for better expression using computational tools (NetSolP, SoluProt, SolubleMPNN, ESM), or managing protein design workflows with wet-lab validation.",
+      "source": "kdense",
+      "path": "adaptyv",
+      "required_secrets": [
+        "ADAPTYV_API_KEY"
+      ],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "alphafold-database",
+      "description": "Access AlphaFold 200M+ AI-predicted protein structures. Retrieve structures by UniProt ID, download PDB/mmCIF files, analyze confidence metrics (pLDDT, PAE), for drug discovery and structural biology.",
+      "source": "kdense",
+      "path": "alphafold-database",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "biorxiv-database",
+      "description": "Efficient database search tool for bioRxiv preprint server. Use this skill when searching for life sciences preprints by keywords, authors, date ranges, or categories, retrieving paper metadata, downloading PDFs, or conducting literature reviews.",
+      "source": "kdense",
+      "path": "biorxiv-database",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "biosafety",
+      "description": "Interpret the authoritative contextual human-harm assessment in state.biosafety. Use when a contextual model requests clarification or review, blocks a Run, or when the safety decision needs to be explained; never classify from vocabulary alone.",
+      "source": "custom",
+      "path": "biosafety",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "blast-safety",
+      "description": "Run local BLASTN safety/homology screening against a provided FASTA database. Implements expert tool 3 and provides the comparison primitive for IGSC-like screening.",
+      "source": "custom",
+      "path": "blast-safety",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "citation-management",
+      "description": "Comprehensive citation management for academic research. Search Google Scholar and PubMed for papers, extract accurate metadata, validate citations, and generate properly formatted BibTeX entries. This skill should be used when you need to find papers, verify citation information, convert DOIs to BibTeX, or ensure reference accuracy in scientific writing.",
+      "source": "kdense",
+      "path": "citation-management",
+      "required_secrets": [
+        "NCBI_API_KEY",
+        "NCBI_EMAIL"
+      ],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "colony-pcr-eval",
+      "description": "Evaluate colony-PCR results for an assembly: compute the positive (correct-band-size) clone rate and a pass/replan decision. Use after transformation + colony PCR, before Sanger/NGS verification, to judge assembly success and trigger re-optimization when the positive rate is low.",
+      "source": "custom",
+      "path": "colony-pcr-eval",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "design-to-protocol",
+      "description": "Compile real PCA design artifacts into a hash-bound protocol_parameter_manifest.json, human-readable experiment protocol, and immutable experiment_context.json. Blocks on unresolved scientific parameters, identity/lineage conflicts, path escapes, or artifact hash drift.",
+      "source": "custom",
+      "path": "design-to-protocol",
+      "required_secrets": [],
+      "workflow_role": "node:protocol",
+      "entry_artifacts": [
+        "design_handoff"
+      ],
+      "output_artifacts": [
+        "experiment_protocol",
+        "experiment_context",
+        "protocol_parameter_manifest"
+      ],
+      "accepts_external": false,
+      "compat_aliases": [],
+      "review_types": [
+        "protocol_review"
+      ],
+      "requires": [
+        "design_handoff"
+      ],
+      "outputs": [
+        "experiment_protocol",
+        "experiment_context",
+        "protocol_parameter_manifest"
+      ]
+    },
+    {
+      "name": "device-sop-to-alphatool",
+      "description": "Translate a strict-v2-validated PCA action manifest into a versioned offline AlphaTool bundle (Stage 3). Accept only hash-closed PCA_ASSEMBLY_V1 Stage 2 artifacts; mark the bundle exportable only after both static validation and a network-blocked dry-run pass. Never submit to or connect to a real device.",
+      "source": "custom",
+      "path": "device-sop-to-alphatool",
+      "required_secrets": [],
+      "workflow_role": "node:automation_build",
+      "entry_artifacts": [
+        "stage_bundle_manifest",
+        "review_result",
+        "protocol_action_manifest",
+        "translation_trace",
+        "device_sop"
+      ],
+      "output_artifacts": [
+        "automation_script",
+        "output_protocol",
+        "export_trace",
+        "validation_report",
+        "offline_bundle"
+      ],
+      "accepts_external": false,
+      "compat_aliases": [],
+      "review_types": [
+        "automation_build_review"
+      ],
+      "modes": [
+        "build",
+        "review",
+        "repair"
+      ],
+      "requires": [
+        "frozen_stage2_bundle",
+        "approved_stage2_review_result",
+        "protocol_action_manifest",
+        "translation_trace",
+        "restricted_device_sop",
+        "LAB_AUTOMATION_DEVICE_SOP_ENABLED",
+        "LAB_AUTOMATION_ALPHATOOL_EXPORT_ENABLED",
+        "LAB_AUTOMATION_VERIFIED_CONFIRMATION_RECEIPTS_ENABLED"
+      ],
+      "outputs": [
+        "alphatool_python_script",
+        "output_protocol_json",
+        "alphatool_export_trace",
+        "static_validation_report",
+        "offline_dry_run_report",
+        "alphatool_offline_bundle",
+        "stage3_review_input_manifest"
+      ],
+      "forbidden": [
+        "stage2_redesign",
+        "hardware_runtime",
+        "device_driver",
+        "device_launch",
+        "device_submission"
+      ],
+      "entry_conditions": [
+        "requires exact frozen Stage 2 bundle and API-persisted approved ReviewResult",
+        "supplied and persisted ReviewResult refs must be canonically equal including metadata",
+        "all three automation and verified-receipt gates must be enabled",
+        "builder resolves action manifest, trace, and device SOP only from the reviewed bundle"
+      ]
+    },
+    {
+      "name": "diffdock",
+      "description": "Diffusion-based molecular docking. Predict protein-ligand binding poses from PDB/SMILES, confidence scores, virtual screening, for structure-based drug design. Not for affinity prediction.",
+      "source": "kdense",
+      "path": "diffdock",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "dnachisel-optimizer",
+      "description": "Codon optimization using DNAChisel for heterologous expression. Use when a gene must be optimized for an explicitly confirmed expression host, including within a gene-assembly workflow, while controlling GC content and restriction sites. Accepts protein or DNA input and provides codon_optimize.py.",
+      "source": "custom",
+      "path": "dnachisel-optimizer",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "docx",
+      "description": "Document toolkit (.docx). Create/edit documents, tracked changes, comments, formatting preservation, text extraction, for professional document processing.",
+      "source": "kdense",
+      "path": "document-skills/docx",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "ena-nucleotide-search",
+      "description": "Search EBI ENA for nucleotide records and EMBL CDS annotations, especially when NCBI is unavailable. Returned bases are the whole accession record; downstream extraction requires a verified feature location.",
+      "source": "custom",
+      "path": "ena-nucleotide-search",
+      "required_secrets": [],
+      "workflow_role": "node:sequence-search",
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": [],
+      "modes": [
+        "search",
+        "search_only",
+        "identity_evidence"
+      ],
+      "entry_conditions": [
+        "standalone lookup is read-only and ends after search/export",
+        "assembly workflows must bind an explicit workflow phase"
+      ]
+    },
+    {
+      "name": "error-correction",
+      "description": "Decide whether an oligo-pool assembly/PCA product needs T7 Endonuclease I mismatch-cleavage error correction, and emit the correction plan plus wet-lab protocol. Use when an assembled construct is at least 1000 bp or is built from at least 20 oligos, before sequencing or validation, especially for OMEGA/PCA long constructs.",
+      "source": "custom",
+      "path": "error-correction",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "esm",
+      "description": "Comprehensive toolkit for protein language models including ESM3 (generative multimodal protein design across sequence, structure, and function) and ESM C (efficient protein embeddings and representations). Use this skill when working with protein sequences, structures, or function prediction; designing novel proteins; generating protein embeddings; performing inverse folding; or conducting protein engineering tasks. Supports both local model usage and cloud-based Forge API for scalable inference.",
+      "source": "kdense",
+      "path": "esm",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "excel-to-fasta",
+      "description": "Convert uploaded Excel/CSV sequence order sheets into FASTA plus validation JSON. Use for expert tool 1 when customer order tables contain gene/protein names and DNA or amino-acid sequences.",
+      "source": "custom",
+      "path": "excel-to-fasta",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "fluorescence-quant",
+      "description": "ImageJ-style fluorescence quantification of plate/colony images: per-image or per-well (plate grid) background-subtracted integrated density, mean intensity, and Otsu signal area, for a chosen channel (green=GFP, red=mCherry). Use to quantify expression from fluorescence images in the data-analysis stage.",
+      "source": "custom",
+      "path": "fluorescence-quant",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "gene-assembly-workflow",
+      "description": "Plan evidence-bound gene-assembly work from the user's requested construct through reviewed design deliverables and, when selected, the gated AlphaTool offline-export workflow. Use for sequence identity, codon optimization, vector/junction design, oligo design, ordering, and related assembly requests.",
+      "source": "custom",
+      "path": "gene-assembly-workflow",
+      "required_secrets": [],
+      "workflow_role": "workflow:design",
+      "entry_artifacts": [
+        "natural_language",
+        "dna_sequence",
+        "protein_sequence",
+        "optimized_sequence"
+      ],
+      "output_artifacts": [
+        "design_report",
+        "design_handoff",
+        "oligo_order"
+      ],
+      "accepts_external": false,
+      "compat_aliases": [
+        "gene-design-workflow"
+      ],
+      "review_types": [
+        "sequence_selection",
+        "optimization_review",
+        "assembly_review",
+        "order_preview"
+      ],
+      "modes": [
+        "plan",
+        "entry_gate",
+        "replan"
+      ],
+      "requires": [
+        "natural_language_or_sequence_or_upload"
+      ],
+      "outputs": [
+        "typed_gene_assembly_todos",
+        "phase_plan"
+      ],
+      "forbidden": [
+        "direct_execution"
+      ],
+      "entry_conditions": [
+        "use only for planning; do not emit as executable todo"
+      ]
+    },
+    {
+      "name": "generate-image",
+      "description": "Generate or edit images using AI models (FLUX, Gemini). Use for general-purpose image generation including photos, illustrations, artwork, visual assets, concept art, and any image that is not a technical diagram or schematic. For flowcharts, circuits, pathways, and technical diagrams, use the scientific-schematics skill instead.",
+      "source": "kdense",
+      "path": "generate-image",
+      "required_secrets": [
+        "OPENROUTER_API_KEY"
+      ],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "geniml",
+      "description": "This skill should be used when working with genomic interval data (BED files) for machine learning tasks. Use for training region embeddings (Region2Vec, BEDspace), single-cell ATAC-seq analysis (scEmbed), building consensus peaks (universes), or any ML-based analysis of genomic regions. Applies to BED file collections, scATAC-seq data, chromatin accessibility datasets, and region-based genomic feature learning.",
+      "source": "kdense",
+      "path": "geniml",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "gtars",
+      "description": "High-performance toolkit for genomic interval analysis in Rust with Python bindings. Use when working with genomic regions, BED files, coverage tracks, overlap detection, tokenization for ML models, or fragment analysis in computational genomics and machine learning applications.",
+      "source": "kdense",
+      "path": "gtars",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "hierarchical-split",
+      "description": "Split long DNA inserts into PCA-sized fragments with overlap/junction metrics. Implements expert tool 5 as a script-first design skill.",
+      "source": "custom",
+      "path": "hierarchical-split",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "hla-engineering",
+      "description": "A comprehensive skill for HLA structural biology research. Includes standard SOPs for HLA allele sequence retrieval, 3D structure modeling (SwissModel), structural processing (domain extraction/transplantation), molecular docking (HDOCK), and affinity calculation.",
+      "source": "custom",
+      "path": "hla_engineering",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "host-confirmation",
+      "description": "Confirm the expression host for a sequence whose identity has already been approved, binding the user's choice to an installed DNAChisel codon-usage table before optimization. Use when host choice changes codon optimization and no current-workflow host receipt exists. Decision-only: read the capability note and call request_expert_review once; never run a sandbox command or analysis.",
+      "source": "custom",
+      "path": "host-confirmation",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "igsc-screen",
+      "description": "Conservative IGSC-like sequence screening wrapper. Uses a provided controlled-sequence FASTA plus keyword metadata; never certifies compliance without a database.",
+      "source": "custom",
+      "path": "igsc-screen",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "insert-frame-validation",
+      "description": "Validate insert ORF, start/stop codons, length modulo 3, and optional fusion frame assumptions. Implements expert tool 10.",
+      "source": "custom",
+      "path": "insert-frame-validation",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "lab-automation-workflow",
+      "description": "Plan the next evidence-valid experiment-preparation capability from a requested protocol, SOP, or complete gene-assembly handoff through a reviewed AlphaTool offline export. Preserve the selected endpoint and never connect to or operate a physical device.",
+      "source": "custom",
+      "path": "lab-automation-workflow",
+      "required_secrets": [],
+      "workflow_role": "workflow:automation",
+      "entry_artifacts": [
+        "design_handoff",
+        "protocol",
+        "protocol_parameter_manifest",
+        "experiment_context"
+      ],
+      "output_artifacts": [
+        "experiment_protocol",
+        "experiment_context",
+        "manual_sop",
+        "validation_report",
+        "review_payload",
+        "stage1_bundle_manifest"
+      ],
+      "accepts_external": false,
+      "compat_aliases": [],
+      "review_types": [
+        "protocol_review",
+        "sop_review",
+        "manual_sop_review",
+        "device_sop_review",
+        "automation_build_review"
+      ],
+      "modes": [
+        "plan",
+        "entry_gate",
+        "replan"
+      ],
+      "requires": [
+        "design_handoff_or_hash_bound_protocol_parameter_manifest_and_experiment_context"
+      ],
+      "outputs": [
+        "typed_current_stage_todo",
+        "phase_plan_to_manual_sop_review_pending"
+      ],
+      "forbidden": [
+        "direct_execution",
+        "default_stage2_or_stage3",
+        "hardware_runtime",
+        "device_launch"
+      ],
+      "entry_conditions": [
+        "default plan stops after approved Stage 1 manual SOP",
+        "downstream stages require their explicit flags and reviewed frozen bundles",
+        "do not emit as executable todo"
+      ]
+    },
+    {
+      "name": "literature-review",
+      "description": "Conduct comprehensive, systematic literature reviews using multiple academic databases (PubMed, arXiv, bioRxiv, Semantic Scholar, etc.). This skill should be used when conducting systematic literature reviews, meta-analyses, research synthesis, or comprehensive literature searches across biomedical, scientific, and technical domains. Creates professionally formatted markdown documents and PDFs with verified citations in multiple citation styles (APA, Nature, Vancouver, etc.).",
+      "source": "kdense",
+      "path": "literature-review",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "manual-sop-to-device-sop",
+      "description": "Compile a reviewed PCA_ASSEMBLY_V1 manual SOP and user-confirmed AlphaTool hardware/action bindings into a strict, traceable, offline device SOP (Stage 2). Use only on an explicitly enabled PCA strict-v2 path; stop for missing parameters, dynamic volumes, unconfirmed hardware, or any other experiment type, and never invent device defaults.",
+      "source": "custom",
+      "path": "manual-sop-to-device-sop",
+      "required_secrets": [],
+      "workflow_role": "node:device_sop",
+      "entry_artifacts": [
+        "stage_bundle_manifest",
+        "review_result",
+        "protocol_parameter_manifest",
+        "manual_sop",
+        "hardware_binding",
+        "protocol_action_draft"
+      ],
+      "output_artifacts": [
+        "protocol_action_manifest",
+        "translation_trace",
+        "device_sop",
+        "validation_report",
+        "stage2_bundle_manifest"
+      ],
+      "accepts_external": false,
+      "compat_aliases": [],
+      "review_types": [
+        "device_sop_review"
+      ],
+      "modes": [
+        "build",
+        "review",
+        "repair",
+        "clarification"
+      ],
+      "requires": [
+        "frozen_stage1_bundle",
+        "approved_stage1_review_result",
+        "ready_protocol_parameter_manifest",
+        "reviewed_manual_sop",
+        "confirmed_hardware_binding",
+        "confirmed_protocol_action_draft",
+        "LAB_AUTOMATION_DEVICE_SOP_ENABLED",
+        "LAB_AUTOMATION_VERIFIED_CONFIRMATION_RECEIPTS_ENABLED"
+      ],
+      "outputs": [
+        "protocol_action_manifest",
+        "translation_trace",
+        "restricted_device_sop",
+        "strict_stage2_validation_report",
+        "stage2_bundle_manifest",
+        "stage2_review_input_manifest"
+      ],
+      "forbidden": [
+        "python_script",
+        "output_protocol_json",
+        "hardware_runtime"
+      ],
+      "entry_conditions": [
+        "requires exact frozen Stage 1 bundle and API-persisted approved ReviewResult",
+        "requires ready parameter manifest and user-confirmed hardware/action bindings",
+        "both Stage 2 and verified-receipt gates must be enabled"
+      ]
+    },
+    {
+      "name": "markitdown",
+      "description": "Convert non-PDF office and web documents to Markdown. Supports DOCX, PPTX, XLSX, images, audio, HTML, CSV, JSON, XML, ZIP, YouTube URLs, EPubs and more.",
+      "source": "kdense",
+      "path": "markitdown",
+      "required_secrets": [
+        "OPENROUTER_API_KEY"
+      ],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "matplotlib",
+      "description": "Low-level plotting library for full customization. Use when you need fine-grained control over every plot element, creating novel plot types, or integrating with specific scientific workflows. Export to PNG/PDF/SVG for publication. For quick statistical plots use seaborn; for interactive plots use plotly; for publication-ready multi-panel figures with journal styling, use scientific-visualization.",
+      "source": "kdense",
+      "path": "matplotlib",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "metric-trend-plotter",
+      "description": "Generate publication-style metric trend figures from DBTL iteration metrics. Use after multi-round optimization, validation, or expert-review preparation when the user needs a formal SVG/PNG/CSV artifact showing how metrics changed across attempts. Frontend inline charts remain the primary live UI; this skill creates durable report-ready figures.",
+      "source": "custom",
+      "path": "metric-trend-plotter",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "multi-plate-planner",
+      "description": "Plan multi-plate / multi-run batching for a device assembly job so it never silently overflows per-run capacity. Use when the sample count exceeds a single device run (paper: up to 16 samples per run in one 96-well plate); serializes into sequential plate runs with well assignments.",
+      "source": "custom",
+      "path": "multi-plate-planner",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "multi-source-sequence-search",
+      "description": "Resolve a gene-assembly target into a reviewable identity from structured UniProt/ENA evidence or a hash-bound uploaded DNA/protein inventory. Preserve uploaded protein as protein. Stop after sequence selection; do not continue into host choice, optimization, primer design, ordering, or device execution.",
+      "source": "custom",
+      "path": "multi-source-sequence-search",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "mutant-library-design",
+      "description": "Generate a mutant or variant LIBRARY of N sequences from ONE template gene. Use when: (1) the user asks to assemble or synthesize many variants of a SINGLE named gene and N cannot come from a database search—for example, 'assemble 200 GFP genes' or 'a library of 200 GFP variants'; (2) the user wants a directed-evolution, screening, or expression library; or (3) the upstream `sequence_source_scope` clarification was answered `library` or `mix`. Produces a multi-record, synthesis-ready DNA FASTA that flows directly into omega-assembly (`--input LIBRARY.fasta`). Provides the CLI scripts generate_library.py and validate_library.py. Strategies: random (error-prone point mutagenesis), codon_variants (synonymous codon diversity), and mutation_list (explicit A123G sets).",
+      "source": "custom",
+      "path": "mutant-library-design",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [
+        "protein_sequence",
+        "dna_sequence",
+        "sequence_identity"
+      ],
+      "output_artifacts": [
+        "variant_library_fasta"
+      ],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": [
+        "library_review"
+      ]
+    },
+    {
+      "name": "ncbi-gene-search",
+      "description": "Search NCBI Gene for gene symbols, identifiers, aliases, organisms, and candidate gene records. Use when the user asks to search/query a gene, DNA/nucleotide identity, RefSeq/GenBank-related gene record, quoted gene-like identifier, or when a gene assembly workflow needs a non-UniProt identity fallback. Do not use for protein-only search-only requests; use uniprot-search there.",
+      "source": "custom",
+      "path": "ncbi-gene-search",
+      "required_secrets": [],
+      "workflow_role": "node:sequence-search",
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": [],
+      "modes": [
+        "search",
+        "search_only",
+        "identity_evidence"
+      ],
+      "entry_conditions": [
+        "standalone lookup is read-only and ends after search/export",
+        "assembly workflows must bind an explicit workflow phase"
+      ]
+    },
+    {
+      "name": "ncbi-nucleotide-search",
+      "description": "Search NCBI Nucleotide/nuccore for DNA/RefSeq/GenBank records and fetch GenBank XML CDS annotations. Returned sequence is the whole accession record; only a verified CDS feature location may be extracted downstream.",
+      "source": "custom",
+      "path": "ncbi-nucleotide-search",
+      "required_secrets": [],
+      "workflow_role": "node:sequence-search",
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": [],
+      "modes": [
+        "search",
+        "search_only",
+        "identity_evidence"
+      ],
+      "entry_conditions": [
+        "standalone lookup is read-only and ends after search/export",
+        "assembly workflows must bind an explicit workflow phase"
+      ]
+    },
+    {
+      "name": "offline-device-script",
+      "description": "Author an offline AlphaTool SDK Python script from an approved device contract. Emits one literal BENCHMARK_CONTRACT matching the approved contract plus a build_protocol() that drives the real mgi_alphatool SDK (offline build/export only). No controller submission, no hardware execution, no borrowed third-party renderer. Pair with an offline SDK validator that checks syntax, real SDK build, native export and executed-trace alignment; repair at most once after a faulted native return.",
+      "source": "custom",
+      "path": "offline-device-script",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "oligo-order",
+      "description": "Generate oligo order files (CSV/Excel) and a hash-bound design report/handoff from one explicitly selected primer design. Use for the final gene-assembly ordering step, vendor CSV/XLSX output, or purchase review. Preserves oligo amount semantics and refuses a ready handoff when host, upstream provenance, or the exact error-correction assessment is unresolved.",
+      "source": "custom",
+      "path": "oligo-order",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "oligo-set-validation",
+      "description": "Validate existing user-provided or system-generated oligo sets before SOP generation, ordering, or automation. Use for split oligos in CSV, XLSX, FASTA, or input_inventory.json; do not use to design new oligos.",
+      "source": "custom",
+      "path": "oligo-set-validation",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "omega-assembly",
+      "description": "OMEGA Golden Gate assembly design for multi-gene or library constructs. Use when the confirmed request and reviewed method evidence call for Golden Gate oligo-pool design. Provides the run_omega.py CLI.",
+      "source": "custom",
+      "path": "omega-assembly",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "openalex-database",
+      "description": "Query and analyze scholarly literature using the OpenAlex database. This skill should be used when searching for academic papers, analyzing research trends, finding works by authors or institutions, tracking citations, discovering open access publications, or conducting bibliometric analysis across 240M+ scholarly works. Use for literature searches, research output analysis, citation analysis, and academic database queries.",
+      "source": "kdense",
+      "path": "openalex-database",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "pca-protocol-gen",
+      "description": "Compatibility wrapper that preserves the legacy skill name after migration to design-to-protocol. Fixes assembly_strategy=PCA, compiles design_handoff.json into {gene}_experiment_protocol.md and experiment_context.json, then enters protocol_review.",
+      "source": "custom",
+      "path": "pca-protocol-gen",
+      "required_secrets": [],
+      "workflow_role": "compat:protocol",
+      "entry_artifacts": [
+        "design_handoff"
+      ],
+      "output_artifacts": [
+        "experiment_protocol",
+        "experiment_context"
+      ],
+      "accepts_external": false,
+      "compat_aliases": [
+        "legacy-pca-protocol-gen"
+      ],
+      "review_types": [
+        "protocol_review"
+      ],
+      "modes": [
+        "build"
+      ],
+      "requires": [
+        "design_handoff"
+      ],
+      "outputs": [
+        "experiment_protocol",
+        "experiment_context"
+      ],
+      "forbidden": [
+        "device_sop",
+        "python_script"
+      ],
+      "entry_conditions": [
+        "legacy compatibility skill; prefer design-to-protocol for new plans"
+      ]
+    },
+    {
+      "name": "pca-sop-gen",
+      "description": "Compatibility router for the legacy pca-sop-gen skill name. Delegate execution to the deterministic protocol-to-manual-sop product path and its registered, hash-bound resources; never load historical fixed-example rule files as runtime instructions.",
+      "source": "custom",
+      "path": "pca-sop-gen",
+      "required_secrets": [],
+      "workflow_role": "compat:manual_sop",
+      "entry_artifacts": [
+        "protocol",
+        "protocol_parameter_manifest",
+        "experiment_context"
+      ],
+      "output_artifacts": [
+        "manual_sop",
+        "validation_report",
+        "review_payload",
+        "stage1_bundle_manifest"
+      ],
+      "accepts_external": false,
+      "compat_aliases": [
+        "legacy-pca-sop-gen"
+      ],
+      "review_types": [
+        "sop_review",
+        "manual_sop_review"
+      ],
+      "modes": [
+        "build"
+      ],
+      "requires": [
+        "protocol",
+        "protocol_parameter_manifest",
+        "experiment_context"
+      ],
+      "outputs": [
+        "manual_sop",
+        "validation_report",
+        "manual_sop_review_payload",
+        "stage1_bundle_manifest"
+      ],
+      "forbidden": [
+        "device_sop",
+        "python_script"
+      ],
+      "entry_conditions": [
+        "legacy compatibility router; delegate to protocol-to-manual-sop",
+        "use only registered Stage 1 resources and never historical fixed-example rules",
+        "preserve the source experiment_context without mutation"
+      ]
+    },
+    {
+      "name": "pdb-database",
+      "description": "Access RCSB PDB for 3D protein/nucleic acid structures. Search by text/sequence/structure, download coordinates (PDB/mmCIF), retrieve metadata, for structural biology and drug discovery.",
+      "source": "kdense",
+      "path": "pdb-database",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "pdf",
+      "description": "PDF structural manipulation toolkit for creating PDFs, merging/splitting, filling forms, and rendering pages. Not for PDF content extraction; use pdf2md-mineru for reading or Markdown conversion.",
+      "source": "kdense",
+      "path": "document-skills/pdf",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "pdf2md-mineru",
+      "description": "Parse uploaded PDF documents with MinerU precise parsing. Use for PDF-to-Markdown, protocol PDF reading, summaries, tables, formulas, figures, and OCR-sensitive PDF extraction. Never use markitdown, pdfplumber, PyPDF2, pypdf, or shell PDF parsers for PDF content extraction.",
+      "source": "custom",
+      "path": "pdf2md-mineru",
+      "required_secrets": [
+        "MINERU_API_TOKEN"
+      ],
+      "workflow_role": null,
+      "entry_artifacts": [
+        "source_pdf"
+      ],
+      "output_artifacts": [
+        "parsed_markdown",
+        "parse_manifest",
+        "page_map",
+        "content_blocks"
+      ],
+      "accepts_external": true,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "peer-review",
+      "description": "Structured manuscript/grant review with checklist-based evaluation. Use when writing formal peer reviews with specific criteria methodology assessment, statistical validity, reporting standards compliance (CONSORT/STROBE), and constructive feedback. Best for actual review writing, manuscript revision. For evaluating claims/evidence quality use scientific-critical-thinking; for quantitative scoring frameworks use scholar-evaluation.",
+      "source": "kdense",
+      "path": "peer-review",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "perplexity-search",
+      "description": "Perform AI-powered web searches with real-time information using Perplexity models via LiteLLM and OpenRouter. This skill should be used when conducting web searches for current information, finding recent scientific literature, getting grounded answers with source citations, or accessing information beyond the model knowledge cutoff. Provides access to multiple Perplexity models including Sonar Pro, Sonar Pro Search (advanced agentic search), and Sonar Reasoning Pro through a single OpenRouter API key.",
+      "source": "kdense",
+      "path": "perplexity-search",
+      "required_secrets": [
+        "OPENROUTER_API_KEY"
+      ],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "plotly",
+      "description": "Interactive visualization library. Use when you need hover info, zoom, pan, or web-embeddable charts. Best for dashboards, exploratory analysis, and presentations. For static publication figures use matplotlib or scientific-visualization.",
+      "source": "kdense",
+      "path": "plotly",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "pptx",
+      "description": "Presentation toolkit (.pptx). Create/edit slides, layouts, content, speaker notes, comments, for programmatic presentation creation and modification.",
+      "source": "kdense",
+      "path": "document-skills/pptx",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "primerize-pca",
+      "description": "PCA (Polymerase Cycling Assembly) primer design for single-gene synthesis. Use for overlapping primer design when the confirmed target and reviewed evidence fit this capability. Provides the run_primerize.py CLI and versioned method-boundary evidence.",
+      "source": "custom",
+      "path": "primerize-pca",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "probe-design-bed",
+      "description": "Automated NGS probe design BED file construction from gene lists. Transform gene symbols into production-ready BED files for targeted sequencing panels. Use when: (1) Designing SNV/INDEL capture panels from gene lists, (2) Need to extract exon coordinates with padding and merging, (3) Working with NCBI GFF3 annotations, (4) Converting between NCBI and UCSC chromosome formats, (5) Handling gene name aliases and normalization",
+      "source": "kdense",
+      "path": "probe-design-bed",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "protocol-to-manual-sop",
+      "description": "Fail-closed Stage 1 compiler for PCA_ASSEMBLY_V1. Converts a hash-bound protocol and protocol_parameter_manifest.json into a validated manual SOP, frozen bundle, and independent sop_review payload. Stops before every device-specific stage.",
+      "source": "custom",
+      "path": "protocol-to-manual-sop",
+      "required_secrets": [],
+      "workflow_role": "node:manual_sop",
+      "entry_artifacts": [
+        "protocol",
+        "protocol_parameter_manifest",
+        "experiment_context"
+      ],
+      "output_artifacts": [
+        "manual_sop",
+        "validation_report",
+        "review_payload",
+        "stage1_bundle_manifest"
+      ],
+      "accepts_external": false,
+      "compat_aliases": [],
+      "review_types": [
+        "sop_review",
+        "manual_sop_review"
+      ],
+      "modes": [
+        "build",
+        "review",
+        "repair",
+        "clarification"
+      ],
+      "requires": [
+        "source_protocol",
+        "protocol_parameter_manifest",
+        "experiment_context"
+      ],
+      "outputs": [
+        "manual_sop",
+        "context_handoff_section_1",
+        "rubric_eval_L2",
+        "manual_sop_validation_report",
+        "stage1_bundle_manifest",
+        "manual_sop_review_payload"
+      ],
+      "forbidden": [
+        "device_sop",
+        "python_script",
+        "output_protocol_json"
+      ],
+      "entry_conditions": [
+        "requires protocol markdown or parsed protocol artifact hash-bound to the parameter manifest",
+        "requires ready PCA_ASSEMBLY_V1 protocol_parameter_manifest",
+        "does not ask device or inventory questions"
+      ]
+    },
+    {
+      "name": "pubmed-database",
+      "description": "Direct REST API access to PubMed. Advanced Boolean/MeSH queries, E-utilities API, batch processing, citation management. For Python workflows, prefer biopython (Bio.Entrez). Use this for direct HTTP/REST work or custom API implementations.",
+      "source": "kdense",
+      "path": "pubmed-database",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "research-lookup",
+      "description": "Look up current research information using Perplexity Sonar Pro Search or Sonar Reasoning Pro models through OpenRouter. Automatically selects the best model based on query complexity. Search academic papers, recent studies, technical documentation, and general research information with citations.",
+      "source": "kdense",
+      "path": "research-lookup",
+      "required_secrets": [
+        "OPENROUTER_API_KEY"
+      ],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "rowan",
+      "description": "Cloud-based quantum chemistry platform with Python API. Preferred for computational chemistry workflows including pKa prediction, geometry optimization, conformer searching, molecular property calculations, protein-ligand docking (AutoDock Vina), and AI protein cofolding (Chai-1, Boltz-1/2). Use when tasks involve quantum chemistry calculations, molecular property prediction, DFT or semiempirical methods, neural network potentials (AIMNet2), protein-ligand binding predictions, or automated computational chemistry pipelines. Provides cloud compute resources with no local setup required.",
+      "source": "kdense",
+      "path": "rowan",
+      "required_secrets": [
+        "ROWAN_API_KEY"
+      ],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "scientific-schematics",
+      "description": "Create publication-quality scientific diagrams using Nano Banana Pro AI with smart iterative refinement. Uses Gemini 3 Pro for quality review. Only regenerates if quality is below threshold for your document type. Specialized in neural network architectures, system diagrams, flowcharts, biological pathways, and complex scientific visualizations.",
+      "source": "kdense",
+      "path": "scientific-schematics",
+      "required_secrets": [
+        "OPENROUTER_API_KEY"
+      ],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "scientific-slides",
+      "description": "Build slide decks and presentations for research talks. Use this for making PowerPoint slides, conference presentations, seminar talks, research presentations, thesis defense slides, or any scientific talk. Provides slide structure, design templates, timing guidance, and visual validation. Works with PowerPoint and LaTeX Beamer.",
+      "source": "kdense",
+      "path": "scientific-slides",
+      "required_secrets": [
+        "OPENROUTER_API_KEY"
+      ],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "scientific-visualization",
+      "description": "Meta-skill for publication-ready figures. Use when creating journal submission figures requiring multi-panel layouts, significance annotations, error bars, colorblind-safe palettes, and specific journal formatting (Nature, Science, Cell). Orchestrates matplotlib/seaborn/plotly with publication styles. For quick exploration use seaborn or plotly directly.",
+      "source": "kdense",
+      "path": "scientific-visualization",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "scientific-writing",
+      "description": "Core skill for the deep research and writing tool. Write scientific manuscripts in full paragraphs (never bullet points). Use two-stage process with (1) section outlines with key points using research-lookup then (2) convert to flowing prose. IMRAD structure, citations (APA/AMA/Vancouver), figures/tables, reporting guidelines (CONSORT/STROBE/PRISMA), for research papers and journal submissions.",
+      "source": "kdense",
+      "path": "scientific-writing",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "seaborn",
+      "description": "Statistical visualization with pandas integration. Use for quick exploration of distributions, relationships, and categorical comparisons with attractive defaults. Best for box plots, violin plots, pair plots, heatmaps. Built on matplotlib. For interactive plots use plotly; for publication styling use scientific-visualization.",
+      "source": "kdense",
+      "path": "seaborn",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "sequence-complexity-dsce",
+      "description": "Evaluate DNA sequence synthesis complexity with GC, local GC, repeat, palindrome, homopolymer, and optional ViennaRNA hairpin checks. Implements expert tool 7 DSCE.",
+      "source": "custom",
+      "path": "sequence-complexity-dsce",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "sequence-panel-selection",
+      "description": "Build a hash-bound multi-target sequence panel review after independent sequence identities are available. Use only to let the user retain one or two of exactly three eligible, sequence-bearing targets; do not use it to choose several source records for one identity.",
+      "source": "custom",
+      "path": "sequence-panel-selection",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "sequencing-analysis",
+      "description": "Compare Sanger/FASTA or NGS consensus reads against a reference insert and produce pass/fail variant summary. Foundation for expert tool 6.",
+      "source": "custom",
+      "path": "sequencing-analysis",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "string-database",
+      "description": "Query STRING API for protein-protein interactions (59M proteins, 20B interactions). Network analysis, GO/KEGG enrichment, interaction discovery, 5000+ species, for systems biology.",
+      "source": "kdense",
+      "path": "string-database",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "torchdrug",
+      "description": "PyTorch-native graph neural networks for molecules and proteins. Use when building custom GNN architectures for drug discovery, protein modeling, or knowledge graph reasoning. Best for custom model development, protein property prediction, retrosynthesis. For pre-trained models and diverse featurizers use deepchem; for benchmark datasets use pytdc.",
+      "source": "kdense",
+      "path": "torchdrug",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "two-level-assembly",
+      "description": "Design a conservative two-level block/segment assembly plan for 4-8kb inserts. Implements expert tool 5b planning before wet-lab protocol generation.",
+      "source": "custom",
+      "path": "two-level-assembly",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "uniprot-database",
+      "description": "Direct REST API access to UniProt. Protein searches, FASTA retrieval, ID mapping, Swiss-Prot/TrEMBL. For Python workflows with multiple databases, prefer bioservices (unified interface to 40+ services). Use this for direct HTTP/REST work or UniProt-specific control.",
+      "source": "kdense",
+      "path": "uniprot-database",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "uniprot-search",
+      "description": "Search UniProt REST API for protein sequences by name, organism, or gene. Use for a standalone protein/name lookup as one executable Skill; its execution contract owns bounded sequence-bearing recovery. In a gene-assembly workflow, UniProt is reviewed protein/reference evidence rather than a DNA/CDS source, and the workflow contract owns any multi-source nucleotide resolution. Provides CLI script search_uniprot.py with JSON output.",
+      "source": "custom",
+      "path": "uniprot-search",
+      "required_secrets": [],
+      "workflow_role": "node:sequence-search",
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": [],
+      "modes": [
+        "search",
+        "search_only",
+        "identity_evidence"
+      ],
+      "entry_conditions": [
+        "standalone lookup is read-only and ends after search/export",
+        "assembly workflows must bind an explicit workflow phase"
+      ]
+    },
+    {
+      "name": "uploaded-input-inspection",
+      "description": "Inspect user-uploaded biological or scientific input files when their contents are relevant to the current request and no sufficient typed inventory exists. Use workspace evidence before asking the user about file facts; delegate relevant PDF content extraction to pdf2md-mineru.",
+      "source": "custom",
+      "path": "uploaded-input-inspection",
+      "required_secrets": [],
+      "workflow_role": "node:input_inspection",
+      "entry_artifacts": [
+        "user_upload"
+      ],
+      "output_artifacts": [
+        "input_inventory"
+      ],
+      "accepts_external": true,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "uspto-database",
+      "description": "Access USPTO APIs for patent/trademark searches, examination history (PEDS), assignments, citations, office actions, TSDR, for IP analysis and prior art searches.",
+      "source": "kdense",
+      "path": "uspto-database",
+      "required_secrets": [
+        "PATENTSVIEW_API_KEY",
+        "USPTO_API_KEY"
+      ],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "vector-assembly-design",
+      "description": "Derive a hash-bound circular-vector junction, homology arms, and the paper-aligned left-arm + core-insert + right-arm PCA target from an exact resolved vector record.",
+      "source": "custom",
+      "path": "vector-assembly-design",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "vector-recommendation",
+      "description": "Recommend reviewable E. coli protein-expression vectors from a versioned, target-independent capability catalog; never choose a vector from a gene name or invent sequence evidence.",
+      "source": "custom",
+      "path": "vector-recommendation",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "vector-sequence-resolution",
+      "description": "Resolve an exact cloning-vector sequence from uploaded/workspace evidence, an INSDC accession, a configured catalog, a hash-pinned official provider, or bounded ENA discovery. Use before vector assembly design; a name hit is not sequence evidence until its exact full record is fetched and verified.",
+      "source": "custom",
+      "path": "vector-sequence-resolution",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "venue-templates",
+      "description": "Access comprehensive LaTeX templates, formatting requirements, and submission guidelines for major scientific publication venues (Nature, Science, PLOS, IEEE, ACM), academic conferences (NeurIPS, ICML, CVPR, CHI), research posters, and grant proposals (NSF, NIH, DOE, DARPA). This skill should be used when preparing manuscripts for journal submission, conference papers, research posters, or grant proposals and need venue-specific formatting requirements and templates.",
+      "source": "kdense",
+      "path": "venue-templates",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    },
+    {
+      "name": "xlsx",
+      "description": "Spreadsheet toolkit (.xlsx/.csv). Create/edit with formulas/formatting, analyze data, visualization, recalculate formulas, for spreadsheet processing and analysis.",
+      "source": "kdense",
+      "path": "document-skills/xlsx",
+      "required_secrets": [],
+      "workflow_role": null,
+      "entry_artifacts": [],
+      "output_artifacts": [],
+      "accepts_external": null,
+      "compat_aliases": [],
+      "review_types": []
+    }
+  ]
+}

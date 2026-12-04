@@ -1,0 +1,14 @@
+{
+  "task_id": "T20",
+  "request_schema": "dmap-rule-request-1",
+  "goal": "pool_comparison",
+  "method": "OMEGA",
+  "inputs": {
+    "initial_230nt_pool": "fixtures/S5_OMEGA_230nt_targets.fasta",
+    "initial_300nt_pool": "fixtures/S5_OMEGA_300nt_targets.fasta",
+    "redesigned_5target_subpool": "fixtures/S7_OMEGA_redesigned_5targets.fasta",
+    "metrics": "fixtures/S9_S11_reference_metrics.json",
+    "recipe": "fixtures/S2_GoldenGate_reaction_reference.json"
+  },
+  "replicates": 1
+}

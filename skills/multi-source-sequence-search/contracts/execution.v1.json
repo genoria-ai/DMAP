@@ -1,0 +1,465 @@
+{
+  "schema_version": "skill_execution_contract.v1",
+  "skill_name": "multi-source-sequence-search",
+  "tool_boundary": "extend_declared",
+  "required_tools": [
+    "read_skill_file",
+    "run_command"
+  ],
+  "required_skill_reads": [
+    "uniprot-search",
+    "ena-nucleotide-search"
+  ],
+  "optional_tools": [
+    "inspect_workspace_file",
+    "run_code",
+    "download_file_from_server_to_sandbox",
+    "upload_file_from_sandbox_to_server",
+    "request_expert_review"
+  ],
+  "forbidden_tools": [],
+  "run_command": {
+    "activation": "assigned",
+    "entrypoint_scope": "shared",
+    "shell_policy": "literal_quotes",
+    "canonical_entrypoint_order": [
+      "search_uniprot.py",
+      "validate_search.py",
+      "resolve_uniprot_ena_crossrefs.py",
+      "search_ena_nucleotide.py",
+      "resolve_multisource_identity.py"
+    ],
+    "entrypoints": [
+      {
+        "skill_name": "uniprot-search",
+        "path": "scripts/search_uniprot.py",
+        "allowed_options": [
+          "--query",
+          "--organism",
+          "--gene",
+          "--reviewed",
+          "--limit",
+          "--output",
+          "--output-fasta",
+          "--exact"
+        ],
+        "required_options": [
+          "--query",
+          "--reviewed",
+          "--output"
+        ],
+        "argv_template": [
+          "--query",
+          "{requested_target}",
+          "--reviewed",
+          "--output",
+          "/home/user/bucket/{target_slug}_uniprot_results.json",
+          "--output-fasta",
+          "/home/user/bucket/{target_slug}_uniprot_sequences.fasta"
+        ],
+        "exact_cli_bindings": [
+          {
+            "option": "--query",
+            "input_field": "requested_target"
+          }
+        ]
+      },
+      {
+        "skill_name": "uniprot-search",
+        "path": "scripts/validate_search.py",
+        "allowed_options": [
+          "--input",
+          "--organism",
+          "--output"
+        ],
+        "required_options": [
+          "--input"
+        ],
+        "argv_template": [
+          "--input",
+          "/home/user/bucket/{target_slug}_uniprot_results.json",
+          "--output",
+          "/home/user/bucket/{target_slug}_uniprot_validation.json"
+        ]
+      },
+      {
+        "skill_name": "uniprot-search",
+        "path": "scripts/resolve_uniprot_ena_crossrefs.py",
+        "allowed_options": [
+          "--uniprot-results",
+          "--requested-target",
+          "--uniprot-accession",
+          "--max-accessions",
+          "--output-manifest",
+          "--output",
+          "--output-ena-results",
+          "--scan-all-accessions"
+        ],
+        "required_options": [
+          "--uniprot-results",
+          "--requested-target",
+          "--uniprot-accession",
+          "--output-manifest",
+          "--output-ena-results"
+        ],
+        "argv_template": [
+          "--uniprot-results",
+          "/home/user/bucket/{target_slug}_uniprot_results.json",
+          "--requested-target",
+          "{requested_target}",
+          "--uniprot-accession",
+          "{selected_uniprot_accession}",
+          "--max-accessions",
+          "8",
+          "--output-manifest",
+          "/home/user/bucket/{target_slug}_crossref_manifest.json",
+          "--output-ena-results",
+          "/home/user/bucket/{target_slug}_crossref_ena_results.json"
+        ],
+        "exact_cli_bindings": [
+          {
+            "option": "--requested-target",
+            "input_field": "requested_target"
+          }
+        ]
+      },
+      {
+        "skill_name": "ena-nucleotide-search",
+        "path": "scripts/search_ena_nucleotide.py",
+        "allowed_options": [
+          "--query",
+          "--accession",
+          "--organism",
+          "--exact",
+          "--limit",
+          "--fetch-fasta",
+          "--fetch-limit",
+          "--output",
+          "--output-fasta"
+        ],
+        "required_options": [
+          "--query",
+          "--output"
+        ],
+        "argv_template": [
+          "--query",
+          "{requested_target_raw}",
+          "--accession",
+          "{requested_sequence_accession}",
+          "--limit",
+          "20",
+          "--fetch-fasta",
+          "--fetch-limit",
+          "5",
+          "--output",
+          "/home/user/bucket/{target_slug}_ena_nucleotide_candidates.json"
+        ],
+        "exact_cli_bindings": [
+          {
+            "option": "--query",
+            "input_field": "requested_target_raw"
+          },
+          {
+            "option": "--accession",
+            "input_field": "requested_sequence_accession",
+            "required": false
+          }
+        ]
+      },
+      {
+        "skill_name": "uniprot-search",
+        "path": "scripts/resolve_multisource_identity.py",
+        "allowed_options": [
+          "--requested-target",
+          "--resolution-mode",
+          "--requested-variant",
+          "--gene-slug",
+          "--gene",
+          "--gene-name",
+          "--uniprot-results",
+          "--ncbi-gene-results",
+          "--ncbi-nucleotide-results",
+          "--ena-nucleotide-results",
+          "--ena-metadata-results",
+          "--input-inventory",
+          "--expected-input-inventory-sha256",
+          "--output-dir",
+          "--output-identity",
+          "--output-candidates",
+          "--output-review-payload",
+          "--output-fasta",
+          "--selected-accession",
+          "--selected-candidate-id"
+        ],
+        "required_options": [
+          "--requested-target",
+          "--resolution-mode",
+          "--output-identity",
+          "--output-candidates",
+          "--output-review-payload",
+          "--output-fasta"
+        ],
+        "argv_template": [
+          "--requested-target",
+          "{requested_target}",
+          "--resolution-mode",
+          "{sequence_resolution_mode}",
+          "--gene-slug",
+          "{target_slug}",
+          "--uniprot-results",
+          "/home/user/bucket/{target_slug}_uniprot_results.json",
+          "--ncbi-nucleotide-results",
+          "{agent_fallback_result_path}",
+          "--input-inventory",
+          "{input_inventory_path}",
+          "--expected-input-inventory-sha256",
+          "{input_inventory_sha256}",
+          "--output-identity",
+          "/home/user/bucket/{sequence_output_slug}_sequence_identity.json",
+          "--output-candidates",
+          "/home/user/bucket/{sequence_output_slug}_sequence_candidates.json",
+          "--output-review-payload",
+          "/home/user/bucket/{sequence_output_slug}_sequence_review_payload.json",
+          "--output-fasta",
+          "/home/user/bucket/{sequence_output_slug}_reference.fasta",
+          "--selected-accession",
+          "{selected_sequence_accession}",
+          "--selected-candidate-id",
+          "{selected_sequence_candidate_id}"
+        ],
+        "exact_cli_bindings": [
+          {
+            "option": "--requested-target",
+            "input_field": "requested_target"
+          },
+          {
+            "option": "--resolution-mode",
+            "input_field": "sequence_resolution_mode"
+          },
+          {
+            "option": "--selected-accession",
+            "input_field": "selected_sequence_accession",
+            "required": false
+          },
+          {
+            "option": "--selected-candidate-id",
+            "input_field": "selected_sequence_candidate_id",
+            "required": false
+          },
+          {
+            "option": "--ncbi-nucleotide-results",
+            "input_field": "agent_fallback_result_path",
+            "required": false
+          },
+          {
+            "option": "--input-inventory",
+            "input_field": "input_inventory_path",
+            "required": false
+          },
+          {
+            "option": "--expected-input-inventory-sha256",
+            "input_field": "input_inventory_sha256",
+            "required": false
+          }
+        ],
+        "conditional_options": [
+          {
+            "option": "--uniprot-results",
+            "input_field": "sequence_source_route",
+            "equals": "public_provider"
+          },
+          {
+            "option": "--input-inventory",
+            "input_field": "sequence_source_route",
+            "equals": "uploaded_inventory",
+            "when_missing": "exclude"
+          },
+          {
+            "option": "--expected-input-inventory-sha256",
+            "input_field": "sequence_source_route",
+            "equals": "uploaded_inventory",
+            "when_missing": "exclude"
+          },
+          {
+            "option": "--selected-accession",
+            "input_field": "sequence_resolution_mode",
+            "equals": "selected_identity",
+            "when_missing": "exclude"
+          },
+          {
+            "option": "--selected-candidate-id",
+            "input_field": "sequence_resolution_mode",
+            "equals": "selected_identity",
+            "when_missing": "exclude"
+          },
+          {
+            "option": "--ncbi-nucleotide-results",
+            "input_field": "agent_fallback_result_path",
+            "present": true
+          }
+        ],
+        "produced_path_bypass_context": {
+          "field": "sequence_source_route",
+          "equals": "uploaded_inventory"
+        },
+        "produced_path_bindings": [
+          {
+            "source_entrypoint": "search_ena_nucleotide.py",
+            "source_option": "--output",
+            "target_option": "--ena-metadata-results",
+            "source_conditions": [
+              {
+                "option": "--accession",
+                "present": false
+              },
+              {
+                "option": "--fetch-fasta",
+                "present": false
+              }
+            ]
+          },
+          {
+            "source_entrypoint": "search_ena_nucleotide.py",
+            "source_option": "--output",
+            "target_option": "--ena-nucleotide-results",
+            "source_conditions": [
+              {
+                "option": "--accession",
+                "present": false
+              },
+              {
+                "option": "--fetch-fasta",
+                "present": true
+              }
+            ]
+          },
+          {
+            "source_entrypoint": "search_ena_nucleotide.py",
+            "source_option": "--output",
+            "target_option": "--ena-nucleotide-results",
+            "source_conditions": [
+              {
+                "option": "--accession",
+                "present": true
+              }
+            ]
+          },
+          {
+            "source_entrypoint": "resolve_uniprot_ena_crossrefs.py",
+            "source_option": "--output-ena-results",
+            "target_option": "--ena-nucleotide-results"
+          }
+        ]
+      }
+    ]
+  },
+  "agent_code_fallback": {
+    "schema_version": "sequence_search_agent_code_fallback.v1",
+    "activation": {
+      "workflow": "gene-assembly-workflow",
+      "phase_id": "sequence-identity:multisource",
+      "stage_skill": "multi-source-sequence-search",
+      "sequence_source_route": "public_provider",
+      "boundary": "after_canonical_sources_or_agent_owned_resolver"
+    },
+    "tool_name": "run_code",
+    "max_attempts": 2,
+    "trigger_classifications": [
+      "valid_zero_result",
+      "provider_unavailable",
+      "insufficient_sequence_evidence",
+      "malformed_provider_result"
+    ],
+    "provider_unavailable_error_types": [
+      "network_timeout",
+      "network_tls",
+      "network_connection",
+      "network_request",
+      "network_error",
+      "http_error",
+      "rate_limited",
+      "service_http_error",
+      "metadata_search_backends_unavailable"
+    ],
+    "malformed_provider_error_types": [
+      "invalid_response",
+      "parse_or_content_error"
+    ],
+    "resolver_source_outcomes": [
+      "sources_unavailable",
+      "invalid_artifacts",
+      "partial_evidence",
+      "ranked_candidates_remaining",
+      "no_eligible_match"
+    ],
+    "result_schema_version": "public_sequence_search_fallback.v1",
+    "receipt_schema_version": "public_sequence_search_fallback_receipt.v1",
+    "terminal_statuses": [
+      "success",
+      "zero_result",
+      "provider_unavailable",
+      "malformed_result"
+    ],
+    "output_path_template": "/home/user/bucket/{target_slug}_agent_search_fallback_attempt_{attempt}.json",
+    "resolver_entrypoint": "resolve_multisource_identity.py",
+    "resolver_option": "--ncbi-nucleotide-results",
+    "resolver_path_context_field": "agent_fallback_result_path",
+    "resolver_sha256_context_field": "agent_fallback_result_sha256",
+    "allowed_url_schemes": [
+      "https"
+    ],
+    "forbid_private_networks": true,
+    "required_provenance_fields": [
+      "provider",
+      "database",
+      "query",
+      "requested_accessions",
+      "url",
+      "status",
+      "http_status",
+      "retrieved_at",
+      "response_sha256"
+    ],
+    "required_record_fields": [
+      "accession",
+      "source_database",
+      "source_sequence_type",
+      "record_role",
+      "title",
+      "organism",
+      "sequence",
+      "sequence_sha256",
+      "cds_features"
+    ]
+  },
+  "delegated_interactions": [
+    {
+      "owner_skill": "uniprot-search",
+      "contract_id": "uniprot-search.sequence-source-input.v1",
+      "interaction_id": "exact_sequence_source",
+      "path": "skills/uniprot-search/contracts/sequence_source_input.v1.json",
+      "sha256": "sha256:a691b951a66c668fb704ec7ea9da01f053abcaf5716fcc31d8793c2e7b2f0eb3"
+    },
+    {
+      "owner_skill": "uniprot-search",
+      "contract_id": "uniprot-search.sequence-identity-review.v1",
+      "interaction_id": "candidate_set_selection",
+      "path": "skills/uniprot-search/contracts/sequence_identity_review.v1.json",
+      "sha256": "sha256:4bfe7dcd4108c0f2d464eb127561bfd612067149fe65b1ca24816aede8f6ed63"
+    },
+    {
+      "owner_skill": "uniprot-search",
+      "contract_id": "uniprot-search.sequence-identity-review.v1",
+      "interaction_id": "candidate_source_selection",
+      "path": "skills/uniprot-search/contracts/sequence_identity_review.v1.json",
+      "sha256": "sha256:4bfe7dcd4108c0f2d464eb127561bfd612067149fe65b1ca24816aede8f6ed63"
+    },
+    {
+      "owner_skill": "uniprot-search",
+      "contract_id": "uniprot-search.sequence-identity-review.v1",
+      "interaction_id": "final_identity_approval",
+      "path": "skills/uniprot-search/contracts/sequence_identity_review.v1.json",
+      "sha256": "sha256:4bfe7dcd4108c0f2d464eb127561bfd612067149fe65b1ca24816aede8f6ed63"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "status": "warn",
+  "summary": "0/1 checks passed, 0 failed, 1 warnings",
+  "checks": [
+    {
+      "name": "non_empty_results",
+      "pass": false,
+      "severity": "warning",
+      "message": "No results found",
+      "value": 0,
+      "threshold": "> 0"
+    }
+  ],
+  "pass_count": 0,
+  "fail_count": 0,
+  "warn_count": 1,
+  "error": null
+}

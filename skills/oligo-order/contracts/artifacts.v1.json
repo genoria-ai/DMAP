@@ -1,0 +1,40 @@
+{
+  "schema_version": "skill_artifacts.v1",
+  "skill_name": "oligo-order",
+  "artifacts": [
+    {
+      "id": "design_handoff",
+      "artifact_type": "design_handoff",
+      "stage": "design",
+      "path_match": {
+        "exact_names": [
+          "design_handoff.json"
+        ]
+      }
+    },
+    {
+      "id": "design_report",
+      "artifact_type": "design_report",
+      "stage": "design",
+      "path_match": {
+        "exact_names": [
+          "design_report.md"
+        ],
+        "name_globs": [
+          "*_design_report.md"
+        ]
+      }
+    },
+    {
+      "id": "oligo_order",
+      "artifact_type": "oligo_order",
+      "stage": "order",
+      "path_match": {
+        "name_globs": [
+          "*_oligo_order.csv",
+          "*_oligo_order.xlsx"
+        ]
+      }
+    }
+  ]
+}

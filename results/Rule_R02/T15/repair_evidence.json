@@ -1,0 +1,42 @@
+{
+  "baseline_status": "repaired",
+  "response": {
+    "task_id": "T15",
+    "detected_error_codes": [
+      "SOURCE_EQUALS_DESTINATION"
+    ],
+    "corrected": {
+      "transfers": [
+        {
+          "reagent": "purified_insert_product",
+          "source": "S1",
+          "destination": "R1",
+          "volume_uL": 5
+        },
+        {
+          "reagent": "plasmid_vector",
+          "source": "S2",
+          "destination": "R1",
+          "volume_uL": 5
+        },
+        {
+          "reagent": "GoldenGate_mix",
+          "source": "S3",
+          "destination": "R1",
+          "volume_uL": 10
+        }
+      ]
+    }
+  },
+  "findings": [
+    {
+      "code": "SOURCE_EQUALS_DESTINATION",
+      "detail": "Value violates its approved domain or inequality constraint",
+      "rule": "approved_reaction_destination"
+    }
+  ],
+  "matched_rules": [
+    "transfer_recipe",
+    "approved_reaction_destination"
+  ]
+}

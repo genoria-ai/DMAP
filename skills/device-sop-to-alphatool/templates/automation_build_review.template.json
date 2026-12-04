@@ -1,0 +1,61 @@
+{
+  "review_type": "automation_build_review",
+  "workflow_id": "",
+  "bundle_id": "",
+  "summary": "",
+  "automation_build": {
+    "workflow_id": "",
+    "artifact_bundle_id": "",
+    "script_artifact": {},
+    "output_protocol_artifact": {},
+    "build_report_artifact": {},
+    "authorized_overrides": [],
+    "metadata": {}
+  },
+  "build_report": {
+    "workflow_id": "",
+    "status": "pass",
+    "script_metadata": {
+      "script_version": "v001",
+      "protocol_name": "",
+      "sdk_package": "mgi_alphatool",
+      "sdk_version": "",
+      "entrypoint": "mgi.init",
+      "pick_up_tip_order": "bottom_to_top",
+      "generated_from_bundle_id": "",
+      "authorized_overrides": []
+    },
+    "output_protocol_metadata": {
+      "export_command": [],
+      "export_exit_code": 0,
+      "json_valid": true,
+      "command_count": 0,
+      "generated_from_script_path": ""
+    },
+    "validation_results": [
+      {
+        "name": "python_direct_run",
+        "status": "pass"
+      },
+      {
+        "name": "mgi_alphatool_export",
+        "status": "pass"
+      },
+      {
+        "name": "json_load",
+        "status": "pass"
+      },
+      {
+        "name": "validate_step3",
+        "status": "pass"
+      }
+    ],
+    "authorized_overrides": [],
+    "summary": ""
+  },
+  "validation_results": [],
+  "output_files": [],
+  "script_preview": "",
+  "open_questions": [],
+  "requires_expert_review": true
+}

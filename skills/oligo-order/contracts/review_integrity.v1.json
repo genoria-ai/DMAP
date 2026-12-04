@@ -1,0 +1,81 @@
+{
+  "schema_version": "skill_review_integrity.v1",
+  "skill_name": "oligo-order",
+  "artifact_boundary": true,
+  "requires_validator": true,
+  "validator": {
+    "selectors": [
+      {"tool_name": "run_command", "command_script": "/home/user/skills/oligo-order/scripts/validate_order.py"},
+      {"operation_kind": "validation"}
+    ],
+    "accepted_statuses": ["pass", "warn"]
+  },
+  "profiles": [
+    {
+      "review_type": "order_preview",
+      "todo_scope": {
+        "workflow": "gene-assembly-workflow",
+        "phase_id": "oligo-order-review"
+      },
+      "revision_policy": "latest_canonical_producer_attempt",
+      "snapshot_namespace": "oligo_order",
+      "revision_missing_code": "latest_oligo_order_artifact_revision",
+      "validation_missing_code": "latest_oligo_order_validation",
+      "active_todo_only": true,
+      "producer": {
+        "selector": {
+          "tool_name": "run_command",
+          "command_script": "/home/user/skills/oligo-order/scripts/generate_order.py",
+          "exclude_sources": ["dbtl"]
+        },
+        "accepted_output_statuses": ["success", "pass", "warn"],
+        "required_artifacts": [
+          {
+            "role": "oligo_order_file",
+            "required_count": 1,
+            "required_fields": ["path", "sha256"]
+          },
+          {
+            "role": "design_report",
+            "required_count": 1,
+            "required_fields": ["path", "sha256"]
+          },
+          {
+            "role": "design_handoff",
+            "required_count": 1,
+            "required_fields": ["path", "sha256"]
+          }
+        ]
+      },
+      "validator": {
+        "selectors": [
+          {
+            "tool_name": "run_command",
+            "command_script": "/home/user/skills/oligo-order/scripts/validate_order.py",
+            "exclude_sources": ["dbtl"]
+          }
+        ],
+        "accepted_statuses": ["pass", "warn"],
+        "input_argument": "--input",
+        "binds_to_role": "oligo_order_file"
+      },
+      "evidence_roles": [
+        {
+          "role": "oligo_order_file",
+          "required_count": 1,
+          "required_fields": ["path", "sha256"]
+        },
+        {
+          "role": "design_report",
+          "required_count": 1,
+          "required_fields": ["path", "sha256"]
+        },
+        {
+          "role": "design_handoff",
+          "required_count": 1,
+          "required_fields": ["path", "sha256"]
+        }
+      ]
+    }
+  ]
+}

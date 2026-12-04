@@ -1,0 +1,766 @@
+{
+  "schema_version": "primerize_pca.v1",
+  "strategy": "PCA",
+  "assembly_method": "PCA",
+  "assembly_mode": "gene_only_pca",
+  "construct_intent": {
+    "mode": "gene_only_pca",
+    "source": "explicit_cli"
+  },
+  "gene_id": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence",
+  "gene_slug": "mcherry_gluc",
+  "gene_length": 1275,
+  "sequence_checksum": "sha256:5dc71821190e7864b2d3f0dbf23cd10b9c130698a868fc82e53fc1a0a469304e",
+  "input_sequence_sha256": "sha256:5dc71821190e7864b2d3f0dbf23cd10b9c130698a868fc82e53fc1a0a469304e",
+  "core_insert": {
+    "scope": "approved_optimized_core_insert",
+    "length_bp": 1275,
+    "sequence_sha256": "sha256:5dc71821190e7864b2d3f0dbf23cd10b9c130698a868fc82e53fc1a0a469304e",
+    "target_start_0_based": 0,
+    "target_end_0_based": 1275,
+    "input_binding": {
+      "status": "verified",
+      "source": "sequence_identity",
+      "length": 1275,
+      "sha256": "sha256:5dc71821190e7864b2d3f0dbf23cd10b9c130698a868fc82e53fc1a0a469304e",
+      "optimization_identity_lineage": null,
+      "sequence_identity_approval": {
+        "status": "verified",
+        "path": "/home/user/bucket/mcherry_gluc_sequence_identity_approval_receipt.json",
+        "sha256": "sha256:7d236b495a470253af0824ca322f3dc67da38aa6095f8e19698e6ae5bc38eb79"
+      },
+      "warnings": []
+    }
+  },
+  "assembly_target": {
+    "scope": "core_insert",
+    "encoding_mode": "identity_target",
+    "length_bp": 1275,
+    "sequence_sha256": "sha256:5dc71821190e7864b2d3f0dbf23cd10b9c130698a868fc82e53fc1a0a469304e",
+    "composition": {
+      "order": [
+        "core_insert"
+      ]
+    }
+  },
+  "primer_set_sha256": "sha256:fd16bc8cdec68ebe22a49b642e34bf295ea7d606b8e38e23aa3ab70e4da94e82",
+  "input_binding": {
+    "status": "verified",
+    "source": "sequence_identity",
+    "length": 1275,
+    "sha256": "sha256:5dc71821190e7864b2d3f0dbf23cd10b9c130698a868fc82e53fc1a0a469304e",
+    "optimization_identity_lineage": null,
+    "sequence_identity_approval": {
+      "status": "verified",
+      "path": "/home/user/bucket/mcherry_gluc_sequence_identity_approval_receipt.json",
+      "sha256": "sha256:7d236b495a470253af0824ca322f3dc67da38aa6095f8e19698e6ae5bc38eb79"
+    },
+    "warnings": []
+  },
+  "design_parameters": {
+    "requested_engine": "auto",
+    "selected_engine": "thermodynamic_overlap_splitter",
+    "native_max_bp": 1000,
+    "min_tm_c": 60.0,
+    "min_length_bp": 15,
+    "max_length_bp": 60,
+    "quality_recovery_enabled": true
+  },
+  "design_search": {
+    "schema_version": "primerize_design_search.v1",
+    "policy": "bounded_hard_quality_recovery_v1",
+    "status": "not_applicable",
+    "requested_engine": "auto",
+    "selected_engine": "thermodynamic_overlap_splitter",
+    "selected_attempt": 1,
+    "selected_primer_set_sha256": "sha256:fd16bc8cdec68ebe22a49b642e34bf295ea7d606b8e38e23aa3ab70e4da94e82",
+    "selected_reconstructed_target_sha256": "sha256:5dc71821190e7864b2d3f0dbf23cd10b9c130698a868fc82e53fc1a0a469304e",
+    "attempt_count": 1,
+    "max_attempts": 2,
+    "authoritative_validation_required": true,
+    "attempts": [
+      {
+        "attempt": 1,
+        "engine": "thermodynamic_overlap_splitter",
+        "parameters": {
+          "min_tm_c": 60.0,
+          "min_length_bp": 15,
+          "max_length_bp": 60
+        },
+        "primer_count": 45,
+        "primer_set_sha256": "sha256:fd16bc8cdec68ebe22a49b642e34bf295ea7d606b8e38e23aa3ab70e4da94e82",
+        "reconstruction_status": "verified",
+        "reconstructed_target": {
+          "status": "verified",
+          "length": 1275,
+          "sha256": "sha256:5dc71821190e7864b2d3f0dbf23cd10b9c130698a868fc82e53fc1a0a469304e",
+          "expected_length": 1275,
+          "expected_sha256": "sha256:5dc71821190e7864b2d3f0dbf23cd10b9c130698a868fc82e53fc1a0a469304e",
+          "matches_expected": true
+        },
+        "vector_homology": {
+          "required": false,
+          "encoding_mode": "not_required",
+          "terminal_tail_status": "not_required",
+          "first_tail_sha256": "",
+          "last_tail_sha256": "",
+          "junction_binding_status": "not_required"
+        },
+        "annealing_length_conformance": {
+          "status": "verified",
+          "requested_min_bp": 15,
+          "requested_max_bp": 60,
+          "observed_min_bp": 47,
+          "observed_max_bp": 60,
+          "nonconforming_primer_indexes": []
+        },
+        "hard_quality_risk_count": 0,
+        "hard_quality_risks": [],
+        "selected": true
+      }
+    ]
+  },
+  "sequence_reconstruction": {
+    "status": "verified",
+    "reason": "ordered_oligos_reconstruct_target",
+    "length": 1275,
+    "sha256": "sha256:5dc71821190e7864b2d3f0dbf23cd10b9c130698a868fc82e53fc1a0a469304e"
+  },
+  "source_input": "/home/user/bucket/mcherry_gluc_reference.fasta",
+  "source_input_file_sha256": "sha256:3144e56cf8399b8562798c950ce22a10eb9f04203ce0b83c36ce02f8ad902328",
+  "source_record_id": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence",
+  "preferred_record_ids": [
+    "upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673"
+  ],
+  "provenance": {
+    "sequence_identity": {
+      "path": "/home/user/bucket/mcherry_gluc_sequence_identity_approved.json",
+      "sha256": "sha256:e31fb171b1c89bf7a500d88cd434ebac33b23d759aa2cc861c73e988bf6e7d89",
+      "data": {
+        "derivation": null,
+        "protein_reference": null,
+        "requested_target": "mCherry-Gluc",
+        "requested_variant": "mCherry-Gluc",
+        "requires_sequence_confirmation": false,
+        "schema_version": "sequence_identity.v3",
+        "selected_sequence": {
+          "kind": "dna",
+          "length": 1275,
+          "role": "user_provided",
+          "sha256": "5dc71821190e7864b2d3f0dbf23cd10b9c130698a868fc82e53fc1a0a469304e"
+        },
+        "selection_status": "approved",
+        "source": {
+          "accession": "upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673",
+          "accession_version": null,
+          "database": "User Upload",
+          "record_role": "user_provided"
+        },
+        "warnings": []
+      }
+    },
+    "sequence_identity_approval": {
+      "path": "/home/user/bucket/mcherry_gluc_sequence_identity_approval_receipt.json",
+      "sha256": "sha256:7d236b495a470253af0824ca322f3dc67da38aa6095f8e19698e6ae5bc38eb79",
+      "data": {
+        "approved_identity": {
+          "path": "mcherry_gluc_sequence_identity_approved.json",
+          "sha256": "sha256:e31fb171b1c89bf7a500d88cd434ebac33b23d759aa2cc861c73e988bf6e7d89"
+        },
+        "created_at": "2026-12-03T10:55:37.010762Z",
+        "decision": "approved",
+        "requested_target": "mCherry-Gluc",
+        "review_binding_sha256": "sha256:4822fc45c7dd588a8eea18a11acd4e968f78d35377f6bec82f664da1282df9a0",
+        "review_response_sha256": "sha256:70ab47ec8fbd75027e36d5fae28639b51de6e7265220723cc99156dca295fcc5",
+        "review_type": "sequence_selection",
+        "schema_version": "sequence_identity_approval_receipt.v1",
+        "selected_sequence_sha256": "sha256:5dc71821190e7864b2d3f0dbf23cd10b9c130698a868fc82e53fc1a0a469304e",
+        "source_accession": "upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673",
+        "source_identity": {
+          "path": "mcherry_gluc_sequence_identity.json",
+          "sha256": "sha256:765afc0bde89cba406d8c75e35cf3ece7b3e515bdce0eed72ffc562e461823b6"
+        }
+      }
+    },
+    "optimization_report": null,
+    "vector_design": null,
+    "vector_homology_junction": null
+  },
+  "primer_count": 45,
+  "metrics": {
+    "gene_id": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence",
+    "gene_slug": "mcherry_gluc",
+    "strategy": "PCA",
+    "gene_length": 1275,
+    "sequence_checksum": "sha256:5dc71821190e7864b2d3f0dbf23cd10b9c130698a868fc82e53fc1a0a469304e",
+    "input_sequence_sha256": "sha256:5dc71821190e7864b2d3f0dbf23cd10b9c130698a868fc82e53fc1a0a469304e",
+    "core_insert_length_bp": 1275,
+    "core_insert_sequence_sha256": "sha256:5dc71821190e7864b2d3f0dbf23cd10b9c130698a868fc82e53fc1a0a469304e",
+    "assembly_target_length_bp": 1275,
+    "assembly_target_sequence_sha256": "sha256:5dc71821190e7864b2d3f0dbf23cd10b9c130698a868fc82e53fc1a0a469304e",
+    "assembly_target_scope": "core_insert",
+    "primer_set_sha256": "sha256:fd16bc8cdec68ebe22a49b642e34bf295ea7d606b8e38e23aa3ab70e4da94e82",
+    "input_binding_status": "verified",
+    "sequence_reconstruction_status": "verified",
+    "vector_homology_status": "not_required",
+    "terminal_primer_pair_status": "not_required",
+    "assembly_mode": "gene_only_pca",
+    "design_engine": "thermodynamic_overlap_splitter",
+    "design_search_status": "not_applicable",
+    "primer_count": 45,
+    "min_length": 47,
+    "max_length": 60,
+    "min_tm": 67.0,
+    "max_tm": 76.8,
+    "assembly_steps": "45 primers -> 23 -> 12 -> 6 -> 3 -> 2 -> 1 full-length gene"
+  },
+  "success": true,
+  "primers": [
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-1F",
+      "sequence": "ATGGTTAGCAAAGGCGAAGAGGATAACATGGCGATCATCAAAGAATTTATGCGCTTCA",
+      "direction": "F",
+      "target_start": 0,
+      "target_end": 58,
+      "length": 58,
+      "tm": 69.5,
+      "gc": 0.4138,
+      "overlap_len": 30,
+      "overlap_tm": 59.9
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-2R",
+      "sequence": "CCGTTAACGGAGCCTTCCATATGCACTTTGAAGCGCATAAATTCTTTGATGATCGCCA",
+      "direction": "R",
+      "target_start": 28,
+      "target_end": 86,
+      "length": 58,
+      "tm": 70.7,
+      "gc": 0.4483,
+      "overlap_len": 26,
+      "overlap_tm": 60.0
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-3F",
+      "sequence": "GTGCATATGGAAGGCTCCGTTAACGGCCACGAATTCGAAATCGAAGG",
+      "direction": "F",
+      "target_start": 60,
+      "target_end": 107,
+      "length": 47,
+      "tm": 70.1,
+      "gc": 0.5106,
+      "overlap_len": 25,
+      "overlap_tm": 60.1
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-4R",
+      "sequence": "CCTTCGTACGGACGACCTTCACCTTCGCCTTCGATTTCGAATTCGTGGCCGT",
+      "direction": "R",
+      "target_start": 82,
+      "target_end": 134,
+      "length": 52,
+      "tm": 73.8,
+      "gc": 0.5577,
+      "overlap_len": 24,
+      "overlap_tm": 60.0
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-5F",
+      "sequence": "AGGTGAAGGTCGTCCGTACGAAGGTACGCAGACTGCGAAACTGAAAGTT",
+      "direction": "F",
+      "target_start": 110,
+      "target_end": 159,
+      "length": 49,
+      "tm": 71.3,
+      "gc": 0.5102,
+      "overlap_len": 27,
+      "overlap_tm": 60.0
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-6R",
+      "sequence": "AGGCAGCGGACCGCCTTTAGTAACTTTCAGTTTCGCAGTCTGCGTACC",
+      "direction": "R",
+      "target_start": 132,
+      "target_end": 180,
+      "length": 48,
+      "tm": 72.2,
+      "gc": 0.5417,
+      "overlap_len": 22,
+      "overlap_tm": 60.0
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-7F",
+      "sequence": "TACTAAAGGCGGTCCGCTGCCTTTCGCATGGGATATTCTGTCTCCACAGTT",
+      "direction": "F",
+      "target_start": 158,
+      "target_end": 209,
+      "length": 51,
+      "tm": 71.7,
+      "gc": 0.5098,
+      "overlap_len": 30,
+      "overlap_tm": 60.0
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-8R",
+      "sequence": "GTACGCTTTGCTACCGTACATGAACTGTGGAGACAGAATATCCCATGCGAAA",
+      "direction": "R",
+      "target_start": 179,
+      "target_end": 231,
+      "length": 52,
+      "tm": 69.2,
+      "gc": 0.4615,
+      "overlap_len": 29,
+      "overlap_tm": 60.1
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-9F",
+      "sequence": "CACAGTTCATGTACGGTAGCAAAGCGTACGTAAAGCATCCGGCAGACATCCCAGA",
+      "direction": "F",
+      "target_start": 202,
+      "target_end": 257,
+      "length": 55,
+      "tm": 72.1,
+      "gc": 0.5091,
+      "overlap_len": 23,
+      "overlap_tm": 60.0
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-10R",
+      "sequence": "CCTCCGGGAAGGACAGTTTCAGGTAGTCTGGGATGTCTGCCGGATGCTT",
+      "direction": "R",
+      "target_start": 234,
+      "target_end": 283,
+      "length": 49,
+      "tm": 72.9,
+      "gc": 0.5714,
+      "overlap_len": 26,
+      "overlap_tm": 60.0
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-11F",
+      "sequence": "CTACCTGAAACTGTCCTTCCCGGAGGGCTTCAAGTGGGAGCGTGTAATGAACTTT",
+      "direction": "F",
+      "target_start": 257,
+      "target_end": 312,
+      "length": 55,
+      "tm": 71.8,
+      "gc": 0.5091,
+      "overlap_len": 29,
+      "overlap_tm": 60.0
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-12R",
+      "sequence": "CAGTGACAACGCCACCGTCCTCAAAGTTCATTACACGCTCCCACTTGAAGC",
+      "direction": "R",
+      "target_start": 283,
+      "target_end": 334,
+      "length": 51,
+      "tm": 72.0,
+      "gc": 0.5294,
+      "overlap_len": 22,
+      "overlap_tm": 60.0
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-13F",
+      "sequence": "GAGGACGGTGGCGTTGTCACTGTTACTCAGGACAGCTCTCTGCAGGACGG",
+      "direction": "F",
+      "target_start": 312,
+      "target_end": 362,
+      "length": 50,
+      "tm": 73.9,
+      "gc": 0.6,
+      "overlap_len": 22,
+      "overlap_tm": 60.0
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-14R",
+      "sequence": "TGGTGCCGCGCAGCTTCACTTTATAGATGAATTCACCGTCCTGCAGAGAGCTGTCCT",
+      "direction": "R",
+      "target_start": 340,
+      "target_end": 397,
+      "length": 57,
+      "tm": 73.9,
+      "gc": 0.5263,
+      "overlap_len": 18,
+      "overlap_tm": 59.9
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-15F",
+      "sequence": "TGAAGCTGCGCGGCACCAATTTCCCGTCCGATGGTCCGGTGATGCAGAA",
+      "direction": "F",
+      "target_start": 379,
+      "target_end": 428,
+      "length": 49,
+      "tm": 75.9,
+      "gc": 0.5918,
+      "overlap_len": 23,
+      "overlap_tm": 60.0
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-16R",
+      "sequence": "TACGTTCGCTGGATGCCTCCCAGCCCATGGTCTTTTTCTGCATCACCGGACCATCGGA",
+      "direction": "R",
+      "target_start": 405,
+      "target_end": 463,
+      "length": 58,
+      "tm": 76.0,
+      "gc": 0.569,
+      "overlap_len": 22,
+      "overlap_tm": 60.0
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-17F",
+      "sequence": "TGGGAGGCATCCAGCGAACGTATGTATCCGGAAGATGGTGCGCTGAAGGGTGAGAT",
+      "direction": "F",
+      "target_start": 441,
+      "target_end": 497,
+      "length": 56,
+      "tm": 74.6,
+      "gc": 0.5536,
+      "overlap_len": 24,
+      "overlap_tm": 60.0
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-18R",
+      "sequence": "GTGACCACCGTCTTTCAGTTTCAGACGCTGTTTGATCTCACCCTTCAGCGCACCATCT",
+      "direction": "R",
+      "target_start": 473,
+      "target_end": 531,
+      "length": 58,
+      "tm": 73.3,
+      "gc": 0.5172,
+      "overlap_len": 27,
+      "overlap_tm": 60.0
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-19F",
+      "sequence": "CGTCTGAAACTGAAAGACGGTGGTCACTACGACGCAGAAGTGAAAACGACCTACAAGG",
+      "direction": "F",
+      "target_start": 504,
+      "target_end": 562,
+      "length": 58,
+      "tm": 71.6,
+      "gc": 0.5,
+      "overlap_len": 28,
+      "overlap_tm": 60.0
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-20R",
+      "sequence": "ATGCACCCGGCAGCTGAACTGGTTTTTTAGCCTTGTAGGTCGTTTTCACTTCTGCGTC",
+      "direction": "R",
+      "target_start": 534,
+      "target_end": 592,
+      "length": 58,
+      "tm": 73.1,
+      "gc": 0.5,
+      "overlap_len": 21,
+      "overlap_tm": 60.0
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-21F",
+      "sequence": "CAGTTCAGCTGCCGGGTGCATATAACGTGAACATCAAACTGGACATCACCTCCCACAACG",
+      "direction": "F",
+      "target_start": 571,
+      "target_end": 631,
+      "length": 60,
+      "tm": 73.2,
+      "gc": 0.5167,
+      "overlap_len": 26,
+      "overlap_tm": 60.0
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-22R",
+      "sequence": "ATTGCTCGACGATGGTATAATCCTCGTTGTGGGAGGTGATGTCCAGTTTG",
+      "direction": "R",
+      "target_start": 605,
+      "target_end": 655,
+      "length": 50,
+      "tm": 69.4,
+      "gc": 0.48,
+      "overlap_len": 30,
+      "overlap_tm": 60.0
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-23F",
+      "sequence": "ACAACGAGGATTATACCATCGTCGAGCAATATGAGCGCGCTGAAGGCCGTCACT",
+      "direction": "F",
+      "target_start": 625,
+      "target_end": 679,
+      "length": 54,
+      "tm": 72.9,
+      "gc": 0.5185,
+      "overlap_len": 19,
+      "overlap_tm": 60.0
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-24R",
+      "sequence": "CGATCTTGTACAGTTCGTCCATGCCGCCAGTAGAGTGACGGCCTTCAGCGCG",
+      "direction": "R",
+      "target_start": 660,
+      "target_end": 712,
+      "length": 52,
+      "tm": 74.8,
+      "gc": 0.5962,
+      "overlap_len": 26,
+      "overlap_tm": 60.0
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-25F",
+      "sequence": "CGGCATGGACGAACTGTACAAGATCGAAGGTAGGACTGGCGGACTAAATGA",
+      "direction": "F",
+      "target_start": 686,
+      "target_end": 737,
+      "length": 51,
+      "tm": 70.7,
+      "gc": 0.5098,
+      "overlap_len": 27,
+      "overlap_tm": 59.9
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-26R",
+      "sequence": "TCGTGCCACTCGATTTTTTGAGCTTCAAATATATCATTTAGTCCGCCAGTCCTACCTTCG",
+      "direction": "R",
+      "target_start": 710,
+      "target_end": 770,
+      "length": 60,
+      "tm": 69.6,
+      "gc": 0.4333,
+      "overlap_len": 29,
+      "overlap_tm": 60.1
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-27F",
+      "sequence": "TTTGAAGCTCAAAAAATCGAGTGGCACGAAAAACCCACAGAAAATAACGA",
+      "direction": "F",
+      "target_start": 741,
+      "target_end": 791,
+      "length": 50,
+      "tm": 67.0,
+      "gc": 0.38,
+      "overlap_len": 29,
+      "overlap_tm": 59.9
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-28R",
+      "sequence": "AGACGCTACGGCCACGATATTAAAATCCTCGTTATTTTCTGTGGGTTTTTCGTGCCA",
+      "direction": "R",
+      "target_start": 762,
+      "target_end": 819,
+      "length": 57,
+      "tm": 70.3,
+      "gc": 0.4386,
+      "overlap_len": 29,
+      "overlap_tm": 60.0
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-29F",
+      "sequence": "AGGATTTTAATATCGTGGCCGTAGCGTCTAATTTCGCTACCACCGATCTGGATGCT",
+      "direction": "F",
+      "target_start": 790,
+      "target_end": 846,
+      "length": 56,
+      "tm": 70.6,
+      "gc": 0.4643,
+      "overlap_len": 26,
+      "overlap_tm": 60.1
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-30R",
+      "sequence": "TTTGCCCGGCAGTTTACCACGATCAGCATCCAGATCGGTGGTAGCGAAAT",
+      "direction": "R",
+      "target_start": 820,
+      "target_end": 870,
+      "length": 50,
+      "tm": 72.5,
+      "gc": 0.52,
+      "overlap_len": 24,
+      "overlap_tm": 60.0
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-31F",
+      "sequence": "GATCGTGGTAAACTGCCGGGCAAAAAACTGCCGCTGGAGGTTTTGAAAGAG",
+      "direction": "F",
+      "target_start": 846,
+      "target_end": 897,
+      "length": 51,
+      "tm": 71.7,
+      "gc": 0.5098,
+      "overlap_len": 27,
+      "overlap_tm": 60.1
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-32R",
+      "sequence": "CTTTACGCGCGTTAGCCTCCATCTCTTTCAAAACCTCCAGCGGCAGTTT",
+      "direction": "R",
+      "target_start": 870,
+      "target_end": 919,
+      "length": 49,
+      "tm": 71.5,
+      "gc": 0.5102,
+      "overlap_len": 25,
+      "overlap_tm": 60.0
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-33F",
+      "sequence": "GAGATGGAGGCTAACGCGCGTAAAGCAGGCTGCACTCGCGGCTGCCTGA",
+      "direction": "F",
+      "target_start": 894,
+      "target_end": 943,
+      "length": 49,
+      "tm": 76.8,
+      "gc": 0.6327,
+      "overlap_len": 18,
+      "overlap_tm": 60.0
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-34R",
+      "sequence": "CATTTTCGGGGTGCACTTAATGTGGCTTAAACAAATCAGGCAGCCGCGAGTGC",
+      "direction": "R",
+      "target_start": 925,
+      "target_end": 978,
+      "length": 53,
+      "tm": 72.4,
+      "gc": 0.5094,
+      "overlap_len": 29,
+      "overlap_tm": 60.0
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-35F",
+      "sequence": "TAAGCCACATTAAGTGCACCCCGAAAATGAAAAAGTTCATCCCGGGCCGTTGC",
+      "direction": "F",
+      "target_start": 949,
+      "target_end": 1002,
+      "length": 53,
+      "tm": 72.0,
+      "gc": 0.4906,
+      "overlap_len": 21,
+      "overlap_tm": 60.0
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-36R",
+      "sequence": "CTCTCTTTGTCACCTTCGTAGGTATGGCAACGGCCCGGGATGAACTT",
+      "direction": "R",
+      "target_start": 981,
+      "target_end": 1028,
+      "length": 47,
+      "tm": 70.9,
+      "gc": 0.5319,
+      "overlap_len": 30,
+      "overlap_tm": 60.0
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-37F",
+      "sequence": "TTGCCATACCTACGAAGGTGACAAAGAGAGCGCACAGGGCGGTATTGGT",
+      "direction": "F",
+      "target_start": 998,
+      "target_end": 1047,
+      "length": 49,
+      "tm": 72.4,
+      "gc": 0.5306,
+      "overlap_len": 20,
+      "overlap_tm": 60.0
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-38R",
+      "sequence": "CCGGAATTTCCGGGATGTCCACAATCGCTTCACCAATACCGCCCTGTGCGC",
+      "direction": "R",
+      "target_start": 1027,
+      "target_end": 1078,
+      "length": 51,
+      "tm": 74.9,
+      "gc": 0.5882,
+      "overlap_len": 26,
+      "overlap_tm": 59.9
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-39F",
+      "sequence": "GATTGTGGACATCCCGGAAATTCCGGGTTTTAAGGATCTTGAGCCGAT",
+      "direction": "F",
+      "target_start": 1052,
+      "target_end": 1100,
+      "length": 48,
+      "tm": 69.2,
+      "gc": 0.4792,
+      "overlap_len": 28,
+      "overlap_tm": 60.0
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-40R",
+      "sequence": "ACACAGGTCAACTTGGGCGATAAATTGTTCCATCGGCTCAAGATCCTTAAAACCCGGAA",
+      "direction": "R",
+      "target_start": 1072,
+      "target_end": 1131,
+      "length": 59,
+      "tm": 71.4,
+      "gc": 0.4576,
+      "overlap_len": 30,
+      "overlap_tm": 60.0
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-41F",
+      "sequence": "GAACAATTTATCGCCCAAGTTGACCTGTGTGTTGACTGTACGACGGGTTG",
+      "direction": "F",
+      "target_start": 1101,
+      "target_end": 1151,
+      "length": 50,
+      "tm": 69.5,
+      "gc": 0.48,
+      "overlap_len": 26,
+      "overlap_tm": 60.0
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-42R",
+      "sequence": "GCACTGCACGTTCGCCAAGCCCTTGAGGCAACCCGTCGTACAGTCAACACACAG",
+      "direction": "R",
+      "target_start": 1125,
+      "target_end": 1179,
+      "length": 54,
+      "tm": 75.8,
+      "gc": 0.5926,
+      "overlap_len": 20,
+      "overlap_tm": 60.0
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-43F",
+      "sequence": "GCTTGGCGAACGTGCAGTGCAGCGATCTGCTGAAGAAGTGGCTGCCACAGCG",
+      "direction": "F",
+      "target_start": 1159,
+      "target_end": 1211,
+      "length": 52,
+      "tm": 76.8,
+      "gc": 0.6154,
+      "overlap_len": 22,
+      "overlap_tm": 59.9
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-44R",
+      "sequence": "GACCTTGGATTTTGGACGCGAAGGTTGCGCAGCGCTGTGGCAGCCACTTCTTCA",
+      "direction": "R",
+      "target_start": 1189,
+      "target_end": 1243,
+      "length": 54,
+      "tm": 76.0,
+      "gc": 0.5741,
+      "overlap_len": 26,
+      "overlap_tm": 60.0
+    },
+    {
+      "name": "mcherry_gluc|mCherry-Gluc|source:upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673|user_provided_sequence-45F",
+      "sequence": "AACCTTCGCGTCCAAAATCCAAGGTCAGGTCGACAAGATCAAGGGTGCGGGTGGCGAC",
+      "direction": "F",
+      "target_start": 1217,
+      "target_end": 1275,
+      "length": 58,
+      "tm": 75.8,
+      "gc": 0.569,
+      "overlap_len": 0,
+      "overlap_tm": null
+    }
+  ],
+  "assembly_steps": "45 primers -> 23 -> 12 -> 6 -> 3 -> 2 -> 1 full-length gene",
+  "validation": {
+    "status": "not_run",
+    "recommended_command": "python /home/user/skills/primerize-pca/scripts/validate_primers.py --input /home/user/bucket/mcherry_gluc_primer_design.json"
+  },
+  "note": "1275bp exceeds native Primerize window (1000bp); designed with thermodynamic overlap splitter"
+}

@@ -1,0 +1,92 @@
+{
+  "all_targets_fully_covered": true,
+  "per_target": {
+    "gfp-712": {
+      "target_id": "gfp-712",
+      "original_length_bp": 480,
+      "divisible_by_3": true,
+      "n_oligos": 4,
+      "oligo_ids": [
+        "gfp-712_A",
+        "gfp-712_B",
+        "gfp-712_C",
+        "gfp-712_D"
+      ],
+      "merged_coverage_intervals": [
+        [
+          2,
+          480
+        ]
+      ],
+      "true_uncovered_gaps": [],
+      "gg_junction_overhangs": [
+        {
+          "start": 0,
+          "end": 2,
+          "length": 2,
+          "type": "gg_junction_overhang"
+        }
+      ],
+      "effective_coverage_bp": 480,
+      "coverage_fraction": 1.0,
+      "fully_covered_accounting_for_junctions": true
+    },
+    "gfp-3056": {
+      "target_id": "gfp-3056",
+      "original_length_bp": 612,
+      "divisible_by_3": true,
+      "n_oligos": 4,
+      "oligo_ids": [
+        "gfp-3056_A",
+        "gfp-3056_B",
+        "gfp-3056_C",
+        "gfp-3056_D"
+      ],
+      "merged_coverage_intervals": [
+        [
+          0,
+          612
+        ]
+      ],
+      "true_uncovered_gaps": [],
+      "gg_junction_overhangs": [],
+      "effective_coverage_bp": 612,
+      "coverage_fraction": 1.0,
+      "fully_covered_accounting_for_junctions": true
+    },
+    "gfp-5390": {
+      "target_id": "gfp-5390",
+      "original_length_bp": 660,
+      "divisible_by_3": true,
+      "n_oligos": 4,
+      "oligo_ids": [
+        "gfp-5390_A",
+        "gfp-5390_B",
+        "gfp-5390_C",
+        "gfp-5390_D"
+      ],
+      "merged_coverage_intervals": [
+        [
+          0,
+          204
+        ],
+        [
+          207,
+          660
+        ]
+      ],
+      "true_uncovered_gaps": [],
+      "gg_junction_overhangs": [
+        {
+          "start": 204,
+          "end": 207,
+          "length": 3,
+          "type": "gg_junction_overhang"
+        }
+      ],
+      "effective_coverage_bp": 660,
+      "coverage_fraction": 1.0,
+      "fully_covered_accounting_for_junctions": true
+    }
+  }
+}

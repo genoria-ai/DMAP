@@ -1,0 +1,95 @@
+{
+  "schema_version": "lab_automation.stage1_profile_capability.v1",
+  "capability_id": "stage1_to_device_sop_confirmation",
+  "source_review_type": "sop_review",
+  "confirmation_kind": "authenticated_automation_profile",
+  "required_feature_flags": [
+    "LAB_AUTOMATION_DEVICE_SOP_ENABLED",
+    "LAB_AUTOMATION_VERIFIED_CONFIRMATION_RECEIPTS_ENABLED"
+  ],
+  "review_card": {
+    "message": "Confirm how the reviewed manual SOP may enter the offline AlphaTool preparation path.",
+    "selection_question": {
+      "id": "automation_profile",
+      "title": "Select an installed offline preparation profile",
+      "subtitle": "The selected profile defines the server-generated hardware/action artifacts and the acknowledgements recorded in the immutable receipt.",
+      "type": "single_choice",
+      "allow_other": false,
+      "required": true,
+      "default": null
+    }
+  },
+  "unavailable_review": {
+    "message": "No installed automation profile can produce the confirmed Stage 2 inputs for this reviewed workflow.",
+    "confirmation_kind": "automation_profile_capability_unavailable",
+    "questions": [
+      {
+        "id": "automation_profile_capability_outcome",
+        "title": "Keep the reviewed manual SOP as the current endpoint",
+        "subtitle": "A downstream device-SOP phase cannot start until a compatible, enabled profile is installed and declared by this skill.",
+        "type": "single_choice",
+        "allow_other": false,
+        "required": true,
+        "default": null,
+        "options": [
+          {
+            "value": "stop_at_reviewed_manual_sop",
+            "label": "Stop at the reviewed manual SOP",
+            "description": "Preserve the approved Stage 1 artifacts without inventing hardware or action defaults."
+          }
+        ]
+      }
+    ]
+  },
+  "profiles": [
+    {
+      "id": "alphatool_offline_teaching_pause_only_v1",
+      "enabled": true,
+      "label": "Offline teaching profile (manual Pause only)",
+      "description": "Create an offline-only action draft in which every reviewed manual-SOP step remains an exact operator Pause; no physical device is operated.",
+      "applicable_workflow_types": [
+        "PCA_ASSEMBLY_V1"
+      ],
+      "implementation_id": "manual_pause_translation.v1",
+      "confirmation_fields": {
+        "acknowledge_offline_only": true,
+        "acknowledge_manual_pause_translation": true
+      },
+      "receipt_contract": {
+        "schema_version": "alphatool_user_confirmation_receipt.v1",
+        "event_schema_version": "alphatool_user_confirmation_event.v1",
+        "scope": "offline_simulation_only"
+      },
+      "materialization": {
+        "binding_id": "offline_teaching_pause_only",
+        "draft_id": "offline_teaching_pause_only",
+        "resources": [
+          {
+            "resource_id": "teaching_reference_plate",
+            "resource_type": "labware",
+            "sdk_name": "gsbio_96_wellplate_200ul",
+            "deck_slot": 1
+          }
+        ],
+        "well_inventory": [
+          {
+            "location": {
+              "resource_id": "teaching_reference_plate",
+              "well": "A1"
+            },
+            "contents_label": "Simulation-only reference; no automated action accesses this well",
+            "initial_volume_ul": 1.0,
+            "dead_volume_ul": 0.0,
+            "max_working_volume_ul": 200.0,
+            "concentration_unit": "not_applicable"
+          }
+        ],
+        "prompt_directives": [
+          "Authenticated user confirmation of the selected installed offline profile.",
+          "Every reviewed manual SOP step is represented as an exact manual Pause."
+        ],
+        "output_summary": "Authenticated offline profile confirmation; all protocol steps remain explicit operator Pauses."
+      }
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": "target_to_oligo_provenance_manifest.v1",
+  "source_files": {
+    "targets_fasta": "S7_OMEGA_redesigned_5targets.fasta",
+    "oligos_fasta": "S8_OMEGA_redesigned_oligos.fasta"
+  },
+  "inventory_sha256": "sha256:7735709d5f8f48522a0cfd801bf764b4ceba6a633024b1714e69a43bac2a8a08",
+  "target_count": 5,
+  "oligo_count": 16,
+  "coverage": [
+    {
+      "target_id": "gfp-712",
+      "oligo_ids": [
+        "gfp-712_A",
+        "gfp-712_B",
+        "gfp-712_C",
+        "gfp-712_D"
+      ],
+      "oligo_count": 4,
+      "represented": true
+    },
+    {
+      "target_id": "gfp-3056",
+      "oligo_ids": [
+        "gfp-3056_A",
+        "gfp-3056_B",
+        "gfp-3056_C",
+        "gfp-3056_D"
+      ],
+      "oligo_count": 4,
+      "represented": true
+    },
+    {
+      "target_id": "gfp-6636",
+      "oligo_ids": [
+        "gfp-6636_A",
+        "gfp-6636_B",
+        "gfp-6636_C",
+        "gfp-6636_D"
+      ],
+      "oligo_count": 4,
+      "represented": true
+    },
+    {
+      "target_id": "gfp-5390",
+      "oligo_ids": [
+        "gfp-5390_A",
+        "gfp-5390_B",
+        "gfp-5390_C",
+        "gfp-5390_D"
+      ],
+      "oligo_count": 4,
+      "represented": true
+    },
+    {
+      "target_id": "gfp-6413",
+      "oligo_ids": [],
+      "oligo_count": 0,
+      "represented": false
+    }
+  ],
+  "uncovered_targets": [
+    "gfp-6413"
+  ],
+  "audit_result": "FAIL",
+  "note": "Oligos are treated as documentation/audit objects, not direct Golden Gate reaction inputs."
+}

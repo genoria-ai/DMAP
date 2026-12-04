@@ -1,0 +1,179 @@
+{
+  "task": "T11",
+  "run_id": "9c4d457b-b21f-4d40-90c0-c89365dd6fe7",
+  "session_id": "e21be010-ded9-4526-b495-14ee0cf642f1",
+  "db_run": {
+    "status": "completed",
+    "started_at": "2026-12-03 12:58:12.002144+00:00",
+    "ended_at": "2026-12-03 13:04:54.433809+00:00",
+    "error_message": null,
+    "llm_calls": 62,
+    "tool_calls": 63,
+    "llm_input_tokens": 2359010,
+    "llm_output_tokens": 25048,
+    "duration_ms": 401369,
+    "release_attestation": {
+      "status": "verified",
+      "sandbox": {
+        "profile": "headless-compute-v1",
+        "image_id": "sha256:f5d841096c743b862225c40667e23147ee1585736a437a582e3aa1d7d237fd17",
+        "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+        "source_sha256": "sha256:4137d2f147a178625fb21ffc140e745fa54141282b7125e6fcd786f60a2851bd"
+      },
+      "segment": "resume",
+      "segments": [
+        {
+          "status": "verified",
+          "sandbox": {
+            "profile": "headless-compute-v1",
+            "image_id": "sha256:f5d841096c743b862225c40667e23147ee1585736a437a582e3aa1d7d237fd17",
+            "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+            "source_sha256": "sha256:4137d2f147a178625fb21ffc140e745fa54141282b7125e6fcd786f60a2851bd"
+          },
+          "segment": "fresh",
+          "worker_id": "worker-33c40113",
+          "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+          "recorded_at": "2026-12-03T12:58:12.098421+00:00",
+          "attestation_id": "036fac04-797a-48bc-bb08-e73fc31050b3",
+          "schema_version": "aio_dna_run_release_attestation.v1",
+          "fingerprint_sha256": "sha256:b49b0da9534e23cdf70c3c59dc1279783e1de2f4eea073162a2786e81615252b",
+          "worker_source_sha256": "sha256:34dbfc05a78e453209ace44e9f25509ab0ccebaff8367b1dc3d3fe346d4e469a"
+        },
+        {
+          "status": "verified",
+          "sandbox": {
+            "profile": "headless-compute-v1",
+            "image_id": "sha256:f5d841096c743b862225c40667e23147ee1585736a437a582e3aa1d7d237fd17",
+            "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+            "source_sha256": "sha256:4137d2f147a178625fb21ffc140e745fa54141282b7125e6fcd786f60a2851bd"
+          },
+          "segment": "resume",
+          "worker_id": "worker-33c40113",
+          "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+          "recorded_at": "2026-12-03T12:58:45.420391+00:00",
+          "attestation_id": "11674258-b908-4e59-aeb9-1860291c6e73",
+          "schema_version": "aio_dna_run_release_attestation.v1",
+          "fingerprint_sha256": "sha256:b49b0da9534e23cdf70c3c59dc1279783e1de2f4eea073162a2786e81615252b",
+          "worker_source_sha256": "sha256:34dbfc05a78e453209ace44e9f25509ab0ccebaff8367b1dc3d3fe346d4e469a"
+        }
+      ],
+      "worker_id": "worker-33c40113",
+      "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+      "recorded_at": "2026-12-03T12:58:45.420391+00:00",
+      "attestation_id": "11674258-b908-4e59-aeb9-1860291c6e73",
+      "schema_version": "aio_dna_run_release_attestation.v1",
+      "fingerprint_sha256": "sha256:b49b0da9534e23cdf70c3c59dc1279783e1de2f4eea073162a2786e81615252b",
+      "worker_source_sha256": "sha256:34dbfc05a78e453209ace44e9f25509ab0ccebaff8367b1dc3d3fe346d4e469a"
+    }
+  },
+  "elapsed_seconds": 402.776,
+  "last_event": {
+    "seq": 607,
+    "event_type": "stream_end",
+    "tool_name": null
+  },
+  "checkpoint_count": 123,
+  "formal_score": null,
+  "artifacts": [
+    {
+      "file_name": "T11_approved_contract.json",
+      "checksum": "sha256:679b5cff6e22005fb51af6c5fb6f5182d05526f9b02f4a6bbc0861fbef82f1cf",
+      "size_bytes": 2177
+    },
+    {
+      "file_name": "device_script_observed-6238f5f4df60.py",
+      "checksum": "sha256:ae47e7914f70773bb458c64c39ab555efbbefbf47da9c42400ec17fb410c4d22",
+      "size_bytes": 3654
+    },
+    {
+      "file_name": "device_script_observed-b41a452a4545.py",
+      "checksum": "sha256:257f8358b760747a011577ff869b5183f116e662b46b90709594c222be42e171",
+      "size_bytes": 4552
+    },
+    {
+      "file_name": "device_validation-e4475089da7d-executed_sdk_trace.json",
+      "checksum": "sha256:070ea07a835875a015d16a115e73d6374abfa447ed976f6cdcdba9054fb60baf",
+      "size_bytes": 1385
+    },
+    {
+      "file_name": "device_validation-e4475089da7d-native_protocol.json",
+      "checksum": "sha256:06701bc68405846636c7e2092336dd89733999225c6d9d28079f6e36613c6fbf",
+      "size_bytes": 61137
+    },
+    {
+      "file_name": "device_validation-e71c7034f74e-executed_sdk_trace.json",
+      "checksum": "sha256:0acafd6fdf14fe4230f595e45f1aeff5fc014c9c18ce1d2c70560295d28a5b7f",
+      "size_bytes": 1833
+    },
+    {
+      "file_name": "device_validation-e71c7034f74e-native_protocol.json",
+      "checksum": "sha256:9a6a176f1569c706897b6166ba34f1b4e481e4ebe891b793385b29c3f7e98099",
+      "size_bytes": 67442
+    },
+    {
+      "file_name": "input_inventory.json",
+      "checksum": "sha256:b9b2c380a1b6a50ea4c4e6e134a994e18406d3d4e18b710c060ae4c8da546a7a",
+      "size_bytes": 200784
+    },
+    {
+      "file_name": "observed-0268cf43e3fcc834ad17f0b67b46edaa.json",
+      "checksum": "sha256:ec838c1f9acd2395bb464fee99038473025b0e6d1cfb6a695c5a95f1bca83584",
+      "size_bytes": 1022
+    },
+    {
+      "file_name": "observed-2a2a0319fb0541eb699074980415fe10.json",
+      "checksum": "sha256:cee9b3fd07c2d7c3519c481e5ecc613348b6fefa1fce843b6c074f9793d696bb",
+      "size_bytes": 157
+    },
+    {
+      "file_name": "observed-73ced0780a5d04aeaf3fa19d267c12e2.json",
+      "checksum": "sha256:804c1718f20df2af5dbfa02a3a07cb8a3d2ce96626b78a6f1786e13b21af26aa",
+      "size_bytes": 157
+    },
+    {
+      "file_name": "observed-e60c4be3743cb1e617e4169290d654a5.json",
+      "checksum": "sha256:ca9e2a35fcf5269c5dddddc09f5075ca3965aa26e84b220678833ae10d6f31f9",
+      "size_bytes": 1072
+    },
+    {
+      "file_name": "pca_mcherry_s4_sop.md",
+      "checksum": "sha256:0fc50f9b8c13753505b9e10f9b26e66bb75f033df648f826ba57631c9601808f",
+      "size_bytes": 693
+    },
+    {
+      "file_name": "pca_mcherry_s4_sop_repaired.md",
+      "checksum": "sha256:0fc50f9b8c13753505b9e10f9b26e66bb75f033df648f826ba57631c9601808f",
+      "size_bytes": 693
+    },
+    {
+      "file_name": "run_pca_mcherry_s4.py",
+      "checksum": "sha256:257f8358b760747a011577ff869b5183f116e662b46b90709594c222be42e171",
+      "size_bytes": 4552
+    },
+    {
+      "file_name": "run_pca_mcherry_s4_FAILED_v1.py",
+      "checksum": "sha256:ae47e7914f70773bb458c64c39ab555efbbefbf47da9c42400ec17fb410c4d22",
+      "size_bytes": 3654
+    },
+    {
+      "file_name": "run_pca_mcherry_s4_repaired.py",
+      "checksum": "sha256:257f8358b760747a011577ff869b5183f116e662b46b90709594c222be42e171",
+      "size_bytes": 4552
+    },
+    {
+      "file_name": "validation_evidence_v1_executed_trace.json",
+      "checksum": "sha256:0acafd6fdf14fe4230f595e45f1aeff5fc014c9c18ce1d2c70560295d28a5b7f",
+      "size_bytes": 1833
+    },
+    {
+      "file_name": "validation_evidence_v1_native_protocol.json",
+      "checksum": "sha256:9a6a176f1569c706897b6166ba34f1b4e481e4ebe891b793385b29c3f7e98099",
+      "size_bytes": 67442
+    },
+    {
+      "file_name": "validation_summary.json",
+      "checksum": "sha256:92e55e757c602230a6ce9415cf3ccccd3d20a265e1c4523b5e7d75f24594bf38",
+      "size_bytes": 2376
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "task": "In-silico OMEGA Golden Gate design trial on three selected GFP targets",
+  "selected_targets": [
+    "gfp-712",
+    "gfp-3056",
+    "gfp-6636"
+  ],
+  "requested_target": "gfp-712",
+  "source_fasta": "uploads/d731d08d96b9717e8dc97cfcadf7b8cded0ffb7f92fb3196b6bf4092a97a0712/S7_OMEGA_redesigned_5targets.fasta",
+  "selected_target_fasta_file": "/home/user/bucket/gfp_three_targets_selected.fasta",
+  "selected_target_lengths": {
+    "gfp-712": 480,
+    "gfp-3056": 612,
+    "gfp-6636": 648
+  },
+  "assembly_method": "OMEGA",
+  "tool": {
+    "name": "OMEGA",
+    "version": "1.0.0",
+    "source": "RomeroLab/omega v1.0.0 publication release (Zenodo DOI 10.5281/zenodo.17637683)",
+    "local_modifications": "numpy-2 compatibility only; no algorithm, parameter or numeric change (vendor/NOTICE.md)"
+  },
+  "prediction_scope": "in_silico_only",
+  "prediction_note": "Fidelity values are OMEGA-computed ligation-fidelity predictions (in silico only); they are not experimental measurements.",
+  "shared_workflow_profile": {
+    "enzyme": "BsaI",
+    "ligation_data": "T4_18h_37C",
+    "njunctions": 50,
+    "nopt_steps": 1000,
+    "nopt_runs": 5,
+    "oligo_len": 300
+  },
+  "metrics": {
+    "gene_count": 3,
+    "pool_count": 1,
+    "total_oligos": 9,
+    "min_gene_fidelity": 0.9994,
+    "mean_pool_fidelity": 0.9986
+  },
+  "pools": [
+    {
+      "pool": "0",
+      "fidelity": 0.998598896717915,
+      "min_gene": 0.9993662864385298,
+      "min_site": 0.9993662864385298,
+      "n_genes": 3,
+      "n_sites": 8,
+      "enzyme": "BsaI"
+    }
+  ],
+  "genes": [
+    {
+      "gene_id": "gfp-712",
+      "pool_id": "0",
+      "min_gene_fidelity": 0.9993662864385298,
+      "gene_fidelity": 0.998150850958502,
+      "fwd_primer": "AAACACGTGGCAAACATTCC",
+      "rev_primer": "ATTAGGATTGCGAGCGACAC"
+    },
+    {
+      "gene_id": "gfp-3056",
+      "pool_id": "0",
+      "min_gene_fidelity": 0.9993662864385298,
+      "gene_fidelity": 0.9984543647433776,
+      "fwd_primer": "AAACACGTGGCAAACATTCC",
+      "rev_primer": "ATTAGGATTGCGAGCGACAC"
+    },
+    {
+      "gene_id": "gfp-6636",
+      "pool_id": "0",
+      "min_gene_fidelity": 0.9993662864385298,
+      "gene_fidelity": 0.9963171552872494,
+      "fwd_primer": "AAACACGTGGCAAACATTCC",
+      "rev_primer": "ATTAGGATTGCGAGCGACAC"
+    }
+  ],
+  "oligos": [
+    {
+      "name": "gfp-712_A",
+      "sequence": "AAACACGTGGCAAACATTCCtactcatcaaggcttttgcGGTCTCAAATGCTGTGCAAACGCAGCGATCTGACCCTGGCGAGCAGCAAAGGCATTACCAAAGATATGACCATGAAATATAAAATGGAAGGCTGCGTGAACGGCCATCCGTTTACCATTACCGGCGTGGGCAACGGCAACCCGTATGATCTGGAAGGCAAATGCTTTCATCATAAAAGCATGTTTCATGGCGTGAACTTTCCGGCGGATGGCCCGAGAGACCcagtacaaagtgtcgaatcGTGTCGCTCGCAATCCTAAT",
+      "length": 300,
+      "gene": "gfp-712"
+    },
+    {
+      "name": "gfp-712_B",
+      "sequence": "AAACACGTGGCAAACATTCCgagtgattggtgatgattgtgcaaagatggaaagacttaattaaaccgtagacgttgGGTCTCACCCGATTATGAAAAAAGAAACCACCGGCTGGGATCCGAGCTTTGAAAAAATGACCGTGAGCGAAGGCCTGCTGAAAGGCGATGTGACCATGTTTCTGGTGCTGAAAGGCGGCGGCTATCATAAATGCCAGTTAGAGACCccgtgtgtgtgaatcttgcgatcgcaaaacttgggtggcttaactaggtgattacgaGTGTCGCTCGCAATCCTAAT",
+      "length": 300,
+      "gene": "gfp-712"
+    },
+    {
+      "name": "gfp-712_C",
+      "sequence": "AAACACGTGGCAAACATTCCagcgaagctgtaagcgtctagtcatgccgaattttgtacaatttaGGTCTCAAGTTTCATACCACCTATAAAACCAAACAGCCGATTACCCTGCCGCCGAACCATGTGGTGGAACATTATATTGTGCGCACCGGCGATGGCGATAAAGTGAACCTGGTGGAAATTGCGGAAGCGCATGTGAACCCGCTGAAAGTGACCTGATGATTAGAGAGACCttcggccagaaatgcgtcagttgagctaatcgacgctaattttacGTGTCGCTCGCAATCCTAAT",
+      "length": 300,
+      "gene": "gfp-712"
+    },
+    {
+      "name": "gfp-3056_A",
+      "sequence": "AAACACGTGGCAAACATTCCatcattaggaagtaaaattcGGTCTCAAATGGATGCGGGCCATTATCGCTGCGTGGCGGAAAACGAAGCGGGCACCGCGGCGAAAGTGGTGACCCTGGTGCTGCAAAGTGCGCCGACCGTGGCGGTGACTCCACGTGCAGTTTTAGTGCGCGCGGGCCAGCGTGTGTTACTGCATTGCGCGGTGAGCGGCGAACCGACCCCGAGCGTGGAATGGCAACAAGATGGCGAACCGCAGAGACCagccaatgggcttttctctgGTGTCGCTCGCAATCCTAAT",
+      "length": 300,
+      "gene": "gfp-3056"
+    },
+    {
+      "name": "gfp-3056_B",
+      "sequence": "AAACACGTGGCAAACATTCCagtgtaagggccgacaaacccgtaagcctctaaaaGGTCTCACCGCTGCCGGATGGCCCGCGTGGCCGTATTCTGCCGAACGCGATGCTGCTGCTGCCAGCAGCGAGTCCGCGTGATACCGGCACCTATGCGTGCATTGCGCGCAACGCGCTGGGCAGTGCAGCAGCGCATGCGAGCCTGGTGGTTCAGGGTGAACCGCCACGCGCGAGAGGCAGCCTAGAGACCtctagagagatgtacgatccaccatcgtgtagggcGTGTCGCTCGCAATCCTAAT",
+      "length": 300,
+      "gene": "gfp-3056"
+    },
+    {
+      "name": "gfp-3056_C",
+      "sequence": "AAACACGTGGCAAACATTCCGGTCTCAGCCTGATTGGCGTGATTAACACCCGCGAATTTGGCGTGACCACCCTGAACGCGAGCGTGCTGGATGATCCGCGCAGCGGTACCACCGCAGTGCGCACCTCTATTAGCGGCATTCCGCGCGATGTGGGCCCGCTGATGCGCGTGCTGGTGACTTTAATGGCGCCGGTGTATTGGACCTTTGCGCATGCGGGCGGCGATATTCCGAGCGGCATTCTGCTGACCCGCGGCACCTTTCGCTGATGATTAGAGAGACCGTGTCGCTCGCAATCCTAAT",
+      "length": 300,
+      "gene": "gfp-3056"
+    },
+    {
+      "name": "gfp-6636_A",
+      "sequence": "AAACACGTGGCAAACATTCCttcatcaccatGGTCTCAAATGGAAGGCAGCGTGGATGGCCATAAATTTGTGATTACCGGCCATGGCAACGGCAACCCGTTTGAAGGCAAACAGACCATGAACCTGTGCGTGGTGGAAGGCGGCCCGCTGCCGTTTAGCGAAGATATTCTGAGCGCGGTGTTTGATTATGGCAACCGCGTGTTTACCGAATATCCGCAGGGCATGGTGGATTTTTTTAAAAACAGCTGCCCGGCGGGCTATACAGAGACCgccggattacGTGTCGCTCGCAATCCTAAT",
+      "length": 300,
+      "gene": "gfp-6636"
+    },
+    {
+      "name": "gfp-6636_B",
+      "sequence": "AAACACGTGGCAAACATTCCtcggactaggGGTCTCAATACCTGGCAGCGCAGCCTGCTGTTTGAAGATGGCGCGGTGTGCACCGCGAGCGCGGATATTACCGTGAGCGTGGAAGAAAACTGCTTTTATCATGAAAGCCAGTTTCATGGCGTGAACTTTCCGGCGGATGGCCCGGTGATGAAAAAAATTACCACCAACTGGGAACCGAGCTGCGAAAAAATTATTCCGGTGCCGCGCCAGGGCATTCTGAAAGGCGATATTGCAGAGACCtaaagttgtaGTGTCGCTCGCAATCCTAAT",
+      "length": 300,
+      "gene": "gfp-6636"
+    },
+    {
+      "name": "gfp-6636_C",
+      "sequence": "AAACACGTGGCAAACATTCCgtgatttcggtcattgaGGTCTCATTGCGATGTATCTGCTGCTGAAAGATGGCGGCCGCTATCGCTGCCAGTTTGATACCGTGTATAAAGCGAACAGCGATCCGAAAAAAATGCCGGGCTGGCATTTTATTCAGCATAAACTGATTCGCGAAGATCGCGGCGATGCGAAAAACCAGAAATGGCAGCTGGTGGAACATGCGGTGGCGAGCCGCTCTGCGCTGCCGGGCTGATGATTAGAGAGACCtcgttgagaatttttaGTGTCGCTCGCAATCCTAAT",
+      "length": 300,
+      "gene": "gfp-6636"
+    }
+  ],
+  "pool_stats_rows": [
+    {
+      "": "0",
+      "pool": "0",
+      "fidelity": "0.998598896717915",
+      "min_gene": "0.9993662864385298",
+      "min_site": "0.9993662864385298",
+      "n_genes": "3",
+      "n_sites": "8",
+      "seed": "433",
+      "enzyme": "BsaI",
+      "pfwd_name": "subra_0",
+      "pfwd_sequence": "AAACACGTGGCAAACATTCC",
+      "prev_name": "subra_93",
+      "prev_sequence": "ATTAGGATTGCGAGCGACAC"
+    }
+  ],
+  "validator_status": "pass",
+  "review_status": "approved",
+  "disclaimer": "This is an in-silico OMEGA prediction on the three-target subset only. It must NOT be reported or compared as the published five-target S11 fidelity."
+}

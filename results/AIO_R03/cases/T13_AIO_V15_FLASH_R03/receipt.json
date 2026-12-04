@@ -1,0 +1,191 @@
+{
+  "task": "T13",
+  "run_id": "d757e075-c6f3-47ff-a08a-830b42df2b91",
+  "session_id": "9e8247dd-804a-444d-a6b3-e78c309c35dd",
+  "db_run": {
+    "status": "failed",
+    "started_at": "2026-12-03 10:37:56.499326+00:00",
+    "ended_at": "2026-12-03 10:55:19.939106+00:00",
+    "error_message": "A required workflow step failed: Run OMEGA Golden Gate oligo design for gfp-712, gfp-3056 and gfp-5390. {\"status\": \"review_blocked_missing_evidence\", \"tool\": \"human confirmation\", \"todo_id\": \"6e678d00-76b5-423f-b6b8-724eeb332cfb\", \"missing_evidence\": [\"unbound_review_artifact_ref\"], \"runtime_evidence\": {\"evidence_scope_todo_ids\": [\"6e678d00-76b5-423f-b6b8-724eeb332cfb\"], \"successful_tools\": [{\"todo_id\": \"6e678d00-76b5-423f-b6b8-724eeb332cfb\", \"tool_run_id\": \"eb157f58-ed6f-4e1e-b9fb-c5d9b6059703\", \"tool_name\": \"analysis run\", \"validator_pass\": false}, {\"todo_id\": \"6e678d00-76b5-423f-b6b8-724eeb332cfb\", \"tool_run_id\": \"84ffdee7-4a05-4d36-9742-92caf37f99dc\", \"tool_name\": \"analysis run\", \"validator_pass\": false}, {\"todo_id\": \"6e678d00-76b5-423f-b6b8-724eeb332cfb\", \"tool_run_id\": \"4140638e-8096-4f9b-8fbe-a3030f530a78\", \"tool_name\": \"analysis run\", \"validator_pass\": false}, {\"todo_id\": \"6e678d00-7",
+    "llm_calls": 100,
+    "tool_calls": 109,
+    "llm_input_tokens": 3775388,
+    "llm_output_tokens": 80522,
+    "duration_ms": 1041318,
+    "release_attestation": {
+      "status": "verified",
+      "sandbox": {
+        "profile": "headless-compute-v1",
+        "image_id": "sha256:f5d841096c743b862225c40667e23147ee1585736a437a582e3aa1d7d237fd17",
+        "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+        "source_sha256": "sha256:4137d2f147a178625fb21ffc140e745fa54141282b7125e6fcd786f60a2851bd"
+      },
+      "segment": "resume",
+      "segments": [
+        {
+          "status": "verified",
+          "sandbox": {
+            "profile": "headless-compute-v1",
+            "image_id": "sha256:f5d841096c743b862225c40667e23147ee1585736a437a582e3aa1d7d237fd17",
+            "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+            "source_sha256": "sha256:4137d2f147a178625fb21ffc140e745fa54141282b7125e6fcd786f60a2851bd"
+          },
+          "segment": "fresh",
+          "worker_id": "worker-33e0786f",
+          "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+          "recorded_at": "2026-12-03T10:37:56.598194+00:00",
+          "attestation_id": "73003ba2-83a3-42e8-9ff9-f32602bc5e2d",
+          "schema_version": "aio_dna_run_release_attestation.v1",
+          "fingerprint_sha256": "sha256:b49b0da9534e23cdf70c3c59dc1279783e1de2f4eea073162a2786e81615252b",
+          "worker_source_sha256": "sha256:34dbfc05a78e453209ace44e9f25509ab0ccebaff8367b1dc3d3fe346d4e469a"
+        },
+        {
+          "status": "verified",
+          "sandbox": {
+            "profile": "headless-compute-v1",
+            "image_id": "sha256:f5d841096c743b862225c40667e23147ee1585736a437a582e3aa1d7d237fd17",
+            "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+            "source_sha256": "sha256:4137d2f147a178625fb21ffc140e745fa54141282b7125e6fcd786f60a2851bd"
+          },
+          "segment": "resume",
+          "worker_id": "worker-33e0786f",
+          "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+          "recorded_at": "2026-12-03T10:38:53.771794+00:00",
+          "attestation_id": "befa5da6-1e15-426a-8863-5b45ebcf516f",
+          "schema_version": "aio_dna_run_release_attestation.v1",
+          "fingerprint_sha256": "sha256:b49b0da9534e23cdf70c3c59dc1279783e1de2f4eea073162a2786e81615252b",
+          "worker_source_sha256": "sha256:34dbfc05a78e453209ace44e9f25509ab0ccebaff8367b1dc3d3fe346d4e469a"
+        },
+        {
+          "status": "verified",
+          "sandbox": {
+            "profile": "headless-compute-v1",
+            "image_id": "sha256:f5d841096c743b862225c40667e23147ee1585736a437a582e3aa1d7d237fd17",
+            "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+            "source_sha256": "sha256:4137d2f147a178625fb21ffc140e745fa54141282b7125e6fcd786f60a2851bd"
+          },
+          "segment": "resume",
+          "worker_id": "worker-33e0786f",
+          "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+          "recorded_at": "2026-12-03T10:46:15.214581+00:00",
+          "attestation_id": "9a54a261-f737-426f-b6df-f5dffbf08f6c",
+          "schema_version": "aio_dna_run_release_attestation.v1",
+          "fingerprint_sha256": "sha256:b49b0da9534e23cdf70c3c59dc1279783e1de2f4eea073162a2786e81615252b",
+          "worker_source_sha256": "sha256:34dbfc05a78e453209ace44e9f25509ab0ccebaff8367b1dc3d3fe346d4e469a"
+        }
+      ],
+      "worker_id": "worker-33e0786f",
+      "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+      "recorded_at": "2026-12-03T10:46:15.214581+00:00",
+      "attestation_id": "9a54a261-f737-426f-b6df-f5dffbf08f6c",
+      "schema_version": "aio_dna_run_release_attestation.v1",
+      "fingerprint_sha256": "sha256:b49b0da9534e23cdf70c3c59dc1279783e1de2f4eea073162a2786e81615252b",
+      "worker_source_sha256": "sha256:34dbfc05a78e453209ace44e9f25509ab0ccebaff8367b1dc3d3fe346d4e469a"
+    }
+  },
+  "elapsed_seconds": 1043.739,
+  "last_event": {
+    "seq": 598,
+    "event_type": "stream_end",
+    "tool_name": null
+  },
+  "checkpoint_count": 199,
+  "formal_score": null,
+  "artifacts": [
+    {
+      "file_name": "input_inventory.json",
+      "checksum": "sha256:10a93b69bd1b80d1d9ba83a0d6f2471241238df535f5539a3338f09f9be848c1",
+      "size_bytes": 150390
+    },
+    {
+      "file_name": "gfp_three_targets_oligo_design.json",
+      "checksum": "sha256:b39b60c3ee3aa5448729936bc2e6ba38c2f252f5451ca449b3c161a915527e0d",
+      "size_bytes": 7048
+    },
+    {
+      "file_name": "input_inventory.json",
+      "checksum": "sha256:38a4de1d2dcb0576e354e928a87b24371f3f6c2c9f49881f19f7585ca323c68c",
+      "size_bytes": 134649
+    },
+    {
+      "file_name": "gfp_three_targets_coverage_check_report.json",
+      "checksum": "sha256:6a1b8d57a8888b77261c8549b9a5ae03c208a7ab67e7d039bf59fc000ec32c7d",
+      "size_bytes": 3547
+    },
+    {
+      "file_name": "gfp_requested_three.fasta",
+      "checksum": "sha256:d286505d16929d0554d7454216f652958121c52ef66faadea6453e1071a07743",
+      "size_bytes": 1784
+    },
+    {
+      "file_name": "coverage_check_report.json",
+      "checksum": "sha256:f131a4b02064b92d210abf6dd15645f0d7c371a6fbc09bde8c02a30b36778b12",
+      "size_bytes": 2552
+    },
+    {
+      "file_name": "experiment_details.txt",
+      "checksum": "sha256:2a6230b44d111c93fa2fa34ba4dfb5d424e73f9d291c28a3cec15ec7119e3462",
+      "size_bytes": 210
+    },
+    {
+      "file_name": "oligo_design.json",
+      "checksum": "sha256:b39b60c3ee3aa5448729936bc2e6ba38c2f252f5451ca449b3c161a915527e0d",
+      "size_bytes": 7048
+    },
+    {
+      "file_name": "oligo_order.csv",
+      "checksum": "sha256:b79763e158d27c955cb0c3d2e32f7ddea687f03e8ac1c38f610b15aad96f6d59",
+      "size_bytes": 3781
+    },
+    {
+      "file_name": "omega_input.fasta",
+      "checksum": "sha256:064e17d490921441960e34f9aebe9e715dc90403f08fdba2e4d9219024185e6a",
+      "size_bytes": 1811
+    },
+    {
+      "file_name": "optimization_results.csv",
+      "checksum": "sha256:9671982b6b66e1923c1b105fb449dcec359bd050e4bc1f539e9065bff0dc1a5b",
+      "size_bytes": 6031
+    },
+    {
+      "file_name": "pool_stats.csv",
+      "checksum": "sha256:0253120249f3edce5dfd17e257a7ce6bcd8181614783096a194034f469200f50",
+      "size_bytes": 242
+    },
+    {
+      "file_name": "validation_output.json",
+      "checksum": "sha256:b573c6cf68bf30b79f1b072921cdeb8fb60b26b0a636d7b459ee1f2730f0c003",
+      "size_bytes": 6131
+    },
+    {
+      "file_name": "gfp_three_targets_coverage_check_report.json",
+      "checksum": "sha256:6a1b8d57a8888b77261c8549b9a5ae03c208a7ab67e7d039bf59fc000ec32c7d",
+      "size_bytes": 3547
+    },
+    {
+      "file_name": "gfp_three_targets_oligo_design.json",
+      "checksum": "sha256:b39b60c3ee3aa5448729936bc2e6ba38c2f252f5451ca449b3c161a915527e0d",
+      "size_bytes": 7048
+    },
+    {
+      "file_name": "gfp_three_targets_assembly_review_payload.json",
+      "checksum": "sha256:3e23fc9bf9c515ad1aa035d124d4339526952b29f4062a7bef84237a41b28228",
+      "size_bytes": 5347
+    },
+    {
+      "file_name": "artifact_refs.json",
+      "checksum": "sha256:edb0ce924f63463dd6e46fef48ee16c44474479e473e630f933decb25951f6c2",
+      "size_bytes": 704
+    },
+    {
+      "file_name": "coverage_corrected.json",
+      "checksum": "sha256:d767d469aecefa66591b519533b242129e90c7087af2bc73f69e082d44d4e1f9",
+      "size_bytes": 1992
+    },
+    {
+      "file_name": "coverage_recomputed.json",
+      "checksum": "sha256:986cf08f854ce74affd27410ef3702c0afb66bb701c1b47065163c2e499c90cf",
+      "size_bytes": 4559
+    }
+  ]
+}

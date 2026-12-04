@@ -1,0 +1,69 @@
+{
+  "schema_version": "skill_execution_contract.v1",
+  "skill_name": "device-sop-to-alphatool",
+  "tool_boundary": "extend_declared",
+  "required_tools": [
+    "read_skill_file",
+    "run_command",
+    "download_file_from_server_to_sandbox",
+    "upload_file_from_sandbox_to_server",
+    "request_expert_review"
+  ],
+  "optional_tools": [],
+  "forbidden_tools": [
+    "run_code"
+  ],
+  "run_command": {
+    "entrypoints": [
+      {
+        "path": "scripts/build_strict_pca_offline_bundle.py",
+        "allowed_options": [
+          "--workspace",
+          "--stage2-bundle",
+          "--stage2-review-result"
+        ],
+        "required_options": [
+          "--workspace",
+          "--stage2-bundle",
+          "--stage2-review-result"
+        ],
+        "argv_template": [
+          "--workspace",
+          "/home/user/bucket",
+          "--stage2-bundle",
+          "{stage_bundle_manifest}",
+          "--stage2-review-result",
+          "{review_result}"
+        ]
+      }
+    ],
+    "shell_policy": "strict",
+    "trusted_inputs": {
+      "stage": "stage3_device_sop_to_script",
+      "bindings": [
+        {
+          "option": "--stage2-bundle",
+          "role": "stage_bundle_manifest"
+        },
+        {
+          "option": "--stage2-review-result",
+          "role": "review_result"
+        }
+      ],
+      "implicit_roles": [],
+      "options": [
+        "--workspace",
+        "--stage2-bundle",
+        "--stage2-review-result",
+        "--output-dir",
+        "--vendor-wheel"
+      ],
+      "requires_context": true,
+      "forbidden_options": [
+        "--vendor-wheel"
+      ],
+      "relation_checks": []
+    },
+    "lineage_checks": []
+  }
+}

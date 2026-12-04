@@ -1,0 +1,125 @@
+{
+  "planned": 24,
+  "metrics": {
+    "artifact_completeness": {
+      "n_tasks": 24,
+      "AIO": [
+        155,
+        201
+      ],
+      "RULE": [
+        67,
+        67
+      ],
+      "difference_pp_95_interval": [
+        -32.22222222222223,
+        -14.813642756680743
+      ]
+    },
+    "conditional_repair": {
+      "n_tasks": 24,
+      "AIO": [
+        32,
+        32
+      ],
+      "RULE": [
+        23,
+        23
+      ],
+      "difference_pp_95_interval": [
+        0.0,
+        0.0
+      ]
+    },
+    "exposure_conditioned_detection": {
+      "n_tasks": 24,
+      "AIO": [
+        32,
+        48
+      ],
+      "RULE": [
+        23,
+        24
+      ],
+      "difference_pp_95_interval": [
+        -49.49299909665763,
+        -7.664950980392186
+      ]
+    },
+    "milestones": {
+      "n_tasks": 24,
+      "AIO": [
+        208,
+        309
+      ],
+      "RULE": [
+        102,
+        103
+      ],
+      "difference_pp_95_interval": [
+        -41.17647058823529,
+        -22.539682539682545
+      ]
+    },
+    "parameter_fidelity": {
+      "n_tasks": 14,
+      "AIO": [
+        378,
+        471
+      ],
+      "RULE": [
+        157,
+        157
+      ],
+      "difference_pp_95_interval": [
+        -32.207207207207205,
+        -8.086785009861927
+      ]
+    },
+    "planned_detection": {
+      "n_tasks": 24,
+      "AIO": [
+        32,
+        72
+      ],
+      "RULE": [
+        23,
+        24
+      ],
+      "difference_pp_95_interval": [
+        -66.66666666666666,
+        -34.72222222222223
+      ]
+    },
+    "strict_success": {
+      "n_tasks": 24,
+      "AIO": [
+        33,
+        72
+      ],
+      "RULE": [
+        23,
+        24
+      ],
+      "difference_pp_95_interval": [
+        -62.5,
+        -37.49999999999999
+      ]
+    },
+    "task_completion": {
+      "n_tasks": 24,
+      "AIO": [
+        53,
+        72
+      ],
+      "RULE": [
+        24,
+        24
+      ],
+      "difference_pp_95_interval": [
+        -36.111111111111114,
+        -16.66666666666667
+      ]
+    }
+  }
+}

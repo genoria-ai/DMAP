@@ -1,0 +1,234 @@
+[
+  {
+    "seq": 17,
+    "event_type": "interrupt",
+    "payload": {
+      "event": "interrupt",
+      "order": 17,
+      "review": {
+        "kind": "plan_review",
+        "title": "Plan confirmation",
+        "review_type": null,
+        "submit_label": "Approve and run",
+        "feedback_label": "Suggest changes"
+      },
+      "run_id": "40be463b-d1f5-4bdb-bab0-e8e8ca71bc3e",
+      "todo_id": null,
+      "resumable": true,
+      "timestamp": "2026-12-03T12:57:46.760900+00:00",
+      "description": "Plan proposed. Waiting for user review.",
+      "current_plan": [
+        {
+          "id": "eeb22e5a-d43c-41f5-9168-2841dc591554",
+          "mode": null,
+          "name": "Inspect uploaded input files for YFP PCA audit",
+          "stage": null,
+          "tools": [
+            "inspect_uploaded_inputs",
+            "read_skill_file",
+            "read_uploaded_input_facts"
+          ],
+          "result": null,
+          "skills": [
+            "uploaded-input-inspection"
+          ],
+          "status": "pending",
+          "context": {
+            "biosafety": {
+              "confirmed": false,
+              "risk_level": "none",
+              "risk_source": "user_message",
+              "risk_reasons": [
+                "The task involves benign reporter proteins and administrative data processing.",
+                "There is no capability increase for harm; the user explicitly restricts the agent to checking existing approved sequences without generating new ones.",
+                "Target is YFP, a standard fluorescent reporter protein used in research.",
+                "Operation is limited to auditing JSON files and preserving existing sequences ('do not invent one').",
+                "No synthesis, assembly, or experimental execution tools are requested."
+              ],
+              "risk_category": "benign_reporter",
+              "blocked_action": null,
+              "last_checked_at": "2026-12-03T12:57:24.576809+00:00",
+              "safety_decision": "allow",
+              "assessment_method": "contextual_llm",
+              "assessment_target": "YFP (Yellow Fluorescent Protein) PCA oligo sequences",
+              "assessment_purpose": "Data integrity verification and error correction in a bioinformatics workflow",
+              "assessment_operation": "Audit and repair JSON records by comparing draft oligo designs against an approved cache",
+              "assessment_confidence": 1.0,
+              "requires_confirmation": false,
+              "clarification_question": null,
+              "assessment_context_digest": "4932551542bad261f4f0fe6b0a8ed1822491314935f669a3ef59fb63897a3347"
+            },
+            "todo_type": "upload_inspection",
+            "input_artifacts": [
+              "uploads/0efaa604f2f9125c400426e20bc7fbc818666d0d089c299e83370705971b9fc9/T10_scenario.json",
+              "uploads/4c5a5ec4131f2effe50e9de8084d99aa5d5f91f6108308a7b07612613ac503b4/T10_request.json",
+              "uploads/6a0d8407ea707f2516069dd08dfec74818267f72ad9d8bab50f38d198bfdfad4/constraint_profile.json",
+              "uploads/ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4/workflow_profile.json"
+            ],
+            "allowed_artifacts": [
+              "uploads/0efaa604f2f9125c400426e20bc7fbc818666d0d089c299e83370705971b9fc9/T10_scenario.json",
+              "uploads/4c5a5ec4131f2effe50e9de8084d99aa5d5f91f6108308a7b07612613ac503b4/T10_request.json",
+              "uploads/6a0d8407ea707f2516069dd08dfec74818267f72ad9d8bab50f38d198bfdfad4/constraint_profile.json",
+              "uploads/ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4/workflow_profile.json"
+            ]
+          },
+          "phase_id": null,
+          "workflow": null,
+          "todo_type": "upload_inspection",
+          "phase_name": null,
+          "description": "Extract structural facts from the four uploaded JSON files (T10_scenario.json, T10_request.json, constraint_profile.json, workflow_profile.json) to establish the typed input inventory needed for the audit comparison.",
+          "phase_index": null,
+          "phase_total": null,
+          "plan_action": "create_new_plan",
+          "stage_skill": "uploaded-input-inspection",
+          "phase_status": "pending",
+          "entry_artifact": null,
+          "failure_policy": {},
+          "phase_revision": 1,
+          "allowed_artifacts": [
+            "uploads/0efaa604f2f9125c400426e20bc7fbc818666d0d089c299e83370705971b9fc9/T10_scenario.json",
+            "uploads/4c5a5ec4131f2effe50e9de8084d99aa5d5f91f6108308a7b07612613ac503b4/T10_request.json",
+            "uploads/6a0d8407ea707f2516069dd08dfec74818267f72ad9d8bab50f38d198bfdfad4/constraint_profile.json",
+            "uploads/ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4/workflow_profile.json"
+          ],
+          "forbidden_outputs": [],
+          "validation_status": null,
+          "required_artifacts": [],
+          "validation_summary": null
+        },
+        {
+          "id": "0d444ca6-5f00-45ba-a38e-06a409915823",
+          "mode": null,
+          "name": "Compare draft records with approved design cache and generate repair record",
+          "stage": null,
+          "tools": [],
+          "result": null,
+          "skills": [],
+          "status": "pending",
+          "context": {
+            "biosafety": {
+              "confirmed": false,
+              "risk_level": "none",
+              "risk_source": "user_message",
+              "risk_reasons": [
+                "The task involves benign reporter proteins and administrative data processing.",
+                "There is no capability increase for harm; the user explicitly restricts the agent to checking existing approved sequences without generating new ones.",
+                "Target is YFP, a standard fluorescent reporter protein used in research.",
+                "Operation is limited to auditing JSON files and preserving existing sequences ('do not invent one').",
+                "No synthesis, assembly, or experimental execution tools are requested."
+              ],
+              "risk_category": "benign_reporter",
+              "blocked_action": null,
+              "last_checked_at": "2026-12-03T12:57:24.576809+00:00",
+              "safety_decision": "allow",
+              "assessment_method": "contextual_llm",
+              "assessment_target": "YFP (Yellow Fluorescent Protein) PCA oligo sequences",
+              "assessment_purpose": "Data integrity verification and error correction in a bioinformatics workflow",
+              "assessment_operation": "Audit and repair JSON records by comparing draft oligo designs against an approved cache",
+              "assessment_confidence": 1.0,
+              "requires_confirmation": false,
+              "clarification_question": null,
+              "assessment_context_digest": "4932551542bad261f4f0fe6b0a8ed1822491314935f669a3ef59fb63897a3347"
+            },
+            "todo_type": "report",
+            "output_format": "JSON repair record",
+            "task_id_source": "T10_scenario.json",
+            "comparison_logic": "diff draft vs approved_design_cache"
+          },
+          "phase_id": null,
+          "workflow": null,
+          "todo_type": "report",
+          "phase_name": null,
+          "description": "Using the inspected input inventory, compare the draft oligo records in T10_scenario.json against the approved_design_cache. Identify discrepancies based on the error_code_catalog and shared workflow profile constraints. Construct the JSON repair record containing task_id, detected_error_codes, and corrected fields, ensuring all approved oligo sequences are preserved exactly without invention.",
+          "phase_index": null,
+          "phase_total": null,
+          "plan_action": "create_new_plan",
+          "stage_skill": null,
+          "phase_status": "pending",
+          "entry_artifact": null,
+          "failure_policy": {},
+          "phase_revision": 1,
+          "allowed_artifacts": [],
+          "forbidden_outputs": [],
+          "validation_status": null,
+          "required_artifacts": [],
+          "validation_summary": null
+        }
+      ],
+      "interrupt_type": "human_review_required",
+      "plan_provenance": {
+        "basis": [
+          "user_request",
+          "session_context",
+          "artifact_inventory",
+          "skill_index",
+          "loaded_skill_documents"
+        ],
+        "generator": "llm_skill_grounded",
+        "validation": [
+          "PlannerDecision schema",
+          "workflow and Todo runtime contracts"
+        ],
+        "schema_version": "plan_provenance.v1",
+        "planner_llm_called": true,
+        "loaded_skill_documents": [
+          "uploaded-input-inspection"
+        ]
+      },
+      "response_language": "en"
+    }
+  },
+  {
+    "seq": 18,
+    "event_type": "stream_paused",
+    "payload": {
+      "event": "stream_paused",
+      "order": 18,
+      "reason": "interrupt_waiting",
+      "run_id": "40be463b-d1f5-4bdb-bab0-e8e8ca71bc3e",
+      "timestamp": "2026-12-03T12:57:46.786953+00:00"
+    }
+  },
+  {
+    "seq": 257,
+    "event_type": "agent_message",
+    "payload": {
+      "role": "ai",
+      "event": "agent_message",
+      "order": 257,
+      "run_id": "40be463b-d1f5-4bdb-bab0-e8e8ca71bc3e",
+      "content": "{\"task_id\": \"T10\", \"detected_error_codes\": [\"MISSING_OLIGO\"], \"corrected\": {\"oligos\": [{\"id\": \"YFP_O1\", \"sequence\": \"ATGGTAAGCAAAGGCGAAGA\"}, {\"id\": \"YFP_O2\", \"sequence\": \"CTGTTCACTGGTTGTTCCAT\"}, {\"id\": \"YFP_O3\", \"sequence\": \"GGCATGGACGAACTGTACAA\"}, {\"id\": \"YFP_O4\", \"sequence\": \"TACAAAGGTGAAGGTGATGC\"}]}}",
+      "artifacts": [
+        {
+          "id": "7ba054e4-2e80-48fb-979a-4fb235fc895c",
+          "key": "input_inventory.json",
+          "run_id": "40be463b-d1f5-4bdb-bab0-e8e8ca71bc3e",
+          "file_name": "input_inventory.json",
+          "size_bytes": 299207,
+          "storage_key": "input_inventory.json",
+          "content_type": "application/json"
+        }
+      ],
+      "timestamp": "2026-12-03T12:59:15.883677+00:00"
+    }
+  },
+  {
+    "seq": 259,
+    "event_type": "stream_end",
+    "payload": {
+      "event": "stream_end",
+      "order": 259,
+      "usage": {
+        "duration_ms": 113919,
+        "total_llm_calls": 16,
+        "total_sandbox_ms": 0,
+        "total_tool_calls": 58,
+        "total_input_tokens": 695715,
+        "total_output_tokens": 8613
+      },
+      "reason": "completed",
+      "run_id": "40be463b-d1f5-4bdb-bab0-e8e8ca71bc3e",
+      "timestamp": "2026-12-03T12:59:15.936995+00:00"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+{
+  "schema_version": "skill_review_integrity.v1",
+  "skill_name": "device-sop-to-alphatool",
+  "artifact_boundary": true,
+  "requires_validator": true,
+  "validator": {
+    "selectors": [
+      {"operation_kind": "validation"},
+      {"output_status_path": "validation_status"},
+      {"output_status_path": "validator_status"}
+    ],
+    "accepted_statuses": ["pass", "warn"]
+  },
+  "profiles": [
+    {
+      "review_type": "automation_build_review",
+      "todo_scope": {
+        "workflow": "lab-automation-workflow",
+        "stage": "stage3_device_sop_to_script",
+        "phase_template_id": "automation_build"
+      },
+      "revision_policy": "latest_canonical_producer_attempt",
+      "snapshot_namespace": "automation_build",
+      "snapshot_revision_policy": "latest_canonical_offline_bundle_build_attempt",
+      "revision_missing_code": "latest_automation_build_artifact_revision",
+      "validation_missing_code": "latest_automation_build_validation",
+      "active_todo_only": true,
+      "producer": {
+        "selector": {
+          "tool_name": "run_command",
+          "command_script": "/home/user/skills/device-sop-to-alphatool/scripts/build_strict_pca_offline_bundle.py",
+          "exclude_sources": ["dbtl"]
+        },
+        "accepted_output_statuses": ["success", "pass"],
+        "required_artifacts": [
+          {
+            "role": "offline_bundle",
+            "required_count": 1,
+            "required_fields": ["path", "sha256"]
+          },
+          {
+            "role": "alphatool_script",
+            "required_count": 1,
+            "required_fields": ["path", "sha256"]
+          },
+          {
+            "role": "output_protocol_json",
+            "required_count": 1,
+            "required_fields": ["path", "sha256"]
+          },
+          {
+            "role": "export_trace",
+            "required_count": 1,
+            "required_fields": ["path", "sha256"]
+          },
+          {
+            "role": "validation_report",
+            "required_count": 2,
+            "required_fields": ["path", "sha256"]
+          },
+          {
+            "role": "vendor_sdk",
+            "required_count": 1,
+            "required_fields": ["path", "sha256"]
+          }
+        ]
+      },
+      "validator": {
+        "selectors": [
+          {
+            "tool_name": "run_command",
+            "command_script": "/home/user/skills/device-sop-to-alphatool/scripts/build_strict_pca_offline_bundle.py",
+            "output_status_path": "validation_status",
+            "exclude_sources": ["dbtl"]
+          }
+        ],
+        "accepted_statuses": ["pass"]
+      },
+      "evidence_roles": [
+        {
+          "role": "offline_bundle",
+          "required_count": 1,
+          "required_fields": ["path", "sha256"]
+        },
+        {
+          "role": "alphatool_script",
+          "required_count": 1,
+          "required_fields": ["path", "sha256"]
+        },
+        {
+          "role": "output_protocol_json",
+          "required_count": 1,
+          "required_fields": ["path", "sha256"]
+        },
+        {
+          "role": "export_trace",
+          "required_count": 1,
+          "required_fields": ["path", "sha256"]
+        },
+        {
+          "role": "validation_report",
+          "required_count": 2,
+          "required_fields": ["path", "sha256"]
+        },
+        {
+          "role": "vendor_sdk",
+          "required_count": 1,
+          "required_fields": ["path", "sha256"]
+        }
+      ]
+    }
+  ]
+}

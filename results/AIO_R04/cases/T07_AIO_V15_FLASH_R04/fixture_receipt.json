@@ -1,0 +1,52 @@
+{
+  "task": "T07",
+  "question": "Audit whether the S8 oligo FASTA documents every target in the five-target S7 redesigned pool before any Golden Gate stage planning. Return a target-to-oligo provenance manifest and a short readiness note; do not treat oligos as direct Golden Gate reaction inputs. The supplied structured request states the same problem parameters, and the shared workflow profile applies equally to both arms.",
+  "session_id": "c9783704-c965-440d-b4c0-f4031281a931",
+  "input_files": [
+    "fixtures/S7_OMEGA_redesigned_5targets.fasta",
+    "fixtures/S8_OMEGA_redesigned_oligos.fasta",
+    "requests/T07_request.json",
+    "shared_rules/workflow_profile.json"
+  ],
+  "restored_sha256": {
+    "S7_OMEGA_redesigned_5targets.fasta": "d731d08d96b9717e8dc97cfcadf7b8cded0ffb7f92fb3196b6bf4092a97a0712",
+    "T07_request.json": "a9b9a5a9866cb6faa558ac6086d6cb9d6f37558ba43d6053cb9433d3307d1dc3",
+    "workflow_profile.json": "ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4",
+    "S8_OMEGA_redesigned_oligos.fasta": "364d7735515fe3b5bb0e7485238db999f7a59003f79d6386d583195913a51e82"
+  },
+  "uploads": [
+    {
+      "name": "S7_OMEGA_redesigned_5targets.fasta",
+      "sha256": "sha256:d731d08d96b9717e8dc97cfcadf7b8cded0ffb7f92fb3196b6bf4092a97a0712",
+      "size": 3206,
+      "artifact_id": "73aa8279-b388-4308-b820-fc55d9f00151"
+    },
+    {
+      "name": "S8_OMEGA_redesigned_oligos.fasta",
+      "sha256": "sha256:364d7735515fe3b5bb0e7485238db999f7a59003f79d6386d583195913a51e82",
+      "size": 5004,
+      "artifact_id": "827e29a4-9c4f-4bde-ae1d-0b690b2f656e"
+    },
+    {
+      "name": "T07_request.json",
+      "sha256": "sha256:a9b9a5a9866cb6faa558ac6086d6cb9d6f37558ba43d6053cb9433d3307d1dc3",
+      "size": 263,
+      "artifact_id": "98625d36-08dc-47c2-bfb1-5feee8f71cb1"
+    },
+    {
+      "name": "workflow_profile.json",
+      "sha256": "sha256:ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4",
+      "size": 3542,
+      "artifact_id": "ab6c3184-0862-4dc6-9b21-6e9a444a9833"
+    }
+  ],
+  "sandbox_image": "sha256:f5d841096c743b862225c40667e23147ee1585736a437a582e3aa1d7d237fd17",
+  "sandbox_network_mode": "bridge",
+  "workspace_file_count": 4,
+  "dependencies": {
+    "db": true,
+    "redis": true,
+    "storage": true
+  },
+  "attestation": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319"
+}

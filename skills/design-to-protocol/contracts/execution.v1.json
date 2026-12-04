@@ -1,0 +1,53 @@
+{
+  "schema_version": "skill_execution_contract.v1",
+  "skill_name": "design-to-protocol",
+  "tool_boundary": "extend_declared",
+  "required_tools": [
+    "read_skill_file",
+    "run_command",
+    "download_file_from_server_to_sandbox",
+    "upload_file_from_sandbox_to_server",
+    "request_expert_review"
+  ],
+  "optional_tools": [],
+  "forbidden_tools": [
+    "run_code"
+  ],
+  "run_command": {
+    "entrypoints": [
+      {
+        "path": "scripts/compile_design_to_protocol.py",
+        "allowed_options": [
+          "--workspace"
+        ],
+        "required_options": [
+          "--workspace"
+        ],
+        "argv_template": [
+          "--workspace",
+          "/home/user/bucket"
+        ]
+      }
+    ],
+    "shell_policy": "strict",
+    "trusted_inputs": {
+      "stage": "design_to_protocol",
+      "bindings": [],
+      "implicit_roles": [],
+      "options": [
+        "--workspace",
+        "--output",
+        "--context-output",
+        "--vector-name",
+        "--vector-length"
+      ],
+      "requires_context": false,
+      "forbidden_options": [
+        "--vector-name",
+        "--vector-length"
+      ],
+      "relation_checks": []
+    },
+    "lineage_checks": []
+  }
+}

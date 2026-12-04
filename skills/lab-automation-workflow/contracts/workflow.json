@@ -1,0 +1,759 @@
+{
+  "schema_version": "lab_automation_workflow.v2",
+  "workflow": "lab-automation-workflow",
+  "display_name": "Lab Automation Orchestration",
+  "gene_assembly_entry": {
+    "source_workflow": "gene-assembly-workflow",
+    "source_phase_id": "oligo-order-review",
+    "source_stage_skills": [
+      "oligo-order",
+      "oligo-order-generation"
+    ],
+    "source_review_type": "order_preview",
+    "accepted_source_review_types": [
+      "order_preview",
+      "oligo_order_review"
+    ],
+    "required_workflow_scope": "full_alphatool",
+    "required_assembly_mode": "vector_cloning",
+    "automatic_entry_flag": "automatic_lab_automation_entry",
+    "target_stage_skill": "design-to-protocol",
+    "target_output_skill": "device-sop-to-alphatool",
+    "automation_device": "AlphaTool",
+    "workflow_part_index": 2,
+    "workflow_part_total": 2,
+    "workflow_part_label": "AlphaTool preparation"
+  },
+  "failure_policy": {
+    "validator_fail": "same_stage_repair",
+    "missing_required_artifact": "entry_gate_or_clarification",
+    "tool_unavailable": "stop_no_fake_pass"
+  },
+  "transitions": [
+    {
+      "from_phase_id": "protocol",
+      "to_phase_id": "manual_sop"
+    },
+    {
+      "from_phase_id": "manual_sop",
+      "to_phase_id": "device_sop"
+    },
+    {
+      "from_phase_id": "device_sop",
+      "to_phase_id": "automation_build"
+    }
+  ],
+  "terminal_endpoint": {
+    "phase_id": "automation_build",
+    "approval_required": true,
+    "required_artifact_role": "offline_bundle"
+  },
+  "legacy_compatibility": {
+    "obsolete_post_terminal_todo": {
+      "ignore_only_after_terminal_approval": true,
+      "record_context_equals": {
+        "todo_type": "device_handoff",
+        "device_handoff": "self_load"
+      },
+      "strict_id_prefix": "offline-handoff-guidance:",
+      "strict_context_equals": {
+        "todo_type": "device_handoff",
+        "device_handoff": "self_load",
+        "standalone_guidance": true,
+        "delivery_scope": "standalone_read_only",
+        "read_only": true,
+        "no_expert_review": true
+      },
+      "forbidden_phase_fields": [
+        "workflow",
+        "workflow_instance_id",
+        "phase_id",
+        "phase_name",
+        "phase_index",
+        "phase_total",
+        "stage_skill"
+      ]
+    }
+  },
+  "artifact_entry_contract": {
+    "schema_version": "workflow_artifact_entries.v1",
+    "entries": [
+      {
+        "id": "approved_device_sop_bundle",
+        "workflow_stage": "device_sop",
+        "start_skill": "device-sop-to-alphatool",
+        "entry_artifact_type": "stage2_bundle_manifest",
+        "presence_artifact_types": [
+          "stage2_bundle_manifest",
+          "stage2_review_result",
+          "protocol_action_manifest",
+          "translation_trace",
+          "restricted_device_sop",
+          "device_sop"
+        ],
+        "gate": {
+          "kind": "reviewed_bundle",
+          "code_design_stage": "stage2_manual_to_device_sop",
+          "bundle_type": "stage2_bundle_manifest",
+          "review_type": "stage2_review_result",
+          "review_inputs": [
+            {
+              "key": "action",
+              "role": "protocol_action_manifest",
+              "artifact_type": "protocol_action_manifest",
+              "bundle_sha256_field": "protocol_action_manifest_sha256"
+            },
+            {
+              "key": "trace",
+              "role": "translation_trace",
+              "artifact_type": "translation_trace",
+              "bundle_sha256_field": "translation_trace_sha256"
+            },
+            {
+              "key": "device_sop",
+              "role": "device_sop",
+              "artifact_type": "restricted_device_sop",
+              "bundle_sha256_field": "device_sop_sha256"
+            }
+          ]
+        },
+        "constraints": {
+          "ambiguous": "The workspace contains multiple complete provenance-bound device-SOP workflows. Select the active workflow explicitly; inventory order is not authority.",
+          "incomplete": "The device-SOP entry requires one DB-verified frozen bundle and its approved review result, bound to the exact action manifest, translation trace, and restricted device SOP. A standalone file or self-declared receipt is not eligible."
+        }
+      },
+      {
+        "id": "approved_manual_sop_bundle",
+        "workflow_stage": "manual_sop",
+        "start_skill": "manual-sop-to-device-sop",
+        "entry_artifact_type": "stage1_bundle_manifest",
+        "presence_artifact_types": [
+          "manual_sop",
+          "stage1_bundle_manifest",
+          "stage1_review_result",
+          "hardware_binding",
+          "protocol_action_draft",
+          "automation_confirmation_receipt"
+        ],
+        "gate": {
+          "kind": "reviewed_bundle_with_confirmation",
+          "code_design_stage": "stage1_protocol_to_manual_sop",
+          "bundle_type": "stage1_bundle_manifest",
+          "review_type": "stage1_review_result",
+          "review_inputs": [
+            {
+              "key": "manual",
+              "role": "manual_sop",
+              "artifact_type": "manual_sop"
+            },
+            {
+              "key": "parameter",
+              "role": "protocol_parameter_manifest",
+              "artifact_type": "protocol_parameter_manifest"
+            }
+          ],
+          "confirmation": {
+            "receipt_type": "automation_confirmation_receipt",
+            "receipt_role": "other",
+            "hardware_type": "hardware_binding",
+            "hardware_role": "hardware_binding",
+            "draft_type": "protocol_action_draft",
+            "draft_role": "protocol_action_draft",
+            "manual_input_key": "manual",
+            "parameter_input_key": "parameter"
+          }
+        },
+        "constraints": {
+          "ambiguous": "The workspace contains multiple complete provenance-bound manual-SOP workflows. Select the active workflow explicitly; inventory order is not authority.",
+          "incomplete": "The manual-SOP entry requires one DB-verified frozen bundle and approved review result, the exact parameter manifest and manual SOP, and server-verified hardware, action-draft, and confirmation artifacts bound to the same workflow and review."
+        }
+      },
+      {
+        "id": "compiled_protocol_set",
+        "workflow_stage": "protocol",
+        "start_skill": "protocol-to-manual-sop",
+        "entry_artifact_type": "protocol",
+        "presence_artifact_types": [
+          "protocol",
+          "experiment_context",
+          "protocol_parameter_manifest"
+        ],
+        "gate": {
+          "kind": "required_artifact_set",
+          "required_artifact_types": [
+            "protocol",
+            "experiment_context",
+            "protocol_parameter_manifest"
+          ]
+        },
+        "constraints": {
+          "ambiguous": "The workspace contains multiple complete protocol artifact sets. Select the active workflow explicitly; inventory order is not authority.",
+          "incomplete": "Protocol-to-manual-SOP entry requires a hash-bound protocol, experiment context, and protocol parameter manifest. Missing parameters cannot be inferred from prose."
+        }
+      },
+      {
+        "id": "validated_design_handoff",
+        "workflow_stage": "design_completed",
+        "start_skill": "design-to-protocol",
+        "entry_artifact_type": "design_handoff",
+        "presence_artifact_types": [
+          "design_handoff"
+        ],
+        "gate": {
+          "kind": "semantic_artifact",
+          "ready_field": "protocol_entry_ready",
+          "blockers_field": "protocol_entry_blockers",
+          "unready_code": "protocol_entry_ready_not_asserted"
+        },
+        "constraints": {
+          "ambiguous": "The workspace contains multiple validated design handoffs. Select the active workflow explicitly; inventory order is not authority.",
+          "incomplete_prefix": "The design handoff can enter protocol compilation only after content validation establishes protocol_entry_ready=true; current blockers="
+        }
+      }
+    ],
+    "non_entry_constraints": [
+      {
+        "when_all_present": [
+          "oligo_order"
+        ],
+        "when_all_absent": [
+          "design_handoff",
+          "protocol",
+          "experiment_context",
+          "protocol_parameter_manifest",
+          "manual_sop",
+          "stage1_bundle_manifest",
+          "stage1_review_result",
+          "hardware_binding",
+          "protocol_action_draft",
+          "automation_confirmation_receipt",
+          "stage2_bundle_manifest",
+          "stage2_review_result",
+          "protocol_action_manifest",
+          "translation_trace",
+          "restricted_device_sop",
+          "device_sop"
+        ],
+        "message": "An external oligo or primer list alone is not a valid automation entry. Provide a validated design handoff or the complete hash-bound artifact set declared by the target stage Skill."
+      }
+    ],
+    "stage_inference": [
+      {
+        "stage": "execution",
+        "artifact_types": [
+          "execution_handoff"
+        ]
+      },
+      {
+        "stage": "automation_build",
+        "artifact_types": [
+          "output_protocol",
+          "device_code"
+        ]
+      },
+      {
+        "stage": "device_sop",
+        "artifact_types": [
+          "device_sop",
+          "automation_handoff",
+          "restricted_device_sop",
+          "stage2_bundle_manifest"
+        ]
+      },
+      {
+        "stage": "manual_sop",
+        "artifact_types": [
+          "manual_sop",
+          "stage1_bundle_manifest"
+        ]
+      },
+      {
+        "stage": "protocol",
+        "artifact_types": [
+          "protocol",
+          "experiment_context"
+        ]
+      },
+      {
+        "stage": "design_completed",
+        "artifact_types": [
+          "design_handoff",
+          "design_report",
+          "oligo_order"
+        ]
+      }
+    ]
+  },
+  "phases": [
+    {
+      "id": "protocol",
+      "name": "Experiment Protocol Compilation",
+      "skill": "design-to-protocol",
+      "runtime_contract": {
+        "todo_type": "lab_automation_stage",
+        "stage": "design_to_protocol",
+        "mode": "build_and_confirm",
+        "required_artifacts": [
+          "design_handoff"
+        ],
+        "forbidden_outputs": [
+          "device_sop",
+          "python_script",
+          "output_protocol",
+          "runtime_execution"
+        ]
+      },
+      "review_type": "protocol_review",
+      "expected_outputs": [
+        "{gene}_experiment_protocol.md",
+        "experiment_context.json",
+        "protocol_parameter_manifest.json"
+      ]
+    },
+    {
+      "id": "manual_sop",
+      "name": "Manual SOP Generation",
+      "skill": "protocol-to-manual-sop",
+      "runtime_contract": {
+        "todo_type": "code_design_stage",
+        "stage": "stage1_protocol_to_manual_sop",
+        "mode": "build_and_confirm",
+        "required_artifacts": [
+          "source_protocol",
+          "experiment_context",
+          "protocol_parameter_manifest"
+        ],
+        "forbidden_outputs": [
+          "device_sop",
+          "python_script",
+          "output_protocol",
+          "automation_build_report",
+          "runtime_execution"
+        ]
+      },
+      "review_type": "sop_review",
+      "accepted_review_types": [
+        "sop_review",
+        "manual_sop_review"
+      ],
+      "release_boundary": "manual_sop_release_endpoint",
+      "code_design_contract": {
+        "schema_version": "code_design_stage_capability.v1",
+        "workflow_type": "PCA_ASSEMBLY_V1",
+        "session_context": {
+          "schema_version": "code_design_session_context.v1",
+          "kind": "compiled_protocol_set",
+          "protocol": {
+            "artifact_type": "protocol",
+            "role": "source_protocol"
+          },
+          "experiment_context": {
+            "artifact_type": "experiment_context",
+            "role": "experiment_context",
+            "protocol_binding_field": "protocol"
+          },
+          "parameter_manifest": {
+            "artifact_type": "protocol_parameter_manifest",
+            "role": "protocol_parameter_manifest",
+            "context_binding_field": "parameter_manifest",
+            "ready_metadata": {
+              "status": "ready"
+            }
+          },
+          "binding_path_field": "file",
+          "binding_sha256_field": "sha256",
+          "prompt_directives": [
+            "Execute only the current strict automation build stage.",
+            "Use each exact path and SHA-256 from this server-derived manifest.",
+            "Do not request review until the canonical validator has passed."
+          ]
+        }
+      },
+      "isolated_run_contract": {
+        "schema_version": "code_design_isolated_run.v1",
+        "required_artifact_roles": [
+          "source_protocol",
+          "experiment_context",
+          "protocol_parameter_manifest"
+        ],
+        "build_directives": [
+          "Build only the protocol-to-manual-SOP capability selected for this run.",
+          "Do not create a device SOP, automation script, output protocol, or order artifact.",
+          "Produce the manual SOP, validation and rubric evidence, context handoff, review payload, and session log declared by the stage Skill."
+        ]
+      },
+      "expected_outputs": [
+        "{gene}_manual_sop.md",
+        "manual_sop_validation_report.json",
+        "manual_sop_review_payload.json",
+        "stage1_bundle_manifest.json"
+      ]
+    },
+    {
+      "id": "device_sop",
+      "name": "Device SOP Generation",
+      "skill": "manual-sop-to-device-sop",
+      "runtime_contract": {
+        "todo_type": "code_design_stage",
+        "stage": "stage2_manual_to_device_sop",
+        "mode": "build_and_confirm",
+        "required_artifacts": [
+          "manual_sop",
+          "stage1_bundle_manifest",
+          "stage1_review_result",
+          "protocol_parameter_manifest",
+          "hardware_binding",
+          "protocol_action_draft"
+        ],
+        "forbidden_outputs": [
+          "python_script",
+          "output_protocol",
+          "automation_build_report",
+          "runtime_execution"
+        ]
+      },
+      "review_type": "device_sop_review",
+      "code_design_contract": {
+        "schema_version": "code_design_stage_capability.v1",
+        "workflow_type": "PCA_ASSEMBLY_V1",
+        "session_context": {
+          "schema_version": "code_design_session_context.v1",
+          "kind": "reviewed_bundle_with_confirmations",
+          "bundle_artifact_type": "stage1_bundle_manifest",
+          "receipt_artifact_type": "stage1_review_result",
+          "review_input_roles": [
+            "protocol_parameter_manifest",
+            "manual_sop"
+          ],
+          "confirmed_inputs": [
+            {
+              "artifact_type": "hardware_binding",
+              "role": "hardware_binding"
+            },
+            {
+              "artifact_type": "protocol_action_draft",
+              "role": "protocol_action_draft"
+            }
+          ],
+          "prompt_directives": [
+            "Execute only the current strict automation build stage.",
+            "Use each exact path and SHA-256 from this server-derived manifest.",
+            "Do not request review until the canonical validator has passed."
+          ]
+        },
+        "strict_input": {
+          "schema_version": "code_design_strict_input.v1",
+          "required_artifact_roles": [
+            "manual_sop",
+            "stage_bundle_manifest",
+            "review_result",
+            "protocol_parameter_manifest",
+            "hardware_binding",
+            "protocol_action_draft"
+          ],
+          "require_workflow_identity_for_all": true,
+          "upstream_bundle": {
+            "role": "stage_bundle_manifest",
+            "id_field": "bundle_id"
+          },
+          "metadata_constraints": [
+            {
+              "role": "stage_bundle_manifest",
+              "equals": {
+                "schema_version": "code_design.artifact_bundle.v1",
+                "stage": "stage1_protocol_to_manual_sop",
+                "kind": "stage_output",
+                "frozen": true,
+                "validation_status": "pass"
+              },
+              "non_empty": [
+                "bundle_id"
+              ]
+            },
+            {
+              "role": "review_result",
+              "equals": {
+                "schema_version": "code_design.review_result.v1"
+              }
+            },
+            {
+              "role": "protocol_parameter_manifest",
+              "equals": {
+                "schema_version": "protocol_parameter_manifest.v1"
+              }
+            },
+            {
+              "role": "hardware_binding",
+              "equals": {
+                "schema_version": "alphatool_hardware_binding.v2"
+              }
+            },
+            {
+              "role": "protocol_action_draft",
+              "equals": {
+                "schema_version": "protocol_action_draft.v2"
+              }
+            }
+          ],
+          "approval_receipt": {
+            "role": "review_result",
+            "decision_field": "decision",
+            "approved_value": "approved",
+            "reviewer_run_id_field": "reviewer_run_id",
+            "require_producer_run_id_match_at_artifact_gate": false,
+            "bundle_id_fields": [
+              "reviewed_bundle_id",
+              "approved_bundle_id"
+            ],
+            "bundle_sha256_fields": [
+              "reviewed_bundle_sha256",
+              "approved_bundle_sha256"
+            ]
+          },
+          "hash_bindings": [
+            {
+              "target_role": "stage_bundle_manifest",
+              "target_metadata_field": "manual_sop_sha256",
+              "source_role": "manual_sop"
+            },
+            {
+              "target_role": "protocol_action_draft",
+              "target_metadata_field": "protocol_parameter_manifest_sha256",
+              "source_role": "protocol_parameter_manifest"
+            },
+            {
+              "target_role": "protocol_action_draft",
+              "target_metadata_field": "manual_sop_sha256",
+              "source_role": "manual_sop"
+            },
+            {
+              "target_role": "protocol_action_draft",
+              "target_metadata_field": "hardware_binding_sha256",
+              "source_role": "hardware_binding"
+            }
+          ],
+          "persisted_review": {
+            "reviewed_stage": "stage1_protocol_to_manual_sop",
+            "output_bundle_kind": "review_output",
+            "consumer_label": "Stage 2",
+            "reviewed_stage_label": "Stage 1"
+          }
+        }
+      },
+      "isolated_run_contract": {
+        "schema_version": "code_design_isolated_run.v1",
+        "required_artifact_roles": [
+          "manual_sop",
+          "context_handoff"
+        ],
+        "build_directives": [
+          "Build only the manual-SOP-to-device-SOP capability from the frozen upstream bundle and its exact approved review receipt.",
+          "Require the workflow, upstream bundle, and source artifact hashes declared by the stage Skill to match before compiling.",
+          "Use the current Skill entrypoint and validator resources; legacy fixture compilers are not execution authority.",
+          "Produce only the protocol action manifest, translation trace, restricted device SOP, validation evidence, and frozen bundle declared by the stage Skill.",
+          "Do not create an automation script, output protocol, or hardware-execution request."
+        ]
+      },
+      "capability_gates": [
+        {
+          "setting": "LAB_AUTOMATION_DEVICE_SOP_ENABLED",
+          "blocker": "device_sop_disabled",
+          "message": "Stage 2 device-SOP build is disabled; the current release stops after approved manual SOP."
+        },
+          {
+            "setting": "LAB_AUTOMATION_VERIFIED_CONFIRMATION_RECEIPTS_ENABLED",
+            "blocker": "verified_confirmation_receipts_disabled",
+            "message": "Stage 2 automation is unavailable because persisted review, hardware, action-draft, and resume-confirmation receipts are not yet fully implemented and verified."
+        }
+      ],
+      "expected_outputs": [
+        "protocol_action_manifest.json",
+        "translation_trace.json",
+        "restricted_device_sop.md",
+        "strict_stage2_validation_report.json",
+        "stage2_bundle_manifest.json"
+      ]
+    },
+    {
+      "id": "automation_build",
+      "name": "Automation Script Build",
+      "skill": "device-sop-to-alphatool",
+      "device_target": "AIO",
+      "runtime_contract": {
+        "todo_type": "code_design_stage",
+        "stage": "stage3_device_sop_to_script",
+        "mode": "build_and_confirm",
+        "required_artifacts": [
+          "stage2_bundle_manifest",
+          "stage2_review_result",
+          "restricted_device_sop",
+          "protocol_action_manifest",
+          "translation_trace"
+        ],
+        "forbidden_outputs": [
+          "runtime_execution",
+          "device_control",
+          "hardware_sse"
+        ]
+      },
+      "review_type": "automation_build_review",
+      "code_design_contract": {
+        "schema_version": "code_design_stage_capability.v1",
+        "workflow_type": "PCA_ASSEMBLY_V1",
+        "session_context": {
+          "schema_version": "code_design_session_context.v1",
+          "kind": "reviewed_bundle",
+          "bundle_artifact_type": "stage2_bundle_manifest",
+          "receipt_artifact_type": "stage2_review_result",
+          "review_input_roles": [
+            "protocol_action_manifest",
+            "translation_trace",
+            "device_sop"
+          ],
+          "confirmed_inputs": [],
+          "prompt_directives": [
+            "Execute only the current strict automation build stage.",
+            "Use each exact path and SHA-256 from this server-derived manifest.",
+            "Do not request review until the canonical validator has passed."
+          ]
+        },
+        "strict_input": {
+          "schema_version": "code_design_strict_input.v1",
+          "required_artifact_roles": [
+            "stage_bundle_manifest",
+            "review_result",
+            "device_sop",
+            "protocol_action_manifest",
+            "translation_trace"
+          ],
+          "require_workflow_identity_for_all": true,
+          "upstream_bundle": {
+            "role": "stage_bundle_manifest",
+            "id_field": "bundle_id"
+          },
+          "metadata_constraints": [
+            {
+              "role": "stage_bundle_manifest",
+              "equals": {
+                "schema_version": "code_design.artifact_bundle.v1",
+                "stage": "stage2_manual_to_device_sop",
+                "kind": "stage_output",
+                "frozen": true,
+                "validation_status": "pass"
+              },
+              "non_empty": [
+                "bundle_id"
+              ]
+            },
+            {
+              "role": "review_result",
+              "equals": {
+                "schema_version": "code_design.review_result.v1"
+              }
+            },
+            {
+              "role": "protocol_action_manifest",
+              "equals": {
+                "schema_version": "protocol_action_manifest.v2"
+              }
+            },
+            {
+              "role": "translation_trace",
+              "equals": {
+                "schema_version": "translation_trace.v2"
+              }
+            }
+          ],
+          "approval_receipt": {
+            "role": "review_result",
+            "decision_field": "decision",
+            "approved_value": "approved",
+            "reviewer_run_id_field": "reviewer_run_id",
+            "require_producer_run_id_match_at_artifact_gate": true,
+            "bundle_id_fields": [
+              "reviewed_bundle_id",
+              "approved_bundle_id"
+            ],
+            "bundle_sha256_fields": [
+              "reviewed_bundle_sha256",
+              "approved_bundle_sha256"
+            ]
+          },
+          "hash_bindings": [
+            {
+              "target_role": "stage_bundle_manifest",
+              "target_metadata_field": "protocol_action_manifest_sha256",
+              "source_role": "protocol_action_manifest"
+            },
+            {
+              "target_role": "stage_bundle_manifest",
+              "target_metadata_field": "translation_trace_sha256",
+              "source_role": "translation_trace"
+            },
+            {
+              "target_role": "stage_bundle_manifest",
+              "target_metadata_field": "device_sop_sha256",
+              "source_role": "device_sop"
+            },
+            {
+              "target_role": "translation_trace",
+              "target_metadata_field": "protocol_action_manifest_sha256",
+              "source_role": "protocol_action_manifest",
+              "error_message": "Stage 3 trace does not bind the action manifest hash."
+            },
+            {
+              "target_role": "translation_trace",
+              "target_metadata_field": "device_sop_sha256",
+              "source_role": "device_sop",
+              "error_message": "Stage 3 trace does not bind the device SOP hash."
+            }
+          ],
+          "persisted_review": {
+            "reviewed_stage": "stage2_manual_to_device_sop",
+            "output_bundle_kind": "review_output",
+            "consumer_label": "Stage 3",
+            "reviewed_stage_label": "Stage 2"
+          }
+        }
+      },
+      "isolated_run_contract": {
+        "schema_version": "code_design_isolated_run.v1",
+        "required_artifact_roles": [
+          "device_sop",
+          "context_handoff"
+        ],
+        "build_directives": [
+          "Build only the device-SOP-to-offline-export capability from the frozen upstream bundle and its exact API-verified approved review receipt.",
+          "Require the workflow, upstream bundle, action-manifest, translation-trace, and device-SOP hashes declared by the stage Skill to match.",
+          "Use the current Skill entrypoint and validator resources; do not redesign upstream actions or use legacy fixtures.",
+          "Produce only the versioned unpublished offline bundle declared by the stage Skill. Exportability requires static validation and a network-blocked SDK dry run; device submission is forbidden."
+        ]
+      },
+      "capability_gates": [
+        {
+          "setting": "LAB_AUTOMATION_VERIFIED_CONFIRMATION_RECEIPTS_ENABLED",
+          "blocker": "verified_confirmation_receipts_disabled",
+          "message": "Stage 3 automation is unavailable because persisted review and resume-confirmation receipts are not enabled."
+        },
+        {
+          "setting": "LAB_AUTOMATION_DEVICE_SOP_ENABLED",
+          "blocker": "device_sop_disabled",
+          "message": "Stage 3 AlphaTool export is disabled; both validated device-SOP and offline-export capabilities must be enabled."
+        },
+        {
+          "setting": "LAB_AUTOMATION_ALPHATOOL_EXPORT_ENABLED",
+          "blocker": "alphatool_export_disabled",
+          "message": "Stage 3 AlphaTool export is disabled; both validated device-SOP and offline-export capabilities must be enabled."
+        }
+      ],
+      "expected_outputs": [
+        "pca_alphatool_vNNN.py",
+        "output_protocol_vNNN.json",
+        "alphatool_export_trace_vNNN.json",
+        "static_validation_vNNN.json",
+        "dry_run_vNNN.json",
+        "alphatool_offline_bundle_vNNN.json"
+      ]
+    }
+  ]
+}

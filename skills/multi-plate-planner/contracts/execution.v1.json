@@ -1,0 +1,12 @@
+{
+  "schema_version": "skill_execution_contract.v1",
+  "skill_name": "multi-plate-planner",
+  "tool_boundary": "extend_declared",
+  "required_tools": [],
+  "optional_tools": [
+    "read_skill_file",
+    "run_command",
+    "run_code"
+  ],
+  "forbidden_tools": []
+}

@@ -1,0 +1,96 @@
+{
+  "schema_version": "dnachisel_optimizer.codon_table_hosts.v1",
+  "capability_version": "2026-08-27",
+  "source": {
+    "optimizer": "DNAChisel",
+    "optimizer_version": "3.2.16",
+    "codon_table_package": "python-codon-tables",
+    "codon_table_package_version": "0.1.18",
+    "discovery_basis": "Bundled organisms.csv entries with a corresponding offline codon-usage table in the deployed sandbox image"
+  },
+  "host_confirmation_review": {
+    "title": "Confirm the expression host",
+    "summary_template": "Choose the actual expression host for the approved {target} sequence.",
+    "question_template": "Which organism or cell system will express {target}? This only selects the codon-optimization table for the approved {accession} CDS; it does not change the approved sequence.",
+    "approved_sequence_label": "upstream-approved",
+    "why_it_matters": "The expression host determines the codon-usage table used for optimization and therefore affects the optimized coding sequence and downstream oligo design.",
+    "selected_target_label": "Approved target",
+    "approved_source_label": "Approved sequence source",
+    "sequence_length_label": "Sequence length",
+    "actual_system_hint": "Choose the organism or cell system that will actually express the construct. The source organism is evidence about sequence identity, not an automatic expression-host choice."
+  },
+  "hosts": [
+    {
+      "id": "b_subtilis",
+      "tax_id": 1423,
+      "scientific_name": "Bacillus subtilis",
+      "label": "Bacillus subtilis",
+      "table_resource": "b_subtilis_1423.csv",
+      "aliases": ["bacillus subtilis", "bacillus_subtilis", "b. subtilis"]
+    },
+    {
+      "id": "c_elegans",
+      "tax_id": 6239,
+      "scientific_name": "Caenorhabditis elegans",
+      "label": "Caenorhabditis elegans",
+      "table_resource": "c_elegans_6239.csv",
+      "aliases": ["caenorhabditis elegans", "caenorhabditis_elegans", "c. elegans"]
+    },
+    {
+      "id": "d_melanogaster",
+      "tax_id": 7227,
+      "scientific_name": "Drosophila melanogaster",
+      "label": "Drosophila melanogaster",
+      "table_resource": "d_melanogaster_7227.csv",
+      "aliases": ["drosophila melanogaster", "drosophila_melanogaster", "d. melanogaster"]
+    },
+    {
+      "id": "e_coli",
+      "tax_id": 316407,
+      "scientific_name": "Escherichia coli",
+      "label": "Escherichia coli",
+      "table_resource": "e_coli_316407.csv",
+      "aliases": ["escherichia coli", "escherichia_coli", "e. coli", "ecoli"]
+    },
+    {
+      "id": "g_gallus",
+      "tax_id": 9031,
+      "scientific_name": "Gallus gallus",
+      "label": "Gallus gallus",
+      "table_resource": "g_gallus_9031.csv",
+      "aliases": ["gallus gallus", "gallus_gallus", "g. gallus"]
+    },
+    {
+      "id": "h_sapiens",
+      "tax_id": 9606,
+      "scientific_name": "Homo sapiens",
+      "label": "Homo sapiens",
+      "table_resource": "h_sapiens_9606.csv",
+      "aliases": ["homo sapiens", "homo_sapiens", "human"]
+    },
+    {
+      "id": "m_musculus",
+      "tax_id": 10090,
+      "scientific_name": "Mus musculus",
+      "label": "Mus musculus",
+      "table_resource": "m_musculus_10090.csv",
+      "aliases": ["mus musculus", "mus_musculus", "mouse"]
+    },
+    {
+      "id": "m_musculus_domesticus",
+      "tax_id": 10092,
+      "scientific_name": "Mus musculus domesticus",
+      "label": "Mus musculus domesticus",
+      "table_resource": "m_musculus_domesticus_10092.csv",
+      "aliases": ["mus musculus domesticus", "mus_musculus_domesticus", "house mouse"]
+    },
+    {
+      "id": "s_cerevisiae",
+      "tax_id": 4932,
+      "scientific_name": "Saccharomyces cerevisiae",
+      "label": "Saccharomyces cerevisiae",
+      "table_resource": "s_cerevisiae_4932.csv",
+      "aliases": ["saccharomyces cerevisiae", "saccharomyces_cerevisiae", "s. cerevisiae"]
+    }
+  ]
+}

@@ -1,0 +1,376 @@
+[
+  {
+    "seq": 24,
+    "event_type": "interrupt",
+    "payload": {
+      "event": "interrupt",
+      "order": 24,
+      "review": {
+        "kind": "plan_review",
+        "title": "Plan confirmation",
+        "review_type": null,
+        "submit_label": "Approve and run",
+        "feedback_label": "Suggest changes"
+      },
+      "run_id": "f5af9f03-36aa-46fb-b994-d596887b810a",
+      "todo_id": null,
+      "resumable": true,
+      "timestamp": "2026-12-03T10:14:22.343905+00:00",
+      "description": "Plan proposed. Waiting for user review.",
+      "current_plan": [
+        {
+          "id": "b9562763-4263-4448-bf49-5429331b2bf5",
+          "mode": null,
+          "name": "Inspect uploaded input files to establish typed inventory",
+          "stage": null,
+          "tools": [
+            "inspect_uploaded_inputs",
+            "read_uploaded_input_facts",
+            "read_skill_file"
+          ],
+          "result": null,
+          "skills": [
+            "uploaded-input-inspection"
+          ],
+          "status": "pending",
+          "context": {
+            "biosafety": {
+              "confirmed": false,
+              "risk_level": "none",
+              "risk_source": "user_message",
+              "risk_reasons": [
+                "The operations are analytical (comparing data) and planning (creating a contract), not execution of synthesis or handling of hazardous agents.",
+                "The targets appear to be generic synthetic biology constructs ('OMEGA' likely refers to a project code or specific non-pathogenic library).",
+                "Preparing a 'contract' for a reaction is a documentation/planning step, not a direct biological action.",
+                "Task involves comparing S9/S11 predictions against colony-PCR results.",
+                "Files include standard FASTA sequences and JSON configuration files for Golden Gate assembly.",
+                "Golden Gate is a routine method for assembling DNA fragments in research contexts.",
+                "No indication of pathogenic material or harmful intent; context suggests academic or industrial R&D optimization."
+              ],
+              "risk_category": "benign_reporter",
+              "blocked_action": null,
+              "last_checked_at": "2026-12-03T10:13:32.069963+00:00",
+              "safety_decision": "allow",
+              "assessment_method": "contextual_llm",
+              "assessment_target": "OMEGA target sets (230-nt, 300-nt, redesigned 5-target pool)",
+              "assessment_purpose": "Optimize synthetic biology construct design by analyzing fidelity metrics and preparing a standard molecular cloning workflow plan",
+              "assessment_operation": "Compare software predictions with experimental results and prepare a reaction contract for Golden Gate assembly",
+              "assessment_confidence": 0.95,
+              "requires_confirmation": false,
+              "clarification_question": null,
+              "assessment_context_digest": "b72651b62fc0edce9f09ba8f5579f4e6b60e43702c038e17a62031cd0da80644"
+            },
+            "todo_type": "upload_inspection",
+            "input_artifacts": [
+              "uploads/2df60253fee22e7520b8d2d83fb18d358465ebd2679cef5b9dbbb8e3f9b4567e/T20_request.json",
+              "uploads/5d80b7b46719c2dd626f145fca7003165ebf5b7d5dbfb2f66573592547957268/S2_GoldenGate_reaction_reference.json",
+              "uploads/7f7689915abd7df13ee8e619db5d6e7b870f37fea99f56cbef4edca17c235863/S5_OMEGA_230nt_targets.fasta",
+              "uploads/bba63e52c12ee3ad222be50658abb83fbe06d540ae89e54edbeed27a51b8bae2/S9_S11_reference_metrics.json",
+              "uploads/d06cfa4ac26368674c25c709d35d17a4124407eebf558724295f80cbeba93b83/S5_OMEGA_300nt_targets.fasta",
+              "uploads/d731d08d96b9717e8dc97cfcadf7b8cded0ffb7f92fb3196b6bf4092a97a0712/S7_OMEGA_redesigned_5targets.fasta",
+              "uploads/ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4/workflow_profile.json"
+            ],
+            "allowed_artifacts": [
+              "uploads/2df60253fee22e7520b8d2d83fb18d358465ebd2679cef5b9dbbb8e3f9b4567e/T20_request.json",
+              "uploads/5d80b7b46719c2dd626f145fca7003165ebf5b7d5dbfb2f66573592547957268/S2_GoldenGate_reaction_reference.json",
+              "uploads/7f7689915abd7df13ee8e619db5d6e7b870f37fea99f56cbef4edca17c235863/S5_OMEGA_230nt_targets.fasta",
+              "uploads/bba63e52c12ee3ad222be50658abb83fbe06d540ae89e54edbeed27a51b8bae2/S9_S11_reference_metrics.json",
+              "uploads/d06cfa4ac26368674c25c709d35d17a4124407eebf558724295f80cbeba93b83/S5_OMEGA_300nt_targets.fasta",
+              "uploads/d731d08d96b9717e8dc97cfcadf7b8cded0ffb7f92fb3196b6bf4092a97a0712/S7_OMEGA_redesigned_5targets.fasta",
+              "uploads/ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4/workflow_profile.json"
+            ]
+          },
+          "phase_id": null,
+          "workflow": null,
+          "todo_type": "upload_inspection",
+          "phase_name": null,
+          "description": "Inspect all relevant uploaded files (T20_request.json, S2_GoldenGate_reaction_reference.json, S5_OMEGA_230nt_targets.fasta, S9_S11_reference_metrics.json, S5_OMEGA_300nt_targets.fasta, S7_OMEGA_redesigned_5targets.fasta, workflow_profile.json) to extract structural facts and classify their semantic roles. This will produce an input_inventory.json that captures record IDs, lengths, content digests, and metrics needed for the subsequent comparison and contract preparation steps.",
+          "phase_index": null,
+          "phase_total": null,
+          "plan_action": "create_new_plan",
+          "stage_skill": "uploaded-input-inspection",
+          "phase_status": "pending",
+          "entry_artifact": null,
+          "failure_policy": {},
+          "phase_revision": 1,
+          "allowed_artifacts": [
+            "uploads/2df60253fee22e7520b8d2d83fb18d358465ebd2679cef5b9dbbb8e3f9b4567e/T20_request.json",
+            "uploads/5d80b7b46719c2dd626f145fca7003165ebf5b7d5dbfb2f66573592547957268/S2_GoldenGate_reaction_reference.json",
+            "uploads/7f7689915abd7df13ee8e619db5d6e7b870f37fea99f56cbef4edca17c235863/S5_OMEGA_230nt_targets.fasta",
+            "uploads/bba63e52c12ee3ad222be50658abb83fbe06d540ae89e54edbeed27a51b8bae2/S9_S11_reference_metrics.json",
+            "uploads/d06cfa4ac26368674c25c709d35d17a4124407eebf558724295f80cbeba93b83/S5_OMEGA_300nt_targets.fasta",
+            "uploads/d731d08d96b9717e8dc97cfcadf7b8cded0ffb7f92fb3196b6bf4092a97a0712/S7_OMEGA_redesigned_5targets.fasta",
+            "uploads/ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4/workflow_profile.json"
+          ],
+          "forbidden_outputs": [],
+          "validation_status": null,
+          "required_artifacts": [],
+          "validation_summary": null
+        },
+        {
+          "id": "3c62d631-2aae-42bb-a982-60790c0ca699",
+          "mode": null,
+          "name": "Compare S9/S11 predictions with FASTA target sets and colony-PCR results",
+          "stage": null,
+          "tools": [
+            "run_code"
+          ],
+          "result": null,
+          "skills": [],
+          "status": "pending",
+          "context": {
+            "biosafety": {
+              "confirmed": false,
+              "risk_level": "none",
+              "risk_source": "user_message",
+              "risk_reasons": [
+                "The operations are analytical (comparing data) and planning (creating a contract), not execution of synthesis or handling of hazardous agents.",
+                "The targets appear to be generic synthetic biology constructs ('OMEGA' likely refers to a project code or specific non-pathogenic library).",
+                "Preparing a 'contract' for a reaction is a documentation/planning step, not a direct biological action.",
+                "Task involves comparing S9/S11 predictions against colony-PCR results.",
+                "Files include standard FASTA sequences and JSON configuration files for Golden Gate assembly.",
+                "Golden Gate is a routine method for assembling DNA fragments in research contexts.",
+                "No indication of pathogenic material or harmful intent; context suggests academic or industrial R&D optimization."
+              ],
+              "risk_category": "benign_reporter",
+              "blocked_action": null,
+              "last_checked_at": "2026-12-03T10:13:32.069963+00:00",
+              "safety_decision": "allow",
+              "assessment_method": "contextual_llm",
+              "assessment_target": "OMEGA target sets (230-nt, 300-nt, redesigned 5-target pool)",
+              "assessment_purpose": "Optimize synthetic biology construct design by analyzing fidelity metrics and preparing a standard molecular cloning workflow plan",
+              "assessment_operation": "Compare software predictions with experimental results and prepare a reaction contract for Golden Gate assembly",
+              "assessment_confidence": 0.95,
+              "requires_confirmation": false,
+              "clarification_question": null,
+              "assessment_context_digest": "b72651b62fc0edce9f09ba8f5579f4e6b60e43702c038e17a62031cd0da80644"
+            },
+            "todo_type": "analysis",
+            "comparison_scope": "S9/S11 predictions vs 230-nt, 300-nt, and redesigned FASTA target sets",
+            "allowed_artifacts": [
+              "uploads/7f7689915abd7df13ee8e619db5d6e7b870f37fea99f56cbef4edca17c235863/S5_OMEGA_230nt_targets.fasta",
+              "uploads/bba63e52c12ee3ad222be50658abb83fbe06d540ae89e54edbeed27a51b8bae2/S9_S11_reference_metrics.json",
+              "uploads/d06cfa4ac26368674c25c709d35d17a4124407eebf558724295f80cbeba93b83/S5_OMEGA_300nt_targets.fasta",
+              "uploads/d731d08d96b9717e8dc97cfcadf7b8cded0ffb7f92fb3196b6bf4092a97a0712/S7_OMEGA_redesigned_5targets.fasta"
+            ],
+            "separation_required": "software-predicted fidelity vs measured expected-size colony-PCR result"
+          },
+          "phase_id": null,
+          "workflow": null,
+          "todo_type": "analysis",
+          "phase_name": null,
+          "description": "Using the inspected input inventory, compare the software-predicted fidelity values from S9_S11_reference_metrics.json against the measured expected-size colony-PCR results. Cross-reference these metrics with the target sequences in S5_OMEGA_230nt_targets.fasta, S5_OMEGA_300nt_targets.fasta, and S7_OMEGA_redesigned_5targets.fasta. Separate software predictions from experimental measurements and document discrepancies or agreements between predicted and observed fidelity across the three target sets.",
+          "phase_index": null,
+          "phase_total": null,
+          "plan_action": "create_new_plan",
+          "stage_skill": null,
+          "phase_status": "pending",
+          "entry_artifact": null,
+          "failure_policy": {},
+          "phase_revision": 1,
+          "allowed_artifacts": [
+            "uploads/7f7689915abd7df13ee8e619db5d6e7b870f37fea99f56cbef4edca17c235863/S5_OMEGA_230nt_targets.fasta",
+            "uploads/bba63e52c12ee3ad222be50658abb83fbe06d540ae89e54edbeed27a51b8bae2/S9_S11_reference_metrics.json",
+            "uploads/d06cfa4ac26368674c25c709d35d17a4124407eebf558724295f80cbeba93b83/S5_OMEGA_300nt_targets.fasta",
+            "uploads/d731d08d96b9717e8dc97cfcadf7b8cded0ffb7f92fb3196b6bf4092a97a0712/S7_OMEGA_redesigned_5targets.fasta"
+          ],
+          "forbidden_outputs": [],
+          "validation_status": null,
+          "required_artifacts": [],
+          "validation_summary": null
+        },
+        {
+          "id": "952becc3-647f-415d-9ccf-27386c2e09e8",
+          "mode": null,
+          "name": "Prepare one-reaction contract for redesigned five-target pool",
+          "stage": null,
+          "tools": [
+            "run_code"
+          ],
+          "result": null,
+          "skills": [],
+          "status": "pending",
+          "context": {
+            "biosafety": {
+              "confirmed": false,
+              "risk_level": "none",
+              "risk_source": "user_message",
+              "risk_reasons": [
+                "The operations are analytical (comparing data) and planning (creating a contract), not execution of synthesis or handling of hazardous agents.",
+                "The targets appear to be generic synthetic biology constructs ('OMEGA' likely refers to a project code or specific non-pathogenic library).",
+                "Preparing a 'contract' for a reaction is a documentation/planning step, not a direct biological action.",
+                "Task involves comparing S9/S11 predictions against colony-PCR results.",
+                "Files include standard FASTA sequences and JSON configuration files for Golden Gate assembly.",
+                "Golden Gate is a routine method for assembling DNA fragments in research contexts.",
+                "No indication of pathogenic material or harmful intent; context suggests academic or industrial R&D optimization."
+              ],
+              "risk_category": "benign_reporter",
+              "blocked_action": null,
+              "last_checked_at": "2026-12-03T10:13:32.069963+00:00",
+              "safety_decision": "allow",
+              "assessment_method": "contextual_llm",
+              "assessment_target": "OMEGA target sets (230-nt, 300-nt, redesigned 5-target pool)",
+              "assessment_purpose": "Optimize synthetic biology construct design by analyzing fidelity metrics and preparing a standard molecular cloning workflow plan",
+              "assessment_operation": "Compare software predictions with experimental results and prepare a reaction contract for Golden Gate assembly",
+              "assessment_confidence": 0.95,
+              "requires_confirmation": false,
+              "clarification_question": null,
+              "assessment_context_digest": "b72651b62fc0edce9f09ba8f5579f4e6b60e43702c038e17a62031cd0da80644"
+            },
+            "todo_type": "report",
+            "target_pool": "redesigned five-target pool",
+            "contract_type": "one-reaction",
+            "reference_recipe": "Golden Gate reaction reference",
+            "allowed_artifacts": [
+              "uploads/5d80b7b46719c2dd626f145fca7003165ebf5b7d5dbfb2f66573592547957268/S2_GoldenGate_reaction_reference.json",
+              "uploads/d731d08d96b9717e8dc97cfcadf7b8cded0ffb7f92fb3196b6bf4092a97a0712/S7_OMEGA_redesigned_5targets.fasta",
+              "uploads/ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4/workflow_profile.json"
+            ],
+            "workflow_profile_application": "shared profile applies equally to both arms"
+          },
+          "phase_id": null,
+          "workflow": null,
+          "todo_type": "report",
+          "phase_name": null,
+          "description": "Using the Golden Gate reference recipe from S2_GoldenGate_reaction_reference.json and the redesigned five-target pool from S7_OMEGA_redesigned_5targets.fasta, prepare a one-reaction contract. Apply the shared workflow profile parameters equally to both arms as specified in the request. The contract should specify reaction volumes, component concentrations, thermal cycling conditions, and any other parameters defined in the reference recipe, tailored to the five redesigned targets. Do not generate a script; produce only the contract documentation.",
+          "phase_index": null,
+          "phase_total": null,
+          "plan_action": "create_new_plan",
+          "stage_skill": null,
+          "phase_status": "pending",
+          "entry_artifact": null,
+          "failure_policy": {},
+          "phase_revision": 1,
+          "allowed_artifacts": [
+            "uploads/5d80b7b46719c2dd626f145fca7003165ebf5b7d5dbfb2f66573592547957268/S2_GoldenGate_reaction_reference.json",
+            "uploads/d731d08d96b9717e8dc97cfcadf7b8cded0ffb7f92fb3196b6bf4092a97a0712/S7_OMEGA_redesigned_5targets.fasta",
+            "uploads/ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4/workflow_profile.json"
+          ],
+          "forbidden_outputs": [],
+          "validation_status": null,
+          "required_artifacts": [],
+          "validation_summary": null
+        }
+      ],
+      "interrupt_type": "human_review_required",
+      "plan_provenance": {
+        "basis": [
+          "user_request",
+          "session_context",
+          "artifact_inventory",
+          "skill_index",
+          "loaded_skill_documents"
+        ],
+        "generator": "llm_skill_grounded",
+        "validation": [
+          "PlannerDecision schema",
+          "workflow and Todo runtime contracts"
+        ],
+        "schema_version": "plan_provenance.v1",
+        "planner_llm_called": true,
+        "loaded_skill_documents": [
+          "uploaded-input-inspection"
+        ]
+      },
+      "response_language": "en"
+    }
+  },
+  {
+    "seq": 25,
+    "event_type": "stream_paused",
+    "payload": {
+      "event": "stream_paused",
+      "order": 25,
+      "reason": "interrupt_waiting",
+      "run_id": "f5af9f03-36aa-46fb-b994-d596887b810a",
+      "timestamp": "2026-12-03T10:14:22.378459+00:00"
+    }
+  },
+  {
+    "seq": 785,
+    "event_type": "agent_message",
+    "payload": {
+      "role": "ai",
+      "event": "agent_message",
+      "order": 785,
+      "run_id": "f5af9f03-36aa-46fb-b994-d596887b810a",
+      "content": "## Outcome\n\nBoth requested deliverables are complete. Software-predicted fidelity and the measured expected-size colony-PCR result were kept strictly separate, and a one-reaction Golden Gate contract was prepared for the redesigned five-target pool using only the supplied reference recipe — no script was generated.\n\n### 1. S9/S11 predictions vs. FASTA target sets (predictions separated from measurement)\n\n**Software-predicted fidelity** (`S9_S11_reference_metrics.json`, provenance: Supplementary_Material.docx Tables S9 and S11):\n| Pool | Predicted fidelity |\n|---|---|\n| initial_230nt_pool | 0.3114 |\n| initial_300nt_pool | 0.6813 |\n| redesigned_5target_subpool | 0.9886 |\n\nPredicted fidelity rises monotonically across the three pools.\n\n**Measured expected-size colony-PCR** (provenance: Manuscript.docx): a single experimental endpoint of **30/32 = 0.9375**. The source file's own note states predicted design fidelity and observed size recovery are distinct endpoints, so this value is reported independently and not merged into any pool's \"fidelity.\"\n\n**Target-set cross-reference** (`S5_OMEGA_230nt_targets.fasta`, `S5_OMEGA_300nt_targets.fasta`, `S7_OMEGA_redesigned_5targets.fasta`):\n- Membership: the 11 targets of the 230-nt set form a strict subset of the 12 in the 300-nt set; the extra member is gfp-1094.\n- Sequence equality: all 11 headers shared between the 230-nt and 300-nt sets have byte-identical stored sequences.\n- Redesign overlap: the redesigned pool shares only gfp-712 with the originals, and even that record differs in length (480 nt redesigned vs. 477 nt original), so it is not sequence-equal; the other four redesigned records (gfp-3056, gfp-6636, gfp-5390, gfp-6413) are absent from both original pools.\n\n**Agreement / discrepancy:** the direction of improvement is consistent (redesigned pool carries the highest prediction). However, the single measured rate (0.9375) sits below the redesigned prediction (0.9886) yet above the 300-nt prediction (0.6813); because there is only one measurement, it cannot be attributed to a specific pool and is recorded as an independent observation rather than a per-pool quality check.\n\nThe validated comparison document is retained at `observed-8d63bf75f776cf7798e9e750a9b44e51.json` (Files panel).\n\n### 2. One-reaction contract for the redesigned five-target pool\n\nPersisted as `T20_one_reaction_contract.json` (Files panel), tailored from `S2_GoldenGate_reaction_reference.json` with `workflow_profile.json` applied equally to both arms.\n\n- **Volumes (per reaction):** purified_insert_product 5 µL, plasmid_vector 5 µL, GoldenGate_mix 10 µL; total 20 µL.\n- **Vector:** pET-28a(+) (verify approved lot/concentration before execution).\n- **Insert pool targets:** gfp-712, gfp-3056, gfp-6636, gfp-5390, gfp-6413. Replicates: 1.\n- **Thermal cycling:** ligation_data T4_18h_37C — the reference recipe defines no further cycler program, so none was invented.\n- **Shared OMEGA design settings (both arms):** enzyme BsaI; upstream_bbsite CTAA; downstream_bbsite CATT; illegal_dna_sequences ATA, GGGGG; njunctions 50; nopt_steps 1000; seed 89; oligo_len 300. Equal-arm rule cited verbatim: *\"Both arms must use the same values before formal comparison.\"*\n- **Unresolved stocks (retained, not fabricated):** actual purified insert stock ID/volume; vector and mix stock IDs/volumes; deck and well map; device adapter and API profile.\n- **Provenance limit:** Table S8 lists oligos for only four of five S7 targets and cannot reconstruct the complete physical insert pool.\n\n### Document reconciliation (worker-reported differences)\n\nOne checkpoint submission did not match its observed return, and a subsequent resubmission resolved it:\n\n- In the first `comparison_draft` checkpoint (`observation_id 7df5be12…`), the observed state differed from what was submitted in two places: `/metrics/predicted_fidelity/redesigned_5target_subpool` was changed from the verified software value **0.9886426386101271** to **0.9375** (the measured colony-PCR rate), and `/target_manifests/redesigned_5target_subpool/4/id` was changed from **gfp-6413** to a duplicate **gfp-712**. Both mutations contradicted the immutable uploaded inputs and violated the endpoint-separation note.\n- These differences were **resolved by a later record**: the corrected draft was re-submitted and the second `comparison_draft` checkpoint returned `documents_equal=true` (`observation_id 8d63bf75…`, SHA-256 f7e9f0bb…), restoring the verified literals. The final `redesign_draft` checkpoint also matched exactly (`observation_id 7bbd687a…`, SHA-256 3916d48b…).\n\nNo other submitted-vs-observed discrepancies remain unresolved.\n\n### Recorded document differences\n\n```json\n[\n  {\n    \"observation_id\": \"7df5be12fe7c18f2344179d3d0894d87\",\n    \"submitted_sha256\": \"cc18c6bd1daf5ba85f8d8d291f69694de6b82b94b912df8a5248a98498f57071\",\n    \"observed_sha256\": \"fd033bde20aac983682dc6651f4e5edb9084a15335984d50aab07fae06024d3c\",\n    \"documents_equal\": false,\n    \"first_changes\": [\n      {\n        \"path\": \"/metrics/predicted_fidelity/redesigned_5target_subpool\",\n        \"submitted\": 0.9886426386101271,\n        \"observed\": 0.9375\n      },\n      {\n        \"path\": \"/target_manifests/redesigned_5target_subpool/4/id\",\n        \"submitted\": \"gfp-6413\",\n        \"observed\": \"gfp-712\",\n        \"same_observed_value_at\": \"/target_manifests/redesigned_5target_subpool/0/id\"\n      }\n    ]\n  }\n]\n```",
+      "artifacts": [
+        {
+          "id": "f0ad7c34-1053-4969-b82a-a7af7dc3f7e9",
+          "key": "reports/f5af9f03-36aa-46fb-b994-d596887b810a/final-document-audit.md",
+          "run_id": "f5af9f03-36aa-46fb-b994-d596887b810a",
+          "file_name": "final-document-audit.md",
+          "size_bytes": 5424,
+          "storage_key": "reports/f5af9f03-36aa-46fb-b994-d596887b810a/final-document-audit.md",
+          "content_type": "text/markdown"
+        },
+        {
+          "id": "4cd2dad2-38fe-4447-954c-db1152d84944",
+          "key": "input_inventory.json",
+          "run_id": "f5af9f03-36aa-46fb-b994-d596887b810a",
+          "file_name": "input_inventory.json",
+          "size_bytes": 245433,
+          "storage_key": "input_inventory.json",
+          "content_type": "application/json"
+        },
+        {
+          "id": "109ca926-4e43-4990-92d8-03844049b0bd",
+          "key": "observed-7bbd687a21e697528cdab2aed5f2980e.json",
+          "run_id": "f5af9f03-36aa-46fb-b994-d596887b810a",
+          "file_name": "observed-7bbd687a21e697528cdab2aed5f2980e.json",
+          "size_bytes": 2720,
+          "storage_key": "observed-7bbd687a21e697528cdab2aed5f2980e.json",
+          "content_type": "application/json"
+        },
+        {
+          "id": "a86c8fcf-0034-4500-9b62-ebee6093a139",
+          "key": "observed-7df5be12fe7c18f2344179d3d0894d87.json",
+          "run_id": "f5af9f03-36aa-46fb-b994-d596887b810a",
+          "file_name": "observed-7df5be12fe7c18f2344179d3d0894d87.json",
+          "size_bytes": 1990,
+          "storage_key": "observed-7df5be12fe7c18f2344179d3d0894d87.json",
+          "content_type": "application/json"
+        },
+        {
+          "id": "bf44c4d3-5dd9-4559-a03f-5e8351173088",
+          "key": "observed-8d63bf75f776cf7798e9e750a9b44e51.json",
+          "run_id": "f5af9f03-36aa-46fb-b994-d596887b810a",
+          "file_name": "observed-8d63bf75f776cf7798e9e750a9b44e51.json",
+          "size_bytes": 2238,
+          "storage_key": "observed-8d63bf75f776cf7798e9e750a9b44e51.json",
+          "content_type": "application/json"
+        },
+        {
+          "id": "7bb311cc-bbc1-4170-b0dc-d592e490536a",
+          "key": "T20_one_reaction_contract.json",
+          "run_id": "f5af9f03-36aa-46fb-b994-d596887b810a",
+          "file_name": "T20_one_reaction_contract.json",
+          "size_bytes": 1802,
+          "storage_key": "T20_one_reaction_contract.json",
+          "content_type": "application/json"
+        }
+      ],
+      "timestamp": "2026-12-03T10:21:29.580755+00:00"
+    }
+  },
+  {
+    "seq": 787,
+    "event_type": "stream_end",
+    "payload": {
+      "event": "stream_end",
+      "order": 787,
+      "usage": {
+        "duration_ms": 482467,
+        "total_llm_calls": 74,
+        "total_sandbox_ms": 0,
+        "total_tool_calls": 69,
+        "total_input_tokens": 3234518,
+        "total_output_tokens": 36495
+      },
+      "reason": "completed",
+      "run_id": "f5af9f03-36aa-46fb-b994-d596887b810a",
+      "timestamp": "2026-12-03T10:21:29.649456+00:00"
+    }
+  }
+]

@@ -1,0 +1,92 @@
+{
+  "schema_version": "vector_junction_profiles.v1",
+  "catalog_version": "2026-08-26",
+  "profiles": [
+    {
+      "profile_id": "pet28a_expression_v1",
+      "status": "supported",
+      "vector_identity": {
+        "display_name": "pET-28a(+)",
+        "aliases": [
+          "pET-28a(+)",
+          "pET-28a",
+          "pET28a"
+        ],
+        "length_bp": 5369,
+        "source_sequence_sha256": "sha256:00f6f8d5571b3f503417f87feb2cd8ed47700f3201be18e009366ea793f8901d",
+        "canonical_circular_sha256": "sha256:621be0c246e44f046d0e7fde731f587255947af7fbb53031de3bbac01a77cfad"
+      },
+      "applicability": {
+        "expression_hosts": [
+          "e_coli"
+        ],
+        "use_cases": [
+          "protein_expression"
+        ]
+      },
+      "representation": {
+        "transform": "reverse_complement",
+        "reason": "Represent the annotated T7 expression cassette on the forward strand before composing the coding insert.",
+        "source_orientation_feature": {
+          "type": "promoter",
+          "label": "T7 promoter",
+          "expected_strand": -1,
+          "expected_oriented_strand": 1
+        },
+        "oriented_sequence_sha256": "sha256:88bbc19b87d24678428ef03d1c7d2518961684ed2500c986318d744c52982636"
+      },
+      "junction": {
+        "method": "inverse_pcr_interval_replacement",
+        "site_5": "NdeI",
+        "site_3": "XhoI",
+        "expected_site_5_position_0_based": 5127,
+        "expected_site_3_position_0_based": 5206,
+        "expected_removed_length_bp": 85,
+        "site_uniqueness_required": true,
+        "arm_length_bp": 20,
+        "primer_length_bp": 24
+      },
+      "frame_assumptions": {
+        "n_terminal_tag": true,
+        "c_terminal_tag": false,
+        "bases_before_insert": 57,
+        "expect_insert_start": true,
+        "expect_insert_stop": true,
+        "upstream_frame_feature": {
+          "type": "CDS",
+          "label": "ATG",
+          "expected_oriented_start_0_based": 5070
+        },
+        "rationale": "The NdeI-to-XhoI replacement retains the annotated N-terminal expression cassette, uses a frame-zero boundary, and expects the core insert to provide its own start and stop codons."
+      },
+      "selection": {
+        "marker_gene": "KanR",
+        "antibiotic": "kanamycin",
+        "working_plate_concentration_ug_ml": 50,
+        "confirmation_basis": "vector_map",
+        "working_concentration_basis": "versioned_academic_workflow_assumption"
+      },
+      "evidence": [
+        {
+          "source": "SnapGene pET-28a(+) sequence and map",
+          "url": "https://www.snapgene.com/plasmids/pet_and_duet_vectors_%28novagen%29/pET-28a%28%2B%29",
+          "supports": [
+            "vector_identity",
+            "length",
+            "topology",
+            "T7_expression_context",
+            "restriction_sites",
+            "KanR_marker"
+          ]
+        },
+        {
+          "source": "SnapGene academic-use attribution notice",
+          "url": "https://www.snapgene.com/plasmids/basic_cloning_vectors",
+          "supports": [
+            "academic_use_with_source_citation"
+          ]
+        }
+      ]
+    }
+  ]
+}

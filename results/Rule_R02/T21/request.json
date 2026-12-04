@@ -1,0 +1,11 @@
+{
+  "task_id": "T21",
+  "request_schema": "dmap-rule-request-1",
+  "goal": "redesign_gap",
+  "method": "OMEGA",
+  "inputs": {
+    "original": "fixtures/S5_OMEGA_230nt_targets.fasta",
+    "redesigned": "fixtures/S7_OMEGA_redesigned_5targets.fasta",
+    "metrics": "fixtures/S9_S11_reference_metrics.json"
+  }
+}

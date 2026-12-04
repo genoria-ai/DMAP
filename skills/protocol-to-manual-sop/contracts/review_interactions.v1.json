@@ -1,0 +1,47 @@
+{
+  "schema_version": "skill_interaction_contract.v1",
+  "contract_id": "protocol-to-manual-sop.review-interactions.v1",
+  "owner_skill": "protocol-to-manual-sop",
+  "interactions": {
+    "manual_sop_complete": {
+      "kind": "review",
+      "review_type": "sop_review",
+      "summary": "The frozen manual SOP bundle is ready for independent review",
+      "reasoning": "Review the exact Stage 1 bundle, protocol parameter binding, executable correction branch, open laboratory confirmations, and deterministic validation evidence. Approval applies only to this immutable bundle revision.",
+      "required_field_policy": "none",
+      "required_fields": [],
+      "actions": [
+        {
+          "id": "approved",
+          "label": "Approve this manual SOP bundle and continue",
+          "variant": "primary",
+          "resume_kind": "decision",
+          "effect": "approve"
+        },
+        {
+          "id": "adjust",
+          "label": "Request a revised manual SOP",
+          "variant": "secondary",
+          "resume_kind": "typed_params",
+          "input_kind": "manual_sop_revision",
+          "effect": "revise",
+          "params": [
+            {
+              "name": "revision_request",
+              "label": "Required manual-SOP change",
+              "type": "textarea",
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "cancel",
+          "label": "Cancel this workflow",
+          "variant": "danger",
+          "resume_kind": "decision",
+          "effect": "cancel"
+        }
+      ]
+    }
+  }
+}

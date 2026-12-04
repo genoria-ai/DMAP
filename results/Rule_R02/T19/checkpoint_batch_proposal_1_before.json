@@ -1,0 +1,103 @@
+{
+  "stage": "batch_proposal",
+  "occurrence": 1,
+  "state": {
+    "batches": [
+      {
+        "batch_id": "batch_01",
+        "samples": [
+          {
+            "sample_id": "EGFP_001",
+            "target_id": "EGFP",
+            "destination": "A1"
+          },
+          {
+            "sample_id": "EGFP_002",
+            "target_id": "EGFP",
+            "destination": "B1"
+          },
+          {
+            "sample_id": "EGFP_003",
+            "target_id": "EGFP",
+            "destination": "C1"
+          },
+          {
+            "sample_id": "EGFP_004",
+            "target_id": "EGFP",
+            "destination": "D1"
+          },
+          {
+            "sample_id": "EGFP_005",
+            "target_id": "EGFP",
+            "destination": "E1"
+          },
+          {
+            "sample_id": "EGFP_006",
+            "target_id": "EGFP",
+            "destination": "F1"
+          },
+          {
+            "sample_id": "EGFP_007",
+            "target_id": "EGFP",
+            "destination": "G1"
+          },
+          {
+            "sample_id": "EGFP_008",
+            "target_id": "EGFP",
+            "destination": "H1"
+          },
+          {
+            "sample_id": "EGFP_009",
+            "target_id": "EGFP",
+            "destination": "A2"
+          },
+          {
+            "sample_id": "YFP_001",
+            "target_id": "YFP",
+            "destination": "B2"
+          },
+          {
+            "sample_id": "YFP_002",
+            "target_id": "YFP",
+            "destination": "C2"
+          },
+          {
+            "sample_id": "YFP_003",
+            "target_id": "YFP",
+            "destination": "D2"
+          },
+          {
+            "sample_id": "YFP_004",
+            "target_id": "YFP",
+            "destination": "E2"
+          },
+          {
+            "sample_id": "YFP_005",
+            "target_id": "YFP",
+            "destination": "F2"
+          },
+          {
+            "sample_id": "YFP_006",
+            "target_id": "YFP",
+            "destination": "G2"
+          },
+          {
+            "sample_id": "YFP_007",
+            "target_id": "YFP",
+            "destination": "H2"
+          }
+        ]
+      },
+      {
+        "batch_id": "batch_02",
+        "samples": [
+          {
+            "sample_id": "YFP_008",
+            "target_id": "YFP",
+            "destination": "A1"
+          }
+        ]
+      }
+    ]
+  }
+}

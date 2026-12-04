@@ -1,0 +1,86 @@
+{
+  "schema_version": "sequence_candidates.v1",
+  "requested_target": "EGFP",
+  "requested_variant": "EGFP",
+  "provider_statuses": [
+    {
+      "provider": "User Upload",
+      "status": "success",
+      "bridge_status": null,
+      "availability": "available",
+      "evidence_count": 1,
+      "error_type": null,
+      "retryable": null,
+      "artifact": "input_inventory.json",
+      "artifact_sha256": "sha256:81ca34e8e75165bdd9cc371b41195155e8acb274934cad12eeb32e8722442834"
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "upload:target_6cadc77173cc4a4880a45bdb205af929",
+      "resolver_candidate_id": "upload:target_6cadc77173cc4a4880a45bdb205af929",
+      "source_database": "User Upload",
+      "source_accession": "upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-551b9c59d75eeeda",
+      "source_sequence_type": "user_provided",
+      "record_role": "user_provided",
+      "resolved_sequence_type": "user_provided_sequence",
+      "sequence_kind": "dna",
+      "evidence_role": "sequence_bearing",
+      "title": "EGFP",
+      "organism": null,
+      "sequence_length": 708,
+      "sequence_sha256": "5652e84ea9c532f25e5db49d7e6080cf4eb3787d5a89989405b745a8b420ae6e",
+      "feature_id": null,
+      "feature_location": null,
+      "feature_strand": null,
+      "gene": null,
+      "product": null,
+      "protein_id": null,
+      "codon_start": null,
+      "transl_table": null,
+      "partial": null,
+      "planned_mutations": [],
+      "authoritative_nucleotide_crossrefs": [],
+      "has_sequence": true,
+      "match_score": null,
+      "match_evidence": [],
+      "score": 165,
+      "eligible": true,
+      "disqualification_reason": null,
+      "translation_gate_evidence": null,
+      "identity_linkage": null,
+      "source_key": "uploads/adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb/S4_PCA_5targets.fasta",
+      "source_record_id": "file_fact_5bf0180df712acb551f1.record.3.field.1",
+      "source_file_sha256": "sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb",
+      "source_size_bytes": 5727,
+      "input_inventory_id": "input_inventory_cd479a116150404c83fe453a02bc9081",
+      "input_inventory_sha256": "sha256:81ca34e8e75165bdd9cc371b41195155e8acb274934cad12eeb32e8722442834",
+      "semantic_contract_ref": {
+        "path": "skills/uploaded-input-inspection/contracts/semantic-classification.v1.json",
+        "sha256": "sha256:d76adad4f680483e1e2c571d72bc207082c904b975dbb1db822d45c3eacf6671"
+      },
+      "semantic_assignments_sha256": "sha256:10d755a9d425add161a91f45e6338104f9a33c67d86e6297ece91beecbb31625",
+      "semantic_assignment_id": "egfp_target_sequence",
+      "verified_uploaded_input": true,
+      "requested_target": null
+    }
+  ],
+  "input_inventory": {
+    "schema_version": "uploaded_input_identity_source.v1",
+    "path": "input_inventory.json",
+    "sha256": "sha256:81ca34e8e75165bdd9cc371b41195155e8acb274934cad12eeb32e8722442834",
+    "inventory_id": "input_inventory_cd479a116150404c83fe453a02bc9081",
+    "semantic_contract_ref": {
+      "path": "skills/uploaded-input-inspection/contracts/semantic-classification.v1.json",
+      "sha256": "sha256:d76adad4f680483e1e2c571d72bc207082c904b975dbb1db822d45c3eacf6671"
+    },
+    "semantic_assignments_sha256": "sha256:10d755a9d425add161a91f45e6338104f9a33c67d86e6297ece91beecbb31625",
+    "sources": [
+      {
+        "source_key": "uploads/adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb/S4_PCA_5targets.fasta",
+        "source_file_sha256": "sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb",
+        "source_size_bytes": 5727
+      }
+    ]
+  }
+}

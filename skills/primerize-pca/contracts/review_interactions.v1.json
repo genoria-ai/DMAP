@@ -1,0 +1,90 @@
+{
+  "schema_version": "skill_interaction_contract.v1",
+  "contract_id": "primerize-pca.review-interactions.v1",
+  "owner_skill": "primerize-pca",
+  "interactions": {
+    "design_complete": {
+      "kind": "review",
+      "review_type": "assembly_review",
+      "summary": "The validated PCA oligo design is ready for review",
+      "reasoning": "Review the exact reconstructed target, primer set, overlap and melting-temperature evidence, complexity findings, and provenance bindings. Approval applies only to this validated design revision.",
+      "required_field_policy": "none",
+      "required_fields": [],
+      "actions": [
+        {
+          "id": "approved",
+          "label": "Approve this PCA design and continue",
+          "variant": "primary",
+          "resume_kind": "decision",
+          "effect": "approve"
+        },
+        {
+          "id": "adjust",
+          "label": "Revise the PCA design settings",
+          "variant": "secondary",
+          "resume_kind": "typed_params",
+          "input_kind": "pca_design_revision",
+          "effect": "revise",
+          "params": [
+            {
+              "name": "revision_request",
+              "label": "Required design change",
+              "type": "textarea",
+              "required": true
+            },
+            {
+              "name": "min_tm",
+              "label": "Minimum overlap melting temperature (degrees Celsius)",
+              "type": "number",
+              "required": false,
+              "min": 45,
+              "max": 75,
+              "step": 0.1
+            },
+            {
+              "name": "max_length",
+              "label": "Maximum annealing length (nucleotides)",
+              "type": "number",
+              "required": false,
+              "coerce": "integer",
+              "min": 40,
+              "max": 80,
+              "step": 1
+            }
+          ]
+        },
+        {
+          "id": "cancel",
+          "label": "Cancel this assembly design",
+          "variant": "danger",
+          "resume_kind": "decision",
+          "effect": "cancel"
+        }
+      ]
+    },
+    "strategy_selection": {
+      "kind": "review",
+      "review_type": "assembly_strategy_review",
+      "summary": "The evidence-backed PCA split strategies are ready for selection",
+      "reasoning": "Choose one strategy from the exact hash-bound comparison revision. The selected strategy and its Primerize parameters will be carried into final primer design; approval applies only to this validated strategy artifact set.",
+      "required_field_policy": "none",
+      "required_fields": [],
+      "producer_bound_options": {
+        "schema_version": "skill_producer_bound_review_options.v1",
+        "collection_field": "strategies",
+        "row_id_field": "id",
+        "row_label_field": "name",
+        "option_id_prefix": "select_strategy_",
+        "option_label_prefix": "Use",
+        "selection_kind": "assembly_strategy",
+        "selection_id_field": "strategy_id",
+        "recommendation_field": "recommended_strategy_id",
+        "cardinality": {
+          "min": 2,
+          "max": 5
+        }
+      },
+      "actions": []
+    }
+  }
+}

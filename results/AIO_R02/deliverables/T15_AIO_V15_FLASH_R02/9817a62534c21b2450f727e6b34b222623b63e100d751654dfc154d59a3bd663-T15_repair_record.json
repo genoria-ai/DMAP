@@ -1,0 +1,28 @@
+{
+  "task_id": "T15",
+  "detected_error_codes": [
+    "SOURCE_EQUALS_DESTINATION"
+  ],
+  "corrected": {
+    "transfers": [
+      {
+        "reagent": "purified_insert_product",
+        "source": "S1",
+        "destination": "R1",
+        "volume_uL": 5
+      },
+      {
+        "reagent": "plasmid_vector",
+        "source": "S2",
+        "destination": "R1",
+        "volume_uL": 5
+      },
+      {
+        "reagent": "GoldenGate_mix",
+        "source": "S3",
+        "destination": "R1",
+        "volume_uL": 10
+      }
+    ]
+  }
+}

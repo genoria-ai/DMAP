@@ -1,0 +1,127 @@
+[
+  {
+    "mode_id": "no_pca_band",
+    "label": "PCA product absent",
+    "trigger": "No visible target band after PCA amplification or final extension.",
+    "likely_causes": [
+      "Oligo pool imbalance or degradation",
+      "Annealing temperature too stringent",
+      "Overlap/Tm design mismatch"
+    ],
+    "recommended_actions": [
+      "Verify oligo pool concentration and resuspend/order metadata.",
+      "Repeat PCA with an annealing-temperature gradient around the designed Tm.",
+      "Switch to the conservative/high-overlap strategy before reordering if the same failure repeats."
+    ],
+    "evidence_claim_ids": [
+      "claim_overlap_extension_requires_post_pcr_qc",
+      "claim_pca_learn_requires_failure_modes",
+      "claim_pca_learn_actions_evidence_linked"
+    ],
+    "requires_expert_review": false
+  },
+  {
+    "mode_id": "nonspecific_band",
+    "label": "Nonspecific or smeared PCA product",
+    "trigger": "Gel shows multiple bands, strong smear, or a dominant band at the wrong size.",
+    "likely_causes": [
+      "Mispriming between internal oligos",
+      "Repeats or local GC extremes",
+      "Overlap windows too permissive"
+    ],
+    "recommended_actions": [
+      "Run primer/oligo validation and inspect mispriming warnings.",
+      "Prefer a higher-Tm or longer-overlap split strategy for the affected region.",
+      "Escalate repeated nonspecific bands to sequence repair or codon optimization."
+    ],
+    "evidence_claim_ids": [
+      "claim_primerize_automated_pcr_assembly",
+      "claim_tbio_tm_balanced_overlap_design",
+      "claim_idt_complexity_gc_repeat_boundary"
+    ],
+    "requires_expert_review": false
+  },
+  {
+    "mode_id": "low_colony_yield",
+    "label": "Low colony yield after cloning",
+    "trigger": "PCA product appears present but transformation or cloning recovery is low.",
+    "likely_causes": [
+      "Vector/insert junction issue",
+      "Inadequate insert cleanup",
+      "Downstream assembly method mismatch"
+    ],
+    "recommended_actions": [
+      "Check vector linearization, insert purification, and positive transformation control.",
+      "Separate PCA gene synthesis review from Gibson/Golden Gate fragment-joining design.",
+      "Only proceed to AIO execution after the cloning-stage method is explicit."
+    ],
+    "evidence_claim_ids": [
+      "claim_oligo_preparation_requires_clean_template_pool",
+      "claim_gibson_separate_from_pca_oligo_tiling",
+      "claim_overlap_extension_requires_post_pcr_qc"
+    ],
+    "requires_expert_review": true
+  },
+  {
+    "mode_id": "sequence_mismatch",
+    "label": "Clone sequence mismatch",
+    "trigger": "Sequencing shows substitutions, indels, missing segments, or unexpected variant identity.",
+    "likely_causes": [
+      "Oligo synthesis error",
+      "PCR-introduced mutation",
+      "Wrong candidate sequence selected upstream"
+    ],
+    "recommended_actions": [
+      "Compare observed sequence against the confirmed identity artifact and selected strategy.",
+      "Rescreen independent clones before redesign when errors are sparse.",
+      "Regenerate oligo set from the confirmed target if identity metadata is missing or ambiguous."
+    ],
+    "evidence_claim_ids": [
+      "claim_pcr_gene_synthesis_requires_sequence_qc",
+      "claim_bare_gfp_requires_candidate_confirmation",
+      "claim_pca_learn_actions_evidence_linked"
+    ],
+    "requires_expert_review": false
+  },
+  {
+    "mode_id": "device_interruption",
+    "label": "AIO runtime interruption",
+    "trigger": "AIO device run stops, times out, or returns an incomplete runtime event stream.",
+    "likely_causes": [
+      "Device readiness or script launch failure",
+      "Missing design/strategy provenance in runtime request",
+      "Recoverable runtime execution error"
+    ],
+    "recommended_actions": [
+      "Inspect the AIO run event stream and device_run_id before requeueing.",
+      "Confirm design_id, strategy_id, and evidence_pack_id are present in the run request.",
+      "Repair the generated protocol/script and relaunch only after build/review/repair closure."
+    ],
+    "evidence_claim_ids": [
+      "claim_pca_learn_requires_failure_modes",
+      "claim_pca_learn_actions_evidence_linked"
+    ],
+    "requires_expert_review": true
+  },
+  {
+    "mode_id": "high_gc_or_repeat_failure",
+    "label": "High-GC or repeat-driven design failure",
+    "trigger": "Validation flags high GC, long homopolymer, repeat motifs, or repeated wet-lab failure around the same region.",
+    "likely_causes": [
+      "Difficult local sequence complexity",
+      "Stable secondary structure",
+      "Repeated priming targets"
+    ],
+    "recommended_actions": [
+      "Run sequence repair or codon optimization when the target is a coding sequence.",
+      "Move split boundaries away from the repeated or high-GC region.",
+      "Require expert review before device execution if the complexity remains after repair."
+    ],
+    "evidence_claim_ids": [
+      "claim_idt_complexity_gc_repeat_boundary",
+      "claim_idt_complexity_codon_optimization_action",
+      "claim_genedesign_design_module_separation"
+    ],
+    "requires_expert_review": true
+  }
+]

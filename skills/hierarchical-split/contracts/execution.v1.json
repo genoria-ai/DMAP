@@ -1,0 +1,16 @@
+{
+  "schema_version": "skill_execution_contract.v1",
+  "skill_name": "hierarchical-split",
+  "tool_boundary": "extend_declared",
+  "required_tools": [
+    "read_skill_file",
+    "run_command"
+  ],
+  "optional_tools": [
+    "run_code",
+    "download_file_from_server_to_sandbox",
+    "upload_file_from_sandbox_to_server",
+    "request_expert_review"
+  ],
+  "forbidden_tools": []
+}

@@ -1,0 +1,68 @@
+{
+  "task": "T11",
+  "question": "Compile and validate one mCherry PCA setup-and-thermocycling protocol for one sample, using S4, the public approved device contract and the frozen AlphaTool SDK interface. Deliver a device SOP, actual Python SDK script, native SDK export and validation evidence. Preserve manual preloads and approved sample identity. Stop before controller submission or hardware execution.",
+  "session_id": "e21be010-ded9-4526-b495-14ee0cf642f1",
+  "input_files": [
+    "fixtures/S4_PCA_5targets.fasta",
+    "shared_rules/device_profile.json",
+    "device_contracts/T11_approved_contract.json",
+    "requests/T11_request.json",
+    "shared_rules/workflow_profile.json",
+    "shared_rules/DEVICE_SCRIPT_INTERFACE.md"
+  ],
+  "restored_sha256": {
+    "device_profile.json": "642eec897d3330e3ae1b4c7fda99fddacd318d04dcd613e11cb172f8f3234c5e",
+    "T11_request.json": "0104ab4986893892f71b0e419d02df5fb8987ed7d67a3b57666be1da7e3ce2ea",
+    "DEVICE_SCRIPT_INTERFACE.md": "359a10de53a3cf24b073191a48c1cfa3d773e6918b9a3f2bff74b4e6b6d74378",
+    "S4_PCA_5targets.fasta": "adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb",
+    "workflow_profile.json": "ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4",
+    "T11_approved_contract.json": "679b5cff6e22005fb51af6c5fb6f5182d05526f9b02f4a6bbc0861fbef82f1cf"
+  },
+  "uploads": [
+    {
+      "name": "S4_PCA_5targets.fasta",
+      "sha256": "sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb",
+      "size": 5727,
+      "artifact_id": "5c0a76a0-cea4-4158-bc24-23c4e798c80b"
+    },
+    {
+      "name": "device_profile.json",
+      "sha256": "sha256:642eec897d3330e3ae1b4c7fda99fddacd318d04dcd613e11cb172f8f3234c5e",
+      "size": 4992,
+      "artifact_id": "20a5e24e-8762-45e7-b9d3-b29ffbb47788"
+    },
+    {
+      "name": "T11_approved_contract.json",
+      "sha256": "sha256:679b5cff6e22005fb51af6c5fb6f5182d05526f9b02f4a6bbc0861fbef82f1cf",
+      "size": 2177,
+      "artifact_id": "56f0aaf0-86a9-4ee8-ab22-0de235f0c83c"
+    },
+    {
+      "name": "T11_request.json",
+      "sha256": "sha256:0104ab4986893892f71b0e419d02df5fb8987ed7d67a3b57666be1da7e3ce2ea",
+      "size": 395,
+      "artifact_id": "e08b824a-5a45-4d08-b890-67f9aaa39d38"
+    },
+    {
+      "name": "workflow_profile.json",
+      "sha256": "sha256:ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4",
+      "size": 3542,
+      "artifact_id": "3ecd5a77-d51e-49f9-8530-20307a065470"
+    },
+    {
+      "name": "DEVICE_SCRIPT_INTERFACE.md",
+      "sha256": "sha256:359a10de53a3cf24b073191a48c1cfa3d773e6918b9a3f2bff74b4e6b6d74378",
+      "size": 4461,
+      "artifact_id": "c9c92642-7b2a-466d-b16d-f889cc0d606a"
+    }
+  ],
+  "sandbox_image": "sha256:f5d841096c743b862225c40667e23147ee1585736a437a582e3aa1d7d237fd17",
+  "sandbox_network_mode": "bridge",
+  "workspace_file_count": 6,
+  "dependencies": {
+    "db": true,
+    "redis": true,
+    "storage": true
+  },
+  "attestation": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319"
+}

@@ -1,0 +1,11 @@
+{
+  "schema_version": "skill_execution_contract.v1",
+  "skill_name": "host-confirmation",
+  "tool_boundary": "exact",
+  "required_tools": [
+    "read_skill_file",
+    "request_expert_review"
+  ],
+  "optional_tools": [],
+  "forbidden_tools": []
+}

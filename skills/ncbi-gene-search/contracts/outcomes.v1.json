@@ -1,0 +1,59 @@
+{
+  "schema_version": "skill_outcome_contract.v1",
+  "skill_name": "ncbi-gene-search",
+  "transitions": [
+    {
+      "id": "source_disabled_recovery",
+      "tool_name": "run_command",
+      "payload_match": {
+        "status": "skipped",
+        "provider": "ncbi",
+        "database": "gene",
+        "error_type": "source_disabled",
+        "retryable": false,
+        "fallback_allowed": true
+      },
+      "envelope": {
+        "require_wrapper": true,
+        "allowed_exit_codes": [0],
+        "require_stderr_empty": true,
+        "require_error_empty": true
+      },
+      "effects": {
+        "failure_disposition": "recover",
+        "dbtl_status": "warn",
+        "dbtl_operation_kind": "control",
+        "defer_review_types": ["sequence_selection"]
+      },
+      "recovery_skills": ["uniprot-search", "ena-nucleotide-search"],
+      "executor_instruction": "The assigned gene-level source is unavailable in this deployment. Read the assigned recovery Skills and continue with independent identity and sequence-bearing evidence sources. Preserve the original target and existing evidence; do not retry the unavailable provider or collapse gene identity and nucleotide provenance into one unsupported claim.",
+      "summary": "The assigned gene source was unavailable; Skill-declared independent-source recovery is required."
+    },
+    {
+      "id": "rate_limit_recovery",
+      "tool_name": "run_command",
+      "payload_match": {
+        "status": "error",
+        "provider": "ncbi",
+        "database": "gene",
+        "error_kind": "rate_limit",
+        "fallback_allowed": true
+      },
+      "envelope": {
+        "require_wrapper": true,
+        "allowed_exit_codes": [1],
+        "require_stderr_empty": true,
+        "require_error_empty": true
+      },
+      "effects": {
+        "failure_disposition": "recover",
+        "dbtl_status": "warn",
+        "dbtl_operation_kind": "control",
+        "defer_review_types": ["sequence_selection"]
+      },
+      "recovery_skills": ["uniprot-search", "ena-nucleotide-search"],
+      "executor_instruction": "The assigned gene provider exhausted its bounded retry budget because of rate limiting. Read the assigned recovery Skills and continue with independent identity and sequence-bearing evidence. Preserve the immutable target and do not repeat the same provider request in this Todo.",
+      "summary": "The assigned gene source exhausted its rate-limit retry budget; Skill-declared recovery is required."
+    }
+  ]
+}

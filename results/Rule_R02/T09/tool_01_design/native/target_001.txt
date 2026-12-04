@@ -1,0 +1,166 @@
+Primerize Result
+
+INPUT
+=====
+ATGGTTAGCAAGGGCGAGGAGGATAACATGGCAATTATCAAAGAATTCATGCGTTTCAAAGTGCATATGGAAGGCTCCGTTAACGGCCACGAATTCGAAATCGAAGGCGAGGGCGAAGGTCGTCCTTACGAAGGTACTCAGACCGCTAAGCTGAAAGTTACGAAAGGCGGCCCGCTGCCATTCGCATGGGATATCCTGTCCCCTCAGTTTATGTATGGCAGCAAAGCGTACGTGAAACACCCGGCTGATATCCCGGACTACCTGAAACTGAGCTTTCCGGAAGGCTTTAAATGGGAGCGTGTCATGAACTTCGAAGATGGTGGCGTTGTTACTGTGACCCAGGACTCCAGCCTGCAGGATGGTGAATTCATCTACAAGGTAAAACTGCGCGGCACTAACTTCCCGTCTGACGGTCCGGTGATGCAGAAAAAGACCATGGGTTGGGAAGCTTCCAGCGAACGTATGTATCCGGAAGATGGCGCACTGAAAGGCGAAATCAAACAGCGCCTGAAACTGAAAGATGGCGGTCACTACGACGCTGAAGTTAAGACCACCTACAAAGCAAAGAAACCTGTACAGCTGCCGGGTGCTTATAACGTAAACATCAAACTGGATATCACCAGCCACAACGAAGACTACACTATCGTCGAACAGTACGAACGTGCAGAAGGTCGTCACTCCACTGGTGGCATGGATGAGCTGTATAAA
+#
+MIN_TM: 60.0
+NUM_PRIMERS: auto (unspecified)
+MAX_LENGTH: 60
+MIN_LENGTH: 15
+
+
+OUTPUT
+======
+1234544554545456767544556555545564343455566674567865645456456545554565556678454456789945454455678565674456666767556765677899454445676676454455
+ATGGTTAGCAAGGGCGAGGAGGATAACATGGCAATTATCAAAGAATTCATGCGTTTCAAAGTGCATATGGAAGGCTCCGTTAACGGCCACGAATTCGAAATCGAAGGCGAGGGCGAAGGTCGTCCTTACGAAGGTACTCAGA
+5445545454767655445655555456544343556676548766565454654655455546555687654544998765454544587656576544666767655766579987654544476676654544565565
+
+6556545455556675565567556785554445556785455456666567886654443454567855456755567845676454565545565445678455456788555655645556789998565554567886
+CCGCTAAGCTGAAAGTTACGAAAGGCGGCCCGCTGCCATTCGCATGGGATATCCTGTCCCCTCAGTTTATGTATGGCAGCAAAGCGTACGTGAAACACCCGGCTGATATCCCGGACTACCTGAAACTGAGCTTTCCGGAAGG
+5454555676556557655876555544455876554554666658876665544443548765554765558765476654546555456554487654554887655565565455999887656555548876876545
+
+7845456445564545444445664456567866786767545564554564456454455545656655567856556765567885534564556454456445445545545567565454564554545644565455
+CTTTAAATGGGAGCGTGTCATGAACTTCGAAGATGGTGGCGTTGTTACTGTGACCCAGGACTCCAGCCTGCAGGATGGTGAATTCATCTACAAGGTAAAACTGCGCGGCACTAACTTCCCGTCTGACGGTCCGGTGATGCAG
+4654456545454444466544658766876767655456545546544654544555465665558765655766558876555436545654544654454455455457656554546545545465446554576554
+
+6754445567556654434556678996565455676455674545678567889554555678678765674567555545555678999678556789556566554555455564567544567454345645655676
+AAAAAGACCATGGGTTGGGAAGCTTCCAGCGAACGTATGTATCCGGAAGATGGCGCACTGAAAGGCGAAATCAAACAGCGCCTGAAACTGAAAGATGGCGGTCACTACGACGCTGAAGTTAAGACCACCTACAAAGCAAAGA
+4457655665544435699876656554576654576545487658987655545587687766576547655555455599987687655987655656655545554556547655447654544365465576765554
+
+75544555678676565567844554565556555554556756555567856665645445645665456544534445545545565556567545567456789955645644555667545655554565675455
+AACCTGTACAGCTGCCGGGTGCTTATAACGTAAACATCAAACTGGATATCACCAGCCACAACGAAGACTACACTATCGTCGAACAGTACGAACGTGCAGAAGGTCGTCACTCCACTGGTGGCATGGATGAGCTGTATAAA
+45587676656558765445546555655555545765655558765666565454465466554655445434455455456555657655457654998765565465445567655465555546576554554321
+
+ATGGTTAGCAAGGGCGAGGAGGATAACATGGCAATTATCAAAGAATTCATGCGTTTCAAAGTGCATATGGAAGGCTCCGTTAACGGCCACGAATTCGAAATCGAAGGCGAGGGCGAAGGTCGTCCTTACGAAGGTACTCAGA
+                                                                                                                                               
+ATGGTTAGCAAGGGCGAGGAGGATAACATGGCAATTATCAAAGAATTCATGCGTTTCAA-> 1                                                                               
+                               |||||||||||||||||||||||||||| 61.3                                                                              
+                           2 <-GTTAATAGTTTCTTAAGTACGCAAAGTTTCACGTATACCTTCCGAGGCAATTGCCG                                                       
+                                                                        ||||||||||||||| 61.2                                                  
+                                                                        GGCTCCGTTAACGGCCACGAATTCGAAATCGAAGGCGAGGGCGAAGGTCGTCCTTAC-> 3         
+                                                                                                                ||||||||||||||||| 60.5        
+                                                                                                            4 <-CGCTTCCAGCAGGAATGCTTCCATGAGTCT
+                                                                                                                                               
+TACCAATCGTTCCCGCTCCTCCTATTGTACCGTTAATAGTTTCTTAAGTACGCAAAGTTTCACGTATACCTTCCGAGGCAATTGCCGGTGCTTAAGCTTTAGCTTCCGCTCCCGCTTCCAGCAGGAATGCTTCCATGAGTCT
+
+
+CCGCTAAGCTGAAAGTTACGAAAGGCGGCCCGCTGCCATTCGCATGGGATATCCTGTCCCCTCAGTTTATGTATGGCAGCAAAGCGTACGTGAAACACCCGGCTGATATCCCGGACTACCTGAAACTGAGCTTTCCGGAAGG
+                                                                                                                                               
+GGCGATTCGACTTTCAATGCTTTCCGCCGG                                                                                                                
+               ||||||||||||||| 60.0                                                                                                           
+               TTACGAAAGGCGGCCCGCTGCCATTCGCATGGGATATCCTGTCCCC-> 5                                                                             
+                                    ||||||||||||||||||||||||| 69.6                                                                            
+                                6 <-GTAAGCGTACCCTATAGGACAGGGGAGTCAAATACATACCGTCGTTTCGCATGCACT                                                 
+                                                                            ||||||||||||||||| 60.7                                            
+                                                                            CAGCAAAGCGTACGTGAAACACCCGGCTGATATCCCGGACTACCTGAAACTGAGCTTTCC-> 7  
+                                                                                                                   ||||||||||||||||||||| 60.5 
+                                                                                                               8 <-GATGGACTTTGACTCGAAAGGCCTTCC
+                                                                                                                                               
+GGCGATTCGACTTTCAATGCTTTCCGCCGGGCGACGGTAAGCGTACCCTATAGGACAGGGGAGTCAAATACATACCGTCGTTTCGCATGCACTTTGTGGGCCGACTATAGGGCCTGATGGACTTTGACTCGAAAGGCCTTCC
+
+
+CTTTAAATGGGAGCGTGTCATGAACTTCGAAGATGGTGGCGTTGTTACTGTGACCCAGGACTCCAGCCTGCAGGATGGTGAATTCATCTACAAGGTAAAACTGCGCGGCACTAACTTCCCGTCTGACGGTCCGGTGATGCAG
+                                                                                                                                               
+GAAATTTACCCTCGCACAGTACTTGAA                                                                                                                   
+         |||||||||||||||||| 60.1                                                                                                              
+         GGAGCGTGTCATGAACTTCGAAGATGGTGGCGTTGTTACTGTGACCCAGGACTCCAGCCT-> 9                                                                     
+                                                      ||||||||||||||| 60.1                                                                    
+                                                 10 <-GGTCCTGAGGTCGGACGTCCTACCACTTAAGTAGATGTTCCATTTTGACGCGCCGTGATT                            
+                                                                                                    |||||||||||||| 60.1                       
+                                                                                                    CTGCGCGGCACTAACTTCCCGTCTGACGGTCCGGTGATGCAG
+                                                                                                                                            ||
+                                                                                                                                       12 <-TC
+                                                                                                                                               
+GAAATTTACCCTCGCACAGTACTTGAAGCTTCTACCACCGCAACAATGACACTGGGTCCTGAGGTCGGACGTCCTACCACTTAAGTAGATGTTCCATTTTGACGCGCCGTGATTGAAGGGCAGACTGCCAGGCCACTACGTC
+
+
+AAAAAGACCATGGGTTGGGAAGCTTCCAGCGAACGTATGTATCCGGAAGATGGCGCACTGAAAGGCGAAATCAAACAGCGCCTGAAACTGAAAGATGGCGGTCACTACGACGCTGAAGTTAAGACCACCTACAAAGCAAAGA
+                                                                                                                                               
+AAAAAGACCATGGGTTGG-> 11                                                                                                                       
+|||||||||||||||||| 60.3                                                                                                                       
+TTTTTCTGGTACCCAACCCTTCGAAGGTCGCTTGCATACATAGGCCTTCTACCGCG                                                                                      
+                                          |||||||||||||| 61.1                                                                                 
+                                          CCGGAAGATGGCGCACTGAAAGGCGAAATCAAACAGCGCCTGAAACTGAAAGA-> 13                                          
+                                                                            ||||||||||||||||||| 62.3                                          
+                                                                       14 <-TCGCGGACTTTGACTTTCTACCGCCAGTGATGCTGCGACTTCAATTCTGGTGG             
+                                                                                                              ||||||||||||||||||| 60.9        
+                                                                                                              CGCTGAAGTTAAGACCACCTACAAAGCAAAGA
+                                                                                                                                               
+                                                                                                                                         16 <-
+                                                                                                                                               
+TTTTTCTGGTACCCAACCCTTCGAAGGTCGCTTGCATACATAGGCCTTCTACCGCGTGACTTTCCGCTTTAGTTTGTCGCGGACTTTGACTTTCTACCGCCAGTGATGCTGCGACTTCAATTCTGGTGGATGTTTCGTTTCT
+
+
+AACCTGTACAGCTGCCGGGTGCTTATAACGTAAACATCAAACTGGATATCACCAGCCACAACGAAGACTACACTATCGTCGAACAGTACGAACGTGCAGAAGGTCGTCACTCCACTGGTGGCATGGATGAGCTGTATAAA
+                                                                                                                                             
+AACCTGTACAGCTGCCGGGTGCTTAT-> 15                                                                                                             
+|||||||||||||||||||||||||| 72.6                                                                                                             
+TTGGACATGTCGACGGCCCACGAATATTGCATTTGTAGTTTGACCTATAGTGGTCGGTGT                                                                                
+                                          |||||||||||||||||| 60.3                                                                           
+                                          TGGATATCACCAGCCACAACGAAGACTACACTATCGTCGAACAGTACGAACGTGCAGAAG-> 17                                 
+                                                                                |||||||||||||||||||||| 64.3                                 
+                                                                           18 <-CTTGTCATGCTTGCACGTCTTCCAGCAGTGAGGTGACCACCGTACCTACTCGACATATTT
+                                                                                                                                             
+TTGGACATGTCGACGGCCCACGAATATTGCATTTGTAGTTTGACCTATAGTGGTCGGTGTTGCTTCTGATGTGATAGCAGCTTGTCATGCTTGCACGTCTTCCAGCAGTGAGGTGACCACCGTACCTACTCGACATATTT
+
+
+PRIMERS             LENGTH    	SEQUENCE
+target_001-1 F      59        	ATGGTTAGCAAGGGCGAGGAGGATAACATGGCAATTATCAAAGAATTCATGCGTTTCAA
+target_001-2 R      56        	GCCGTTAACGGAGCCTTCCATATGCACTTTGAAACGCATGAATTCTTTGATAATTG
+target_001-3 F      57        	GGCTCCGTTAACGGCCACGAATTCGAAATCGAAGGCGAGGGCGAAGGTCGTCCTTAC
+target_001-4 R      60        	GGCCGCCTTTCGTAACTTTCAGCTTAGCGGTCTGAGTACCTTCGTAAGGACGACCTTCGC
+target_001-5 F      46        	TTACGAAAGGCGGCCCGCTGCCATTCGCATGGGATATCCTGTCCCC
+target_001-6 R      57        	TCACGTACGCTTTGCTGCCATACATAAACTGAGGGGACAGGATATCCCATGCGAATG
+target_001-7 F      60        	CAGCAAAGCGTACGTGAAACACCCGGCTGATATCCCGGACTACCTGAAACTGAGCTTTCC
+target_001-8 R      54        	AAGTTCATGACACGCTCCCATTTAAAGCCTTCCGGAAAGCTCAGTTTCAGGTAG
+target_001-9 F      60        	GGAGCGTGTCATGAACTTCGAAGATGGTGGCGTTGTTACTGTGACCCAGGACTCCAGCCT
+target_001-10 R     60        	TTAGTGCCGCGCAGTTTTACCTTGTAGATGAATTCACCATCCTGCAGGCTGGAGTCCTGG
+target_001-11 F     60        	CTGCGCGGCACTAACTTCCCGTCTGACGGTCCGGTGATGCAGAAAAAGACCATGGGTTGG
+target_001-12 R     58        	GCGCCATCTTCCGGATACATACGTTCGCTGGAAGCTTCCCAACCCATGGTCTTTTTCT
+target_001-13 F     53        	CCGGAAGATGGCGCACTGAAAGGCGAAATCAAACAGCGCCTGAAACTGAAAGA
+target_001-14 R     53        	GGTGGTCTTAACTTCAGCGTCGTAGTGACCGCCATCTTTCAGTTTCAGGCGCT
+target_001-15 F     58        	CGCTGAAGTTAAGACCACCTACAAAGCAAAGAAACCTGTACAGCTGCCGGGTGCTTAT
+target_001-16 R     60        	TGTGGCTGGTGATATCCAGTTTGATGTTTACGTTATAAGCACCCGGCAGCTGTACAGGTT
+target_001-17 F     60        	TGGATATCACCAGCCACAACGAAGACTACACTATCGTCGAACAGTACGAACGTGCAGAAG
+target_001-18 R     60        	TTTATACAGCTCATCCATGCCACCAGTGGAGTGACGACCTTCTGCACGTTCGTACTGTTC
+
+WARNING: Primer 1 F can misprime with 4-residue overlap to position  41, which is covered by primers: 1 F, 2 R
+WARNING: Primer 3 F can misprime with 4-residue overlap to position 161, which is covered by primers: 4 R, 5 F
+WARNING: Primer 4 R can misprime with 5-residue overlap to position 455, which is covered by primers: 12 R
+WARNING: Primer 6 R can misprime with 4-residue overlap to position 293, which is covered by primers: 8 R
+WARNING: Primer 7 F can misprime with 4-residue overlap to position 471, which is covered by primers: 12 R, 13 F
+WARNING: Primer 8 R can misprime with 4-residue overlap to position 636, which is covered by primers: 17 F
+WARNING: Primer 9 F can misprime with 5-residue overlap to position  72, which is covered by primers: 2 R
+WARNING: Primer 10 R can misprime with 4-residue overlap to position 452, which is covered by primers: 12 R
+WARNING: Primer 12 R can misprime with 5-residue overlap to position 566, which is covered by primers: 15 F
+WARNING: Primer 13 F can misprime with 5-residue overlap to position  44, which is covered by primers: 1 F, 2 R
+WARNING: Primer 14 R can misprime with 4-residue overlap to position 454, which is covered by primers: 12 R
+WARNING: Primer 15 F can misprime with 4-residue overlap to position 593, which is covered by primers: 15 F, 16 R
+WARNING: Primer 16 R can misprime with 4-residue overlap to position 442, which is covered by primers: 11 F, 12 R
+WARNING: Primer 17 F can misprime with 4-residue overlap to position 634, which is covered by primers: 17 F
+WARNING: Primer 18 R can misprime with 4-residue overlap to position 457, which is covered by primers: 12 R
+#
+
+------/* IDT USER: for primer ordering, copy and paste to Bulk Input */------
+------/* START */------
+target_001-1F	ATGGTTAGCAAGGGCGAGGAGGATAACATGGCAATTATCAAAGAATTCATGCGTTTCAA		25nm	STD
+target_001-2R	GCCGTTAACGGAGCCTTCCATATGCACTTTGAAACGCATGAATTCTTTGATAATTG		25nm	STD
+target_001-3F	GGCTCCGTTAACGGCCACGAATTCGAAATCGAAGGCGAGGGCGAAGGTCGTCCTTAC		25nm	STD
+target_001-4R	GGCCGCCTTTCGTAACTTTCAGCTTAGCGGTCTGAGTACCTTCGTAAGGACGACCTTCGC		25nm	STD
+target_001-5F	TTACGAAAGGCGGCCCGCTGCCATTCGCATGGGATATCCTGTCCCC		25nm	STD
+target_001-6R	TCACGTACGCTTTGCTGCCATACATAAACTGAGGGGACAGGATATCCCATGCGAATG		25nm	STD
+target_001-7F	CAGCAAAGCGTACGTGAAACACCCGGCTGATATCCCGGACTACCTGAAACTGAGCTTTCC		25nm	STD
+target_001-8R	AAGTTCATGACACGCTCCCATTTAAAGCCTTCCGGAAAGCTCAGTTTCAGGTAG		25nm	STD
+target_001-9F	GGAGCGTGTCATGAACTTCGAAGATGGTGGCGTTGTTACTGTGACCCAGGACTCCAGCCT		25nm	STD
+target_001-10R	TTAGTGCCGCGCAGTTTTACCTTGTAGATGAATTCACCATCCTGCAGGCTGGAGTCCTGG		25nm	STD
+target_001-11F	CTGCGCGGCACTAACTTCCCGTCTGACGGTCCGGTGATGCAGAAAAAGACCATGGGTTGG		25nm	STD
+target_001-12R	GCGCCATCTTCCGGATACATACGTTCGCTGGAAGCTTCCCAACCCATGGTCTTTTTCT		25nm	STD
+target_001-13F	CCGGAAGATGGCGCACTGAAAGGCGAAATCAAACAGCGCCTGAAACTGAAAGA		25nm	STD
+target_001-14R	GGTGGTCTTAACTTCAGCGTCGTAGTGACCGCCATCTTTCAGTTTCAGGCGCT		25nm	STD
+target_001-15F	CGCTGAAGTTAAGACCACCTACAAAGCAAAGAAACCTGTACAGCTGCCGGGTGCTTAT		25nm	STD
+target_001-16R	TGTGGCTGGTGATATCCAGTTTGATGTTTACGTTATAAGCACCCGGCAGCTGTACAGGTT		25nm	STD
+target_001-17F	TGGATATCACCAGCCACAACGAAGACTACACTATCGTCGAACAGTACGAACGTGCAGAAG		25nm	STD
+target_001-18R	TTTATACAGCTCATCCATGCCACCAGTGGAGTGACGACCTTCTGCACGTTCGTACTGTTC		25nm	STD
+------/* END */------
+------/* NOTE: use "Lab Ready" for "Normalization" */------

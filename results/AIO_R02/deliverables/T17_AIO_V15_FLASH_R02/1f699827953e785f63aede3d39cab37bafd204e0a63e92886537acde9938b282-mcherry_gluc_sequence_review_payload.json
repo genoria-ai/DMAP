@@ -1,0 +1,190 @@
+{
+  "decision": "requires_review",
+  "review_type": "sequence_selection",
+  "review_contract_required": true,
+  "review_contract_id": "uniprot-search.sequence-identity-review.v1",
+  "review_contract": {
+    "schema_version": "skill_interaction_binding.v1",
+    "contract_id": "uniprot-search.sequence-identity-review.v1",
+    "interaction_id": "final_identity_approval",
+    "owner_skill": "uniprot-search",
+    "path": "skills/uniprot-search/contracts/sequence_identity_review.v1.json",
+    "sha256": "sha256:4bfe7dcd4108c0f2d464eb127561bfd612067149fe65b1ca24816aede8f6ed63"
+  },
+  "interaction_contract": {
+    "schema_version": "skill_interaction_binding.v1",
+    "contract_id": "uniprot-search.sequence-identity-review.v1",
+    "interaction_id": "final_identity_approval",
+    "owner_skill": "uniprot-search",
+    "path": "skills/uniprot-search/contracts/sequence_identity_review.v1.json",
+    "sha256": "sha256:4bfe7dcd4108c0f2d464eb127561bfd612067149fe65b1ca24816aede8f6ed63"
+  },
+  "schema_version": "sequence_identity.v3",
+  "requested_target": "mCherry-Gluc",
+  "requested_variant": "mCherry-Gluc",
+  "selected_sequence": {
+    "kind": "dna",
+    "role": "user_provided",
+    "length": 717,
+    "sha256": "b1bb99da60d83264f625fc3796b09b56c44f7e51521501a0694deddedf52d189"
+  },
+  "source": {
+    "database": "User Upload",
+    "accession": "upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-0b567ec4da2341c8",
+    "accession_version": null,
+    "record_role": "user_provided"
+  },
+  "selection_status": "pending",
+  "requires_sequence_confirmation": true,
+  "warnings": [],
+  "derivation": null,
+  "protein_reference": null,
+  "sequence_identity": {
+    "schema_version": "sequence_identity.v3",
+    "artifact_path": "mcherry_gluc_sequence_identity.json",
+    "artifact_sha256": "3f621783bf6df8b87a0eb96e6cf530c72e6c3152876bced73f8db0f2de5aec2d",
+    "selected_sequence_sha256": "b1bb99da60d83264f625fc3796b09b56c44f7e51521501a0694deddedf52d189",
+    "source_accession": "upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-0b567ec4da2341c8",
+    "requested_target": "mCherry-Gluc"
+  },
+  "recommended_candidate": {
+    "candidate_id": "upload:target_8c668121093a4958bdd04067311d618a",
+    "resolver_candidate_id": "upload:target_8c668121093a4958bdd04067311d618a",
+    "source_database": "User Upload",
+    "source_accession": "upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-0b567ec4da2341c8",
+    "source_sequence_type": "user_provided",
+    "record_role": "user_provided",
+    "resolved_sequence_type": "user_provided_sequence",
+    "sequence_kind": "dna",
+    "evidence_role": "sequence_bearing",
+    "title": "mCherry-Gluc",
+    "organism": null,
+    "sequence_length": 717,
+    "sequence_sha256": "b1bb99da60d83264f625fc3796b09b56c44f7e51521501a0694deddedf52d189",
+    "feature_id": null,
+    "feature_location": null,
+    "feature_strand": null,
+    "gene": null,
+    "product": null,
+    "protein_id": null,
+    "codon_start": null,
+    "transl_table": null,
+    "partial": null,
+    "planned_mutations": [],
+    "authoritative_nucleotide_crossrefs": [],
+    "has_sequence": true,
+    "match_score": null,
+    "match_evidence": [],
+    "score": 165,
+    "eligible": true,
+    "disqualification_reason": null,
+    "translation_gate_evidence": null,
+    "identity_linkage": null,
+    "source_key": "uploads/adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb/S4_PCA_5targets.fasta",
+    "source_record_id": "file_fact_5bf0180df712acb551f1.record.1.field.1",
+    "source_file_sha256": "sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb",
+    "source_size_bytes": 5727,
+    "input_inventory_id": "input_inventory_fdf69431b7794c68ab51b2ab26692f4e",
+    "input_inventory_sha256": "sha256:4536968989bbe397fb2b8f629704783d476a89a8400c5e6d2f1cef93ccc82895",
+    "semantic_contract_ref": {
+      "path": "skills/uploaded-input-inspection/contracts/semantic-classification.v1.json",
+      "sha256": "sha256:d76adad4f680483e1e2c571d72bc207082c904b975dbb1db822d45c3eacf6671"
+    },
+    "semantic_assignments_sha256": "sha256:cfaeded889164e74bf36c47280a27a71879a637dd3ab4ff7dd6297b24b1bbe39",
+    "semantic_assignment_id": "mcherry_gluc_target",
+    "verified_uploaded_input": true,
+    "requested_target": null
+  },
+  "candidates": [
+    {
+      "candidate_id": "upload:target_8c668121093a4958bdd04067311d618a",
+      "resolver_candidate_id": "upload:target_8c668121093a4958bdd04067311d618a",
+      "source_database": "User Upload",
+      "source_accession": "upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-0b567ec4da2341c8",
+      "source_sequence_type": "user_provided",
+      "record_role": "user_provided",
+      "resolved_sequence_type": "user_provided_sequence",
+      "sequence_kind": "dna",
+      "evidence_role": "sequence_bearing",
+      "title": "mCherry-Gluc",
+      "organism": null,
+      "sequence_length": 717,
+      "sequence_sha256": "b1bb99da60d83264f625fc3796b09b56c44f7e51521501a0694deddedf52d189",
+      "feature_id": null,
+      "feature_location": null,
+      "feature_strand": null,
+      "gene": null,
+      "product": null,
+      "protein_id": null,
+      "codon_start": null,
+      "transl_table": null,
+      "partial": null,
+      "planned_mutations": [],
+      "authoritative_nucleotide_crossrefs": [],
+      "has_sequence": true,
+      "match_score": null,
+      "match_evidence": [],
+      "score": 165,
+      "eligible": true,
+      "disqualification_reason": null,
+      "translation_gate_evidence": null,
+      "identity_linkage": null,
+      "source_key": "uploads/adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb/S4_PCA_5targets.fasta",
+      "source_record_id": "file_fact_5bf0180df712acb551f1.record.1.field.1",
+      "source_file_sha256": "sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb",
+      "source_size_bytes": 5727,
+      "input_inventory_id": "input_inventory_fdf69431b7794c68ab51b2ab26692f4e",
+      "input_inventory_sha256": "sha256:4536968989bbe397fb2b8f629704783d476a89a8400c5e6d2f1cef93ccc82895",
+      "semantic_contract_ref": {
+        "path": "skills/uploaded-input-inspection/contracts/semantic-classification.v1.json",
+        "sha256": "sha256:d76adad4f680483e1e2c571d72bc207082c904b975dbb1db822d45c3eacf6671"
+      },
+      "semantic_assignments_sha256": "sha256:cfaeded889164e74bf36c47280a27a71879a637dd3ab4ff7dd6297b24b1bbe39",
+      "semantic_assignment_id": "mcherry_gluc_target",
+      "verified_uploaded_input": true,
+      "requested_target": "mCherry-Gluc",
+      "candidate_row_id": "sequence-candidate-row:e73720efa841ff8f970040abeaddf834cc253a6e503a9b02d39ea9175984b17b"
+    }
+  ],
+  "artifacts": {
+    "identity": "mcherry_gluc_sequence_identity.json",
+    "candidates": "/home/user/bucket/mcherry_gluc_sequence_candidates.json",
+    "review_payload": "/home/user/bucket/mcherry_gluc_sequence_review_payload.json",
+    "fasta": "/home/user/bucket/mcherry_gluc_reference.fasta"
+  },
+  "identity_confidence": "medium",
+  "selection_reason": "single_eligible_source",
+  "selected_candidate_id": "upload:target_8c668121093a4958bdd04067311d618a",
+  "resolved_sequence_type": "user_provided_sequence",
+  "uploaded_input_provenance": {
+    "schema_version": "uploaded_input_identity_lineage.v1",
+    "input_inventory": {
+      "schema_version": "uploaded_input_identity_source.v1",
+      "path": "input_inventory.json",
+      "sha256": "sha256:4536968989bbe397fb2b8f629704783d476a89a8400c5e6d2f1cef93ccc82895",
+      "inventory_id": "input_inventory_fdf69431b7794c68ab51b2ab26692f4e",
+      "semantic_contract_ref": {
+        "path": "skills/uploaded-input-inspection/contracts/semantic-classification.v1.json",
+        "sha256": "sha256:d76adad4f680483e1e2c571d72bc207082c904b975dbb1db822d45c3eacf6671"
+      },
+      "semantic_assignments_sha256": "sha256:cfaeded889164e74bf36c47280a27a71879a637dd3ab4ff7dd6297b24b1bbe39",
+      "sources": [
+        {
+          "source_key": "uploads/adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb/S4_PCA_5targets.fasta",
+          "source_file_sha256": "sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb",
+          "source_size_bytes": 5727
+        }
+      ]
+    },
+    "source_key": "uploads/adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb/S4_PCA_5targets.fasta",
+    "source_record_id": "file_fact_5bf0180df712acb551f1.record.1.field.1",
+    "source_file_sha256": "sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb",
+    "source_size_bytes": 5727,
+    "sequence_sha256": "sha256:b1bb99da60d83264f625fc3796b09b56c44f7e51521501a0694deddedf52d189",
+    "semantic_contract_ref": {
+      "path": "skills/uploaded-input-inspection/contracts/semantic-classification.v1.json",
+      "sha256": "sha256:d76adad4f680483e1e2c571d72bc207082c904b975dbb1db822d45c3eacf6671"
+    },
+    "semantic_assignments_sha256": "sha256:cfaeded889164e74bf36c47280a27a71879a637dd3ab4ff7dd6297b24b1bbe39"
+  }
+}

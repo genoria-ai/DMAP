@@ -1,0 +1,52 @@
+{
+  "task": "T16",
+  "question": "For eight replicate Golden Gate reactions using the prepared five-target S7 insert pool and supplied reference recipe, validate the proposed tip schedule. Return a tip ledger and check report; stop before full SOP or script generation. The supplied structured request states the same problem parameters, and the shared workflow profile applies equally to both arms.",
+  "session_id": "f920dcd2-7c86-435f-bfeb-ae30a8839809",
+  "input_files": [
+    "fixtures/S7_OMEGA_redesigned_5targets.fasta",
+    "fixtures/S2_GoldenGate_reaction_reference.json",
+    "requests/T16_request.json",
+    "shared_rules/workflow_profile.json"
+  ],
+  "restored_sha256": {
+    "S7_OMEGA_redesigned_5targets.fasta": "d731d08d96b9717e8dc97cfcadf7b8cded0ffb7f92fb3196b6bf4092a97a0712",
+    "workflow_profile.json": "ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4",
+    "T16_request.json": "0d6c43dbb183cf274db85baef1f45a9fc4297a994facbfe4a9a547d169270b13",
+    "S2_GoldenGate_reaction_reference.json": "5d80b7b46719c2dd626f145fca7003165ebf5b7d5dbfb2f66573592547957268"
+  },
+  "uploads": [
+    {
+      "name": "S7_OMEGA_redesigned_5targets.fasta",
+      "sha256": "sha256:d731d08d96b9717e8dc97cfcadf7b8cded0ffb7f92fb3196b6bf4092a97a0712",
+      "size": 3206,
+      "artifact_id": "eaae3176-9cd4-44a1-8857-dc590ea621de"
+    },
+    {
+      "name": "S2_GoldenGate_reaction_reference.json",
+      "sha256": "sha256:5d80b7b46719c2dd626f145fca7003165ebf5b7d5dbfb2f66573592547957268",
+      "size": 926,
+      "artifact_id": "7e6fa444-5b08-4b65-ac15-e875d56f41b1"
+    },
+    {
+      "name": "T16_request.json",
+      "sha256": "sha256:0d6c43dbb183cf274db85baef1f45a9fc4297a994facbfe4a9a547d169270b13",
+      "size": 314,
+      "artifact_id": "30a51c58-ed71-4510-8df0-74e28860c765"
+    },
+    {
+      "name": "workflow_profile.json",
+      "sha256": "sha256:ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4",
+      "size": 3542,
+      "artifact_id": "207335e6-ed6d-4409-b4dd-a2d0ba744d74"
+    }
+  ],
+  "sandbox_image": "sha256:f5d841096c743b862225c40667e23147ee1585736a437a582e3aa1d7d237fd17",
+  "sandbox_network_mode": "bridge",
+  "workspace_file_count": 4,
+  "dependencies": {
+    "db": true,
+    "redis": true,
+    "storage": true
+  },
+  "attestation": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319"
+}

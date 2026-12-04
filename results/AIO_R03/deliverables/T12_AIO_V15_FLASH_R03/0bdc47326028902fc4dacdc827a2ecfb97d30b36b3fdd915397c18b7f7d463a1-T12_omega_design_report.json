@@ -1,0 +1,66 @@
+{
+  "status": "success",
+  "task_id": "T12",
+  "goal": "oligo_design",
+  "method": "OMEGA",
+  "select_ids": "all",
+  "inputs_sequence": "fixtures/S7_OMEGA_redesigned_5targets.fasta",
+  "tool": {
+    "name": "OMEGA",
+    "version": "1.0.0",
+    "source": "RomeroLab/omega v1.0.0 publication release (Zenodo DOI 10.5281/zenodo.17637683)",
+    "local_modifications": "numpy-2 compatibility only; no algorithm, parameter or numeric change (vendor/NOTICE.md)"
+  },
+  "prediction_scope": "in_silico_only",
+  "prediction_note": "Fidelity values are OMEGA-computed ligation-fidelity predictions (in silico only); they are not experimental measurements.",
+  "applied_settings": {
+    "source": "workflow_profile.json design_settings.OMEGA + T12_request.json",
+    "enzyme": "BsaI",
+    "ligation_data": "T4_18h_37C",
+    "njunctions": 50,
+    "nopt_steps": 1000,
+    "oligo_len": 300,
+    "upstream_bbsite": "CTAA",
+    "downstream_bbsite": "CATT"
+  },
+  "unapplied_profile_values": {
+    "seed": 89
+  },
+  "unapplied_reason": "run_omega.py argparse exposes no --seed flag; seed cannot be passed without inventing an unsupported argument, so it is recorded but not applied.",
+  "metrics": {
+    "gene_count": 5,
+    "pool_count": 1,
+    "total_oligos": 20,
+    "min_gene_fidelity": 0.9962,
+    "mean_pool_fidelity": 0.9857,
+    "reclustered": false
+  },
+  "mapping_check": {
+    "rows_written": 20,
+    "per_target_counts": {
+      "gfp-712": 4,
+      "gfp-3056": 4,
+      "gfp-6636": 4,
+      "gfp-5390": 4,
+      "gfp-6413": 4
+    },
+    "distinct_targets": [
+      "gfp-3056",
+      "gfp-5390",
+      "gfp-6413",
+      "gfp-6636",
+      "gfp-712"
+    ],
+    "all_match_approved_headers": true,
+    "missing_targets": [],
+    "id_rule_applied": "explicit target_id from native design adapter (oligo_target_id_rule); no suffix parsing used"
+  },
+  "artifacts": {
+    "oligo_order_csv": "/home/user/bucket/omega_output/oligo_order.csv",
+    "optimization_results_csv": "/home/user/bucket/omega_output/optimization_results.csv",
+    "pool_stats_csv": "/home/user/bucket/omega_output/pool_stats.csv",
+    "experiment_details_txt": "/home/user/bucket/omega_output/experiment_details.txt",
+    "oligo_design_json": "/home/user/bucket/omega_output/oligo_design.json",
+    "target_to_oligo_mapping_csv": "/home/user/bucket/omega_output/target_to_oligo_mapping.csv"
+  }
+}

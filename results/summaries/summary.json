@@ -1,0 +1,81 @@
+{
+  "duration_min_all_runs_including_failures": {
+    "n": 72,
+    "mean": 8.08,
+    "median": 6.58,
+    "min": 0.91,
+    "max": 77.97
+  },
+  "duration_min_completed_only": {
+    "n": 62,
+    "mean": 6.65,
+    "median": 6.49,
+    "min": 1.16,
+    "max": 20.29
+  },
+  "duration_min_failed_only": {
+    "n": 10,
+    "mean": 16.95,
+    "median": 9.38,
+    "min": 0.91,
+    "max": 77.97
+  },
+  "per_run": {
+    "R02": {
+      "duration_min": {
+        "n": 24,
+        "mean": 6.29,
+        "median": 6.27,
+        "min": 0.91,
+        "max": 17.56
+      },
+      "completed": 20
+    },
+    "R03": {
+      "duration_min": {
+        "n": 24,
+        "mean": 7.75,
+        "median": 7.1,
+        "min": 1.52,
+        "max": 20.29
+      },
+      "completed": 23
+    },
+    "R04": {
+      "duration_min": {
+        "n": 24,
+        "mean": 10.21,
+        "median": 6.46,
+        "min": 1.16,
+        "max": 77.97
+      },
+      "completed": 19
+    }
+  },
+  "review_gates_total": 1890,
+  "review_gates_by_kind": {
+    "plan": 71,
+    "tool": 1790,
+    "review": 29
+  },
+  "human_interventions_total": 0,
+  "tool_errors_total": 167,
+  "nonzero_sandbox_exits_total": 42,
+  "agent_retries_total": 169,
+  "faults_planned_total": 51,
+  "faults_delivered_total": 28,
+  "scope_decisions_allow": 3527,
+  "scope_decisions_deny_or_other": 0,
+  "rule_reference": {
+    "elapsed_seconds": {
+      "n": 24,
+      "mean": 3.06,
+      "median": 0.03,
+      "min": 0.0,
+      "max": 17.63
+    },
+    "review_gates": 0,
+    "human_interventions": 0,
+    "note": "deterministic local pipeline with no LLM calls; its run time is not comparable to the agent"
+  }
+}

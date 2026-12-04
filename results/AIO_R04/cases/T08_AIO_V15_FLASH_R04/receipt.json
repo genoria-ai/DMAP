@@ -1,0 +1,84 @@
+{
+  "task": "T08",
+  "run_id": "da7c9397-6a49-4d60-9ff9-ef04e09cf048",
+  "session_id": "a08f1564-21c7-4ba9-998b-85bf3a9686f1",
+  "db_run": {
+    "status": "failed",
+    "started_at": "2026-12-03 12:55:54.748803+00:00",
+    "ended_at": "2026-12-03 13:00:57.077917+00:00",
+    "error_message": "A required workflow step failed: Author the one-reaction Golden Gate execution spec for the five-target GFP insert pool into pET-28a(+). required_artifact_set_not_verified",
+    "llm_calls": 40,
+    "tool_calls": 41,
+    "llm_input_tokens": 1438402,
+    "llm_output_tokens": 25809,
+    "duration_ms": 301264,
+    "release_attestation": {
+      "status": "verified",
+      "sandbox": {
+        "profile": "headless-compute-v1",
+        "image_id": "sha256:f5d841096c743b862225c40667e23147ee1585736a437a582e3aa1d7d237fd17",
+        "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+        "source_sha256": "sha256:4137d2f147a178625fb21ffc140e745fa54141282b7125e6fcd786f60a2851bd"
+      },
+      "segment": "resume",
+      "segments": [
+        {
+          "status": "verified",
+          "sandbox": {
+            "profile": "headless-compute-v1",
+            "image_id": "sha256:f5d841096c743b862225c40667e23147ee1585736a437a582e3aa1d7d237fd17",
+            "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+            "source_sha256": "sha256:4137d2f147a178625fb21ffc140e745fa54141282b7125e6fcd786f60a2851bd"
+          },
+          "segment": "fresh",
+          "worker_id": "worker-1e7b35bc",
+          "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+          "recorded_at": "2026-12-03T12:55:54.843320+00:00",
+          "attestation_id": "91e307b4-1147-4938-a264-8877516a78ed",
+          "schema_version": "aio_dna_run_release_attestation.v1",
+          "fingerprint_sha256": "sha256:b49b0da9534e23cdf70c3c59dc1279783e1de2f4eea073162a2786e81615252b",
+          "worker_source_sha256": "sha256:34dbfc05a78e453209ace44e9f25509ab0ccebaff8367b1dc3d3fe346d4e469a"
+        },
+        {
+          "status": "verified",
+          "sandbox": {
+            "profile": "headless-compute-v1",
+            "image_id": "sha256:f5d841096c743b862225c40667e23147ee1585736a437a582e3aa1d7d237fd17",
+            "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+            "source_sha256": "sha256:4137d2f147a178625fb21ffc140e745fa54141282b7125e6fcd786f60a2851bd"
+          },
+          "segment": "resume",
+          "worker_id": "worker-1e7b35bc",
+          "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+          "recorded_at": "2026-12-03T12:56:42.142578+00:00",
+          "attestation_id": "a8fdb1c4-7e64-4163-aba6-5fef6636fb3e",
+          "schema_version": "aio_dna_run_release_attestation.v1",
+          "fingerprint_sha256": "sha256:b49b0da9534e23cdf70c3c59dc1279783e1de2f4eea073162a2786e81615252b",
+          "worker_source_sha256": "sha256:34dbfc05a78e453209ace44e9f25509ab0ccebaff8367b1dc3d3fe346d4e469a"
+        }
+      ],
+      "worker_id": "worker-1e7b35bc",
+      "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+      "recorded_at": "2026-12-03T12:56:42.142578+00:00",
+      "attestation_id": "a8fdb1c4-7e64-4163-aba6-5fef6636fb3e",
+      "schema_version": "aio_dna_run_release_attestation.v1",
+      "fingerprint_sha256": "sha256:b49b0da9534e23cdf70c3c59dc1279783e1de2f4eea073162a2786e81615252b",
+      "worker_source_sha256": "sha256:34dbfc05a78e453209ace44e9f25509ab0ccebaff8367b1dc3d3fe346d4e469a"
+    }
+  },
+  "elapsed_seconds": 302.609,
+  "last_event": {
+    "seq": 210,
+    "event_type": "stream_end",
+    "tool_name": null
+  },
+  "checkpoint_count": 74,
+  "formal_score": null,
+  "artifacts": [
+    {
+      "file_name": "input_inventory.json",
+      "checksum": "sha256:d3ea48401b0a58ecfa3e15dd975f3fae20a82a460e0a19f12302aacb63e6656f",
+      "size_bytes": 173426
+    }
+  ]
+}

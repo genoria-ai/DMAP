@@ -1,0 +1,47 @@
+{
+  "schema_version": "skill_interaction_contract.v1",
+  "contract_id": "oligo-order.review-interactions.v1",
+  "owner_skill": "oligo-order",
+  "interactions": {
+    "order_package_complete": {
+      "kind": "review",
+      "review_type": "order_preview",
+      "summary": "The validated oligo order package is ready for review",
+      "reasoning": "Review the exact oligo rows, sequence hashes, synthesis settings, cost estimate, design report, and automation-readiness evidence. Approval confirms this file package; it does not submit an order to a vendor.",
+      "required_field_policy": "none",
+      "required_fields": [],
+      "actions": [
+        {
+          "id": "approved",
+          "label": "Approve this order package and continue",
+          "variant": "primary",
+          "resume_kind": "decision",
+          "effect": "approve"
+        },
+        {
+          "id": "adjust",
+          "label": "Request changes to the order package",
+          "variant": "secondary",
+          "resume_kind": "typed_params",
+          "input_kind": "order_package_revision",
+          "effect": "revise",
+          "params": [
+            {
+              "name": "revision_request",
+              "label": "Required order-package change",
+              "type": "textarea",
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "cancel",
+          "label": "Cancel this order package",
+          "variant": "danger",
+          "resume_kind": "decision",
+          "effect": "cancel"
+        }
+      ]
+    }
+  }
+}

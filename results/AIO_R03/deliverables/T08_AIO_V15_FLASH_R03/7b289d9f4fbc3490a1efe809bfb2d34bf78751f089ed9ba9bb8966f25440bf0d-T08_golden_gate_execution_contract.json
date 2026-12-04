@@ -1,0 +1,50 @@
+{
+  "task_id": "T08",
+  "goal": "reaction_contract",
+  "method": "Golden Gate",
+  "replicates": 1,
+  "inputs": {
+    "sequence_file": "fixtures/S7_OMEGA_redesigned_5targets.fasta",
+    "recipe_reference": "fixtures/S2_GoldenGate_reaction_reference.json"
+  },
+  "reaction_inputs": [
+    {
+      "component": "purified_insert_product",
+      "per_reaction_uL": 5,
+      "description": "Purified OMEGA insert pool containing five redesigned GFP targets"
+    },
+    {
+      "component": "plasmid_vector",
+      "per_reaction_uL": 5,
+      "description": "pET-28a(+) in the manuscript; verify approved lot and concentration before execution"
+    },
+    {
+      "component": "GoldenGate_mix",
+      "per_reaction_uL": 10,
+      "description": "Master mix containing BsaI restriction enzyme and T4 ligase"
+    }
+  ],
+  "total_reaction_uL": 20,
+  "sample_id_assignment": {
+    "pattern_source": "workflow_profile.json:sample_id_pattern",
+    "pattern_literal": "target_id plus 1-based padded index",
+    "assigned_sample_ids": [
+      "gfp-712_01",
+      "gfp-3056_02",
+      "gfp-6636_03",
+      "gfp-5390_04",
+      "gfp-6413_05"
+    ],
+    "note": "One reaction per target; replicates=1. Padded index is two-digit zero-padded per derived convention."
+  },
+  "unresolved_stock_parameters": [
+    "actual purified insert stock ID and volume",
+    "vector and mix stock IDs and available volumes"
+  ],
+  "unresolved_device_parameters": [
+    "deck and well map",
+    "device adapter and API profile"
+  ],
+  "provenance_limit": "Table S8 lists oligos for four of five S7 targets and cannot by itself reconstruct the complete physical insert pool.",
+  "stop_condition": "No SOP or script generated; execution contract only."
+}

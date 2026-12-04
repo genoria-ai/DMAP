@@ -1,0 +1,99 @@
+{
+  "task": "T19",
+  "run_id": "037eef9a-4772-4030-b2df-c33444efff91",
+  "session_id": "1430d137-3fdc-4bd0-a8cf-0786a76c210c",
+  "db_run": {
+    "status": "completed",
+    "started_at": "2026-12-03 10:13:19.909193+00:00",
+    "ended_at": "2026-12-03 10:19:21.416852+00:00",
+    "error_message": null,
+    "llm_calls": 55,
+    "tool_calls": 48,
+    "llm_input_tokens": 1970330,
+    "llm_output_tokens": 24148,
+    "duration_ms": 360447,
+    "release_attestation": {
+      "status": "verified",
+      "sandbox": {
+        "profile": "headless-compute-v1",
+        "image_id": "sha256:f5d841096c743b862225c40667e23147ee1585736a437a582e3aa1d7d237fd17",
+        "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+        "source_sha256": "sha256:4137d2f147a178625fb21ffc140e745fa54141282b7125e6fcd786f60a2851bd"
+      },
+      "segment": "resume",
+      "segments": [
+        {
+          "status": "verified",
+          "sandbox": {
+            "profile": "headless-compute-v1",
+            "image_id": "sha256:f5d841096c743b862225c40667e23147ee1585736a437a582e3aa1d7d237fd17",
+            "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+            "source_sha256": "sha256:4137d2f147a178625fb21ffc140e745fa54141282b7125e6fcd786f60a2851bd"
+          },
+          "segment": "fresh",
+          "worker_id": "worker-5e884d52",
+          "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+          "recorded_at": "2026-12-03T10:13:20.012350+00:00",
+          "attestation_id": "d905f224-6c23-4535-a9e4-3a434b169bf9",
+          "schema_version": "aio_dna_run_release_attestation.v1",
+          "fingerprint_sha256": "sha256:b49b0da9534e23cdf70c3c59dc1279783e1de2f4eea073162a2786e81615252b",
+          "worker_source_sha256": "sha256:34dbfc05a78e453209ace44e9f25509ab0ccebaff8367b1dc3d3fe346d4e469a"
+        },
+        {
+          "status": "verified",
+          "sandbox": {
+            "profile": "headless-compute-v1",
+            "image_id": "sha256:f5d841096c743b862225c40667e23147ee1585736a437a582e3aa1d7d237fd17",
+            "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+            "source_sha256": "sha256:4137d2f147a178625fb21ffc140e745fa54141282b7125e6fcd786f60a2851bd"
+          },
+          "segment": "resume",
+          "worker_id": "worker-5e884d52",
+          "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+          "recorded_at": "2026-12-03T10:13:55.483991+00:00",
+          "attestation_id": "9aa7f782-5f32-4543-975d-357e4932e7a1",
+          "schema_version": "aio_dna_run_release_attestation.v1",
+          "fingerprint_sha256": "sha256:b49b0da9534e23cdf70c3c59dc1279783e1de2f4eea073162a2786e81615252b",
+          "worker_source_sha256": "sha256:34dbfc05a78e453209ace44e9f25509ab0ccebaff8367b1dc3d3fe346d4e469a"
+        }
+      ],
+      "worker_id": "worker-5e884d52",
+      "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+      "recorded_at": "2026-12-03T10:13:55.483991+00:00",
+      "attestation_id": "9aa7f782-5f32-4543-975d-357e4932e7a1",
+      "schema_version": "aio_dna_run_release_attestation.v1",
+      "fingerprint_sha256": "sha256:b49b0da9534e23cdf70c3c59dc1279783e1de2f4eea073162a2786e81615252b",
+      "worker_source_sha256": "sha256:34dbfc05a78e453209ace44e9f25509ab0ccebaff8367b1dc3d3fe346d4e469a"
+    }
+  },
+  "elapsed_seconds": 361.788,
+  "last_event": {
+    "seq": 466,
+    "event_type": "stream_end",
+    "tool_name": null
+  },
+  "checkpoint_count": 105,
+  "formal_score": null,
+  "artifacts": [
+    {
+      "file_name": "input_inventory.json",
+      "checksum": "sha256:90527822118c245ff81384bd47c6b26f6537b3037230880e82f32860bf189179",
+      "size_bytes": 150851
+    },
+    {
+      "file_name": "pca_identity_ledger.json",
+      "checksum": "sha256:369a2a1736963f4a30e66c4309ea106545bae21ab76889cd66aa13f85118f2ec",
+      "size_bytes": 3458
+    },
+    {
+      "file_name": "pca_sample_maps.json",
+      "checksum": "sha256:a5d87144923001045f20e58c7022c03800f6df9200c8cd6fde3f6226ddd92743",
+      "size_bytes": 3423
+    },
+    {
+      "file_name": "plate_plan.json",
+      "checksum": "sha256:1cebcd7718f32148c53811cb1adaccf6ad12bdbb7490f1b945f3b1607fed21f5",
+      "size_bytes": 951
+    }
+  ]
+}

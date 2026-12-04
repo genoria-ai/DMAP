@@ -1,0 +1,31 @@
+{
+  "schema_version": "2.0",
+  "generated_by": "design-to-protocol",
+  "stage": "protocol_ready",
+  "assembly_strategy": "PCA",
+  "gene": {
+    "gene_name": "",
+    "gene_length_bp": 0,
+    "sequence_checksum": "",
+    "oligo_count": 0
+  },
+  "pca_target": {
+    "scope": "core_insert",
+    "primerize_schema_version": "primerize_pca.v1",
+    "length_bp": 0,
+    "sequence_checksum": "",
+    "core_insert_length_bp": 0,
+    "core_insert_checksum": ""
+  },
+  "source_artifacts": {
+    "design_handoff": "design_handoff.json"
+  },
+  "protocol": {
+    "file": "",
+    "summary": "",
+    "static_params": {},
+    "dynamic_params": {}
+  },
+  "next_skill": "protocol-to-manual-sop",
+  "next_review": "protocol_review"
+}

@@ -1,0 +1,112 @@
+{
+  "schema_version": "skill_interaction_contract.v1",
+  "contract_id": "host-confirmation.review-interactions.v1",
+  "owner_skill": "host-confirmation",
+  "interactions": {
+    "expression_host_selection": {
+      "kind": "selection",
+      "review_type": "host_confirmation",
+      "summary": "The approved sequence requires an expression-host decision",
+      "reasoning": "Select exactly one installed host capability. The selected row binds the downstream optimizer to its canonical offline codon-usage table; no host is preselected or inferred from the target, source organism, filename, or prior workflow.",
+      "required_field_policy": "none",
+      "required_fields": [],
+      "actions": [],
+      "selection": {
+        "schema_version": "skill_row_selection.v1",
+        "collection_field": "candidates",
+        "row_id_field": "id",
+        "cardinality": {
+          "min": 1,
+          "max": 1
+        },
+        "eligibility": {
+          "field": "eligible",
+          "eligible_value": true,
+          "exclusion_reason_field": "disqualification_reason",
+          "eligible_requirements": [
+            {
+              "source_fields": [
+                "id"
+              ],
+              "format": "non_empty_string"
+            },
+            {
+              "source_fields": [
+                "label",
+                "scientific_name"
+              ],
+              "format": "non_empty_string"
+            },
+            {
+              "source_fields": [
+                "tax_id"
+              ],
+              "format": "positive_integer"
+            },
+            {
+              "source_fields": [
+                "table_resource"
+              ],
+              "format": "non_empty_string"
+            }
+          ],
+          "excluded_requirements": [
+            {
+              "source_fields": [
+                "disqualification_reason"
+              ],
+              "format": "non_empty_string"
+            }
+          ]
+        },
+        "response": {
+          "shape": "scalar",
+          "selection_field": "selected_host",
+          "static_fields": {
+            "decision": "host_selected",
+            "review_type": "host_confirmation"
+          },
+          "source_fields": [
+            "id"
+          ]
+        },
+        "display": {
+          "title": "Select the expression host",
+          "question": "Which installed expression host should define codon optimization for this approved sequence?",
+          "help": "Choose the actual expression system. This decision selects one installed codon-usage table and remains bound to the current workflow and approved sequence identity.",
+          "submit_label": "Use this expression host",
+          "selection_hint": "Select exactly one installed host.",
+          "eligible_label": "Installed",
+          "excluded_label": "Unavailable",
+          "columns": [
+            {
+              "label": "Host",
+              "kind": "text",
+              "source_fields": [
+                "label"
+              ]
+            },
+            {
+              "label": "Scientific name",
+              "kind": "text",
+              "source_fields": [
+                "scientific_name"
+              ]
+            },
+            {
+              "label": "Taxonomy ID",
+              "kind": "text",
+              "source_fields": [
+                "tax_id"
+              ]
+            },
+            {
+              "label": "Capability",
+              "kind": "eligibility"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

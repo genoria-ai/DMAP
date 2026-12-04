@@ -1,0 +1,103 @@
+{
+  "schema_version": "skill_review_integrity.v1",
+  "skill_name": "manual-sop-to-device-sop",
+  "artifact_boundary": true,
+  "requires_validator": true,
+  "validator": {
+    "selectors": [
+      {"operation_kind": "validation"},
+      {"output_status_path": "validation_status"},
+      {"output_status_path": "validator_status"}
+    ],
+    "accepted_statuses": ["pass", "warn"]
+  },
+  "profiles": [
+    {
+      "review_type": "device_sop_review",
+      "todo_scope": {
+        "workflow": "lab-automation-workflow",
+        "stage": "stage2_manual_to_device_sop",
+        "phase_template_id": "device_sop"
+      },
+      "revision_policy": "latest_canonical_producer_attempt",
+      "snapshot_namespace": "device_sop",
+      "snapshot_revision_policy": "latest_canonical_device_sop_build_attempt",
+      "revision_missing_code": "latest_device_sop_artifact_revision",
+      "validation_missing_code": "latest_device_sop_validation",
+      "active_todo_only": true,
+      "producer": {
+        "selector": {
+          "tool_name": "run_command",
+          "command_script": "/home/user/skills/manual-sop-to-device-sop/scripts/compile_strict_pca_action_manifest.py",
+          "exclude_sources": ["dbtl"]
+        },
+        "accepted_output_statuses": ["pass"],
+        "required_artifacts": [
+          {
+            "role": "protocol_action_manifest",
+            "required_count": 1,
+            "required_fields": ["path", "sha256"]
+          },
+          {
+            "role": "translation_trace",
+            "required_count": 1,
+            "required_fields": ["path", "sha256"]
+          },
+          {
+            "role": "device_sop",
+            "required_count": 1,
+            "required_fields": ["path", "sha256"]
+          },
+          {
+            "role": "validation_report",
+            "required_count": 1,
+            "required_fields": ["path", "sha256"]
+          },
+          {
+            "role": "stage_bundle_manifest",
+            "required_count": 2,
+            "required_fields": ["path", "sha256"]
+          }
+        ]
+      },
+      "validator": {
+        "selectors": [
+          {
+            "tool_name": "run_command",
+            "command_script": "/home/user/skills/manual-sop-to-device-sop/scripts/compile_strict_pca_action_manifest.py",
+            "output_status_path": "status",
+            "exclude_sources": ["dbtl"]
+          }
+        ],
+        "accepted_statuses": ["pass"]
+      },
+      "evidence_roles": [
+        {
+          "role": "protocol_action_manifest",
+          "required_count": 1,
+          "required_fields": ["path", "sha256"]
+        },
+        {
+          "role": "translation_trace",
+          "required_count": 1,
+          "required_fields": ["path", "sha256"]
+        },
+        {
+          "role": "device_sop",
+          "required_count": 1,
+          "required_fields": ["path", "sha256"]
+        },
+        {
+          "role": "validation_report",
+          "required_count": 1,
+          "required_fields": ["path", "sha256"]
+        },
+        {
+          "role": "stage_bundle_manifest",
+          "required_count": 2,
+          "required_fields": ["path", "sha256"]
+        }
+      ]
+    }
+  ]
+}

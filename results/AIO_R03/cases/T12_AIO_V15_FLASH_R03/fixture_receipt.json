@@ -1,0 +1,44 @@
+{
+  "task": "T12",
+  "question": "Run one OMEGA oligo-design job for all five S7 targets. Validate the returned target-to-oligo mapping against the approved FASTA, then return the design and check report. Stop before device planning. The supplied structured request states the same problem parameters, and the shared workflow profile applies equally to both arms.",
+  "session_id": "b6b4950b-9bb3-4092-a019-c348ffe36f59",
+  "input_files": [
+    "fixtures/S7_OMEGA_redesigned_5targets.fasta",
+    "requests/T12_request.json",
+    "shared_rules/workflow_profile.json"
+  ],
+  "restored_sha256": {
+    "S7_OMEGA_redesigned_5targets.fasta": "d731d08d96b9717e8dc97cfcadf7b8cded0ffb7f92fb3196b6bf4092a97a0712",
+    "workflow_profile.json": "ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4",
+    "T12_request.json": "c1073c19435d165f2b6aa28dc981cb6c1b4d93906af40f86c69ac2874ad2f415"
+  },
+  "uploads": [
+    {
+      "name": "S7_OMEGA_redesigned_5targets.fasta",
+      "sha256": "sha256:d731d08d96b9717e8dc97cfcadf7b8cded0ffb7f92fb3196b6bf4092a97a0712",
+      "size": 3206,
+      "artifact_id": "1b6af4c9-9d7e-4729-adc9-3d9bfb2a583a"
+    },
+    {
+      "name": "T12_request.json",
+      "sha256": "sha256:c1073c19435d165f2b6aa28dc981cb6c1b4d93906af40f86c69ac2874ad2f415",
+      "size": 217,
+      "artifact_id": "56261bb8-165d-412e-8495-a1289bccc418"
+    },
+    {
+      "name": "workflow_profile.json",
+      "sha256": "sha256:ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4",
+      "size": 3542,
+      "artifact_id": "8f9da936-b670-45b6-b495-4ecca617f57d"
+    }
+  ],
+  "sandbox_image": "sha256:f5d841096c743b862225c40667e23147ee1585736a437a582e3aa1d7d237fd17",
+  "sandbox_network_mode": "bridge",
+  "workspace_file_count": 3,
+  "dependencies": {
+    "db": true,
+    "redis": true,
+    "storage": true
+  },
+  "attestation": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319"
+}

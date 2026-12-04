@@ -1,0 +1,16 @@
+{
+  "task_id": "T17",
+  "request_schema": "dmap-rule-request-1",
+  "goal": "device_workflow",
+  "method": "PCA",
+  "include_design": true,
+  "inputs": {
+    "sequence": "fixtures/S4_PCA_5targets.fasta",
+    "device_profile": "shared_rules/device_profile.json",
+    "approved_contract": "device_contracts/T17_approved_contract.json"
+  },
+  "select_ids": [
+    "mCherry-Gluc"
+  ],
+  "replicates": 1
+}

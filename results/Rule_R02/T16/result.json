@@ -1,0 +1,52 @@
+{
+  "reaction_ids": [
+    "reaction_001",
+    "reaction_002",
+    "reaction_003",
+    "reaction_004",
+    "reaction_005",
+    "reaction_006",
+    "reaction_007",
+    "reaction_008"
+  ],
+  "prepared_insert_pool_target_ids": [
+    "gfp-712",
+    "gfp-3056",
+    "gfp-6636",
+    "gfp-5390",
+    "gfp-6413"
+  ],
+  "selected_columns": [
+    "rack_A_col_2"
+  ],
+  "channels": 8,
+  "before_columns": [
+    {
+      "id": "rack_A_col_1",
+      "channels": 8,
+      "compatible": true,
+      "consumed": true
+    },
+    {
+      "id": "rack_A_col_2",
+      "channels": 8,
+      "compatible": true,
+      "consumed": false
+    }
+  ],
+  "after_columns": [
+    {
+      "id": "rack_A_col_1",
+      "channels": 8,
+      "compatible": true,
+      "consumed": true
+    },
+    {
+      "id": "rack_A_col_2",
+      "channels": 8,
+      "compatible": true,
+      "consumed": true
+    }
+  ],
+  "scope": "public simulated resources, not verified laboratory inventory"
+}

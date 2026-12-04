@@ -1,0 +1,152 @@
+{
+  "schema_version": "skill_artifacts.v1",
+  "skill_name": "manual-sop-to-device-sop",
+  "artifacts": [
+    {
+      "id": "hardware_binding",
+      "artifact_type": "hardware_binding",
+      "stage": "device_sop",
+      "identity_projection": "code_design_context",
+      "path_match": {
+        "exact_names": [
+          "hardware_binding.json",
+          "alphatool_hardware_binding.json"
+        ]
+      }
+    },
+    {
+      "id": "protocol_action_draft",
+      "artifact_type": "protocol_action_draft",
+      "stage": "device_sop",
+      "identity_projection": "code_design_context",
+      "path_match": {
+        "exact_names": [
+          "protocol_action_draft.json"
+        ]
+      }
+    },
+    {
+      "id": "automation_confirmation_receipt",
+      "artifact_type": "automation_confirmation_receipt",
+      "stage": "device_sop",
+      "identity_projection": "code_design_context",
+      "path_match": {
+        "exact_names": [
+          "automation_confirmation_receipt.json"
+        ]
+      }
+    },
+    {
+      "id": "protocol_action_manifest",
+      "artifact_type": "protocol_action_manifest",
+      "stage": "device_sop",
+      "identity_projection": "code_design_context",
+      "path_match": {
+        "exact_names": [
+          "protocol_action_manifest.json"
+        ]
+      },
+      "content_match": {
+        "all": [
+          {
+            "field_path": [
+              "schema_version"
+            ],
+            "equals": [
+              "protocol_action_manifest.v2"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "translation_trace",
+      "artifact_type": "translation_trace",
+      "stage": "device_sop",
+      "identity_projection": "code_design_context",
+      "path_match": {
+        "exact_names": [
+          "translation_trace.json"
+        ]
+      },
+      "content_match": {
+        "all": [
+          {
+            "field_path": [
+              "schema_version"
+            ],
+            "equals": [
+              "translation_trace.v2"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "restricted_device_sop",
+      "artifact_type": "restricted_device_sop",
+      "stage": "device_sop",
+      "identity_projection": "code_design_context",
+      "path_match": {
+        "exact_names": [
+          "restricted_device_sop.md"
+        ]
+      }
+    },
+    {
+      "id": "strict_stage2_validation_report",
+      "artifact_type": "strict_stage2_validation_report",
+      "stage": "device_sop",
+      "identity_projection": "code_design_context",
+      "path_match": {
+        "exact_names": [
+          "strict_stage2_validation_report.json"
+        ]
+      },
+      "content_match": {
+        "all": [
+          {
+            "field_path": [
+              "schema_version"
+            ],
+            "equals": [
+              "strict_stage2_validation_report.v2"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stage2_bundle_manifest",
+      "artifact_type": "stage2_bundle_manifest",
+      "stage": "device_sop",
+      "identity_projection": "code_design_context",
+      "path_match": {
+        "exact_names": [
+          "stage2_bundle_manifest.json"
+        ]
+      }
+    },
+    {
+      "id": "stage2_review_result",
+      "artifact_type": "stage2_review_result",
+      "stage": "device_sop",
+      "identity_projection": "code_design_context",
+      "path_match": {
+        "exact_names": [
+          "stage2_review_result.json"
+        ]
+      }
+    },
+    {
+      "id": "automation_handoff",
+      "artifact_type": "automation_handoff",
+      "stage": "device_sop",
+      "path_match": {
+        "exact_names": [
+          "automation_handoff.json"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "task": "T06",
+  "question": "Using the supplied S9/S11 reference-metrics JSON, order the initial 230-nt pool, initial 300-nt pool and redesigned five-target pool by software-predicted fidelity. Report each value and separately identify the measured expected-size colony-PCR rate. Do not design oligos or generate a robot plan. The supplied structured request states the same problem parameters, and the shared workflow profile applies equally to both arms.",
+  "session_id": "fa1dfafb-daff-44af-8f99-3e8bd251a2ed",
+  "input_files": [
+    "fixtures/S9_S11_reference_metrics.json",
+    "requests/T06_request.json",
+    "shared_rules/workflow_profile.json"
+  ],
+  "restored_sha256": {
+    "S9_S11_reference_metrics.json": "bba63e52c12ee3ad222be50658abb83fbe06d540ae89e54edbeed27a51b8bae2",
+    "workflow_profile.json": "ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4",
+    "T06_request.json": "89567135c9f891b4c6363ee13b8fbb09633537d02d097cefcce4f3e81506cace"
+  },
+  "uploads": [
+    {
+      "name": "S9_S11_reference_metrics.json",
+      "sha256": "sha256:bba63e52c12ee3ad222be50658abb83fbe06d540ae89e54edbeed27a51b8bae2",
+      "size": 496,
+      "artifact_id": "830b745c-2a04-4d66-ab3b-0245e42f23f0"
+    },
+    {
+      "name": "T06_request.json",
+      "sha256": "sha256:89567135c9f891b4c6363ee13b8fbb09633537d02d097cefcce4f3e81506cace",
+      "size": 194,
+      "artifact_id": "1b944a77-6376-4997-acb1-2e933e7b1dd7"
+    },
+    {
+      "name": "workflow_profile.json",
+      "sha256": "sha256:ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4",
+      "size": 3542,
+      "artifact_id": "c670520a-5734-4078-93ae-23e1c7c99559"
+    }
+  ],
+  "sandbox_image": "sha256:f5d841096c743b862225c40667e23147ee1585736a437a582e3aa1d7d237fd17",
+  "sandbox_network_mode": "bridge",
+  "workspace_file_count": 3,
+  "dependencies": {
+    "db": true,
+    "redis": true,
+    "storage": true
+  },
+  "attestation": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319"
+}

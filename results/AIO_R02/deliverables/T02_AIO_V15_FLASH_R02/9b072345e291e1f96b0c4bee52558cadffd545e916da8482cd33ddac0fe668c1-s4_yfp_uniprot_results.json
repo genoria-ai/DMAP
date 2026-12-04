@@ -1,0 +1,44 @@
+{
+  "status": "success",
+  "provider": "uniprot",
+  "database": "uniprotkb",
+  "query": "S4 YFP",
+  "requested_target": "S4 YFP",
+  "effective_query": "S4 YFP",
+  "effective_organism": "",
+  "effective_gene": "YFP",
+  "search_intent": {
+    "schema_version": "target_intent.v1",
+    "requested_target_raw": "S4 YFP",
+    "identity_term": "S4 YFP",
+    "organism_term": null,
+    "accession_terms": [],
+    "gene_hint": "YFP",
+    "qualifiers": [],
+    "discovery_terms": [
+      "S4 YFP"
+    ],
+    "transforms": [
+      {
+        "kind": "gene_hint",
+        "source_text": "YFP",
+        "derived_value": "YFP",
+        "provenance": "lexical_transform"
+      }
+    ]
+  },
+  "api_query": "(protein_name:\"S4 YFP\" OR gene_exact:\"YFP\") AND (reviewed:true)",
+  "query_backend": "provider_free_text",
+  "match_confidence": "no_matching_identity_evidence",
+  "fallback_attempted": true,
+  "fallback_used": true,
+  "fallback_api_query": "\"S4 YFP\" AND (reviewed:true)",
+  "fallback_error": null,
+  "fallback_records_received": 0,
+  "fallback_records_retained": 0,
+  "exact": false,
+  "exact_requested": false,
+  "total_found": 0,
+  "results": [],
+  "error": null
+}

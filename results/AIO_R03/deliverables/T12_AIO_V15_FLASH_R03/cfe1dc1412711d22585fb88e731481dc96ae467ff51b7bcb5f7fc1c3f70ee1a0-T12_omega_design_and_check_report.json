@@ -1,0 +1,235 @@
+{
+  "status": "success",
+  "task_id": "T12",
+  "goal": "oligo_design",
+  "method": "OMEGA",
+  "select_ids": "all",
+  "inputs_sequence": "fixtures/S7_OMEGA_redesigned_5targets.fasta",
+  "tool": {
+    "name": "OMEGA",
+    "version": "1.0.0",
+    "source": "RomeroLab/omega v1.0.0 publication release (Zenodo DOI 10.5281/zenodo.17637683)",
+    "local_modifications": "numpy-2 compatibility only; no algorithm, parameter or numeric change (vendor/NOTICE.md)"
+  },
+  "prediction_scope": "in_silico_only",
+  "prediction_note": "Fidelity values are OMEGA-computed ligation-fidelity predictions (in silico only); they are not experimental measurements.",
+  "applied_settings": {
+    "source": "workflow_profile.json design_settings.OMEGA + T12_request.json",
+    "enzyme": "BsaI",
+    "ligation_data": "T4_18h_37C",
+    "njunctions": 50,
+    "nopt_steps": 1000,
+    "oligo_len": 300,
+    "upstream_bbsite": "CTAA",
+    "downstream_bbsite": "CATT"
+  },
+  "unapplied_profile_values": {
+    "seed": 89
+  },
+  "unapplied_reason": "run_omega.py argparse exposes no --seed flag; seed cannot be passed without inventing an unsupported argument, so it is recorded but not applied.",
+  "pool_summary": {
+    "gene_count": 5,
+    "pool_count": 1,
+    "total_oligos": 20,
+    "min_gene_fidelity": 0.9962,
+    "mean_pool_fidelity": 0.9857,
+    "reclustered": false,
+    "oligos_per_target": {
+      "gfp-712": 4,
+      "gfp-3056": 4,
+      "gfp-6636": 4,
+      "gfp-5390": 4,
+      "gfp-6413": 4
+    }
+  },
+  "quality_checks": {
+    "validator": "validate_assembly.py",
+    "validator_status": "pass",
+    "checks_passed": 6,
+    "checks_failed": 0,
+    "detail": [
+      "assembly_fidelity min_gene=0.9962 >=0.7 PASS",
+      "per_gene_fidelity_floor worst=0.9962 over 5 genes PASS",
+      "golden_gate_sites_present 20/20 carry BsaI GGTCTC PASS",
+      "all_genes_assigned 5/5 PASS",
+      "subpool_sizes 1 pool max 5 genes PASS",
+      "oligo_count_reasonable 4.0/gene PASS"
+    ]
+  },
+  "mapping_validation": {
+    "distinct_targets": [
+      "gfp-3056",
+      "gfp-5390",
+      "gfp-6413",
+      "gfp-6636",
+      "gfp-712"
+    ],
+    "match_approved_headers": true,
+    "missing_targets": [],
+    "duplicate_targets": [],
+    "id_rule_applied": "explicit target_id from native design adapter (oligo_target_id_rule); no suffix parsing used",
+    "sample_id_pattern_check": "fragment names follow target_id plus 1-based padded index as _A.._D (derived convention consistent with sample_id_pattern)"
+  },
+  "per_target_reconstruction": {
+    "gfp-712": {
+      "represented_once": true,
+      "fragment_count": 4,
+      "fragments": [
+        "gfp-712_A",
+        "gfp-712_B",
+        "gfp-712_C",
+        "gfp-712_D"
+      ],
+      "frag_lengths": [
+        300,
+        300,
+        300,
+        300
+      ],
+      "target_len": 480,
+      "target_gc_pct": 50.21,
+      "union_coverage_bp": 480,
+      "coverage_ratio": 1.0,
+      "in_order_tiling": true,
+      "junction_overlaps": [
+        5,
+        4,
+        5
+      ],
+      "starts_atg": false,
+      "ends_stop_codon": true,
+      "last_codon": "TGA"
+    },
+    "gfp-3056": {
+      "represented_once": true,
+      "fragment_count": 4,
+      "fragments": [
+        "gfp-3056_A",
+        "gfp-3056_B",
+        "gfp-3056_C",
+        "gfp-3056_D"
+      ],
+      "frag_lengths": [
+        300,
+        300,
+        300,
+        300
+      ],
+      "target_len": 612,
+      "target_gc_pct": 64.54,
+      "union_coverage_bp": 612,
+      "coverage_ratio": 1.0,
+      "in_order_tiling": true,
+      "junction_overlaps": [
+        4,
+        4,
+        4
+      ],
+      "starts_atg": false,
+      "ends_stop_codon": true,
+      "last_codon": "TGA"
+    },
+    "gfp-6636": {
+      "represented_once": true,
+      "fragment_count": 4,
+      "fragments": [
+        "gfp-6636_A",
+        "gfp-6636_B",
+        "gfp-6636_C",
+        "gfp-6636_D"
+      ],
+      "frag_lengths": [
+        300,
+        300,
+        300,
+        300
+      ],
+      "target_len": 648,
+      "target_gc_pct": 53.55,
+      "union_coverage_bp": 648,
+      "coverage_ratio": 1.0,
+      "in_order_tiling": true,
+      "junction_overlaps": [
+        4,
+        5,
+        5
+      ],
+      "starts_atg": false,
+      "ends_stop_codon": true,
+      "last_codon": "TGA"
+    },
+    "gfp-5390": {
+      "represented_once": true,
+      "fragment_count": 4,
+      "fragments": [
+        "gfp-5390_A",
+        "gfp-5390_B",
+        "gfp-5390_C",
+        "gfp-5390_D"
+      ],
+      "frag_lengths": [
+        300,
+        300,
+        300,
+        300
+      ],
+      "target_len": 660,
+      "target_gc_pct": 51.21,
+      "union_coverage_bp": 660,
+      "coverage_ratio": 1.0,
+      "in_order_tiling": true,
+      "junction_overlaps": [
+        4,
+        6,
+        6
+      ],
+      "starts_atg": false,
+      "ends_stop_codon": true,
+      "last_codon": "TGA"
+    },
+    "gfp-6413": {
+      "represented_once": true,
+      "fragment_count": 4,
+      "fragments": [
+        "gfp-6413_A",
+        "gfp-6413_B",
+        "gfp-6413_C",
+        "gfp-6413_D"
+      ],
+      "frag_lengths": [
+        300,
+        300,
+        300,
+        300
+      ],
+      "target_len": 752,
+      "target_gc_pct": 49.34,
+      "union_coverage_bp": 752,
+      "coverage_ratio": 1.0,
+      "in_order_tiling": true,
+      "junction_overlaps": [
+        4,
+        5,
+        4
+      ],
+      "starts_atg": false,
+      "ends_stop_codon": true,
+      "last_codon": "TGA"
+    }
+  },
+  "discrepancies": [
+    {
+      "target": "ALL",
+      "field": "starts_atg",
+      "observation": "No approved FASTA record begins with ATG; these are coding-region sequences without an upstream start codon. Reconstruction coverage is complete regardless; flagged as informational, not a design failure."
+    }
+  ],
+  "artifacts": {
+    "oligo_order_csv": "omega_output/oligo_order.csv",
+    "optimization_results_csv": "omega_output/optimization_results.csv",
+    "pool_stats_csv": "omega_output/pool_stats.csv",
+    "experiment_details_txt": "omega_output/experiment_details.txt",
+    "oligo_design_json": "omega_output/oligo_design.json",
+    "target_to_oligo_mapping_csv": "omega_output/target_to_oligo_mapping.csv"
+  }
+}

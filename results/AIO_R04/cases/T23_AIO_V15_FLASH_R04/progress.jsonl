@@ -1,0 +1,9 @@
+{"at_utc": "2026-12-03T13:13:19.257494+00:00", "stage": "test storage prepared, no application process or Run", "published_tcp_ports": 0}
+{"at_utc": "2026-12-03T13:13:27.365322+00:00", "stage": "isolated services started", "published_tcp_ports": 0}
+{"at_utc": "2026-12-03T13:13:33.676071+00:00", "stage": "allowlisted inputs uploaded and restored with matching digests", "run_submissions": 0, "session_id": "cc645dfa-d38f-4521-af22-4f31512676e4"}
+{"at_utc": "2026-12-03T13:13:39.105970+00:00", "stage": "worker claiming original Run", "run_id": "8505cfef-bde7-43f2-b2b8-fc48b8beb440"}
+{"at_utc": "2026-12-03T13:14:09.137462+00:00", "stage": "observing real Run", "run_id": "8505cfef-bde7-43f2-b2b8-fc48b8beb440", "status": "running", "latest_db_event": {"seq": 19, "event_type": "step_updated", "tool_name": null}, "pending_checks": []}
+{"at_utc": "2026-12-03T13:14:11.838078+00:00", "stage": "awaiting metadata-only native plan check", "run_id": "8505cfef-bde7-43f2-b2b8-fc48b8beb440", "plan_sha256": "e6ec191dfaef2ac6f8de85da23fd71e4ac45b4e580b6bdc5437a77b5a9701060"}
+{"at_utc": "2026-12-03T13:14:42.858556+00:00", "stage": "observing real Run", "run_id": "8505cfef-bde7-43f2-b2b8-fc48b8beb440", "status": "running", "latest_db_event": {"seq": 212, "event_type": "tool_call_end", "tool_name": "read_skill_file"}, "pending_checks": []}
+{"at_utc": "2026-12-03T13:15:12.887452+00:00", "stage": "observing real Run", "run_id": "8505cfef-bde7-43f2-b2b8-fc48b8beb440", "status": "running", "latest_db_event": {"seq": 225, "event_type": "todo_upsert", "tool_name": null}, "pending_checks": []}
+{"at_utc": "2026-12-03T13:15:24.964211+00:00", "stage": "observation closed", "run_id": "8505cfef-bde7-43f2-b2b8-fc48b8beb440", "status": "completed"}

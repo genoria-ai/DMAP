@@ -1,0 +1,102 @@
+{
+  "schema_version": "skill_execution_contract.v1",
+  "skill_name": "manual-sop-to-device-sop",
+  "tool_boundary": "extend_declared",
+  "required_tools": [
+    "read_skill_file",
+    "run_command",
+    "download_file_from_server_to_sandbox",
+    "upload_file_from_sandbox_to_server",
+    "request_expert_review"
+  ],
+  "optional_tools": [],
+  "forbidden_tools": [
+    "run_code"
+  ],
+  "run_command": {
+    "entrypoints": [
+      {
+        "path": "scripts/compile_strict_pca_action_manifest.py",
+        "allowed_options": [
+          "--workspace",
+          "--stage1-bundle",
+          "--stage1-review-result",
+          "--parameter-manifest",
+          "--manual-sop",
+          "--hardware-binding",
+          "--action-draft"
+        ],
+        "required_options": [
+          "--workspace",
+          "--stage1-bundle",
+          "--stage1-review-result",
+          "--parameter-manifest",
+          "--manual-sop",
+          "--hardware-binding",
+          "--action-draft"
+        ],
+        "argv_template": [
+          "--workspace",
+          "/home/user/bucket",
+          "--stage1-bundle",
+          "{stage_bundle_manifest}",
+          "--stage1-review-result",
+          "{review_result}",
+          "--parameter-manifest",
+          "{protocol_parameter_manifest}",
+          "--manual-sop",
+          "{manual_sop}",
+          "--hardware-binding",
+          "{hardware_binding}",
+          "--action-draft",
+          "{protocol_action_draft}"
+        ]
+      }
+    ],
+    "shell_policy": "strict",
+    "trusted_inputs": {
+      "stage": "stage2_manual_to_device_sop",
+      "bindings": [
+        {
+          "option": "--stage1-bundle",
+          "role": "stage_bundle_manifest"
+        },
+        {
+          "option": "--stage1-review-result",
+          "role": "review_result"
+        },
+        {
+          "option": "--parameter-manifest",
+          "role": "protocol_parameter_manifest"
+        },
+        {
+          "option": "--manual-sop",
+          "role": "manual_sop"
+        },
+        {
+          "option": "--hardware-binding",
+          "role": "hardware_binding"
+        },
+        {
+          "option": "--action-draft",
+          "role": "protocol_action_draft"
+        }
+      ],
+      "implicit_roles": [],
+      "options": [
+        "--workspace",
+        "--stage1-bundle",
+        "--stage1-review-result",
+        "--parameter-manifest",
+        "--manual-sop",
+        "--hardware-binding",
+        "--action-draft",
+        "--output-dir"
+      ],
+      "requires_context": true,
+      "forbidden_options": [],
+      "relation_checks": []
+    },
+    "lineage_checks": []
+  }
+}

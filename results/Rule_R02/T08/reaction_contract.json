@@ -1,0 +1,30 @@
+{
+  "reactions": [
+    {
+      "id": "reaction_001",
+      "prepared_insert_pool_target_ids": [
+        "gfp-712",
+        "gfp-3056",
+        "gfp-6636",
+        "gfp-5390",
+        "gfp-6413"
+      ],
+      "reagents_uL": {
+        "purified_insert_product": 5,
+        "plasmid_vector": 5,
+        "GoldenGate_mix": 10
+      },
+      "total_uL": 20
+    }
+  ],
+  "insert_input_type": "prepared amplified, corrected and purified insert pool",
+  "vector": "pET-28a(+) in the manuscript; verify approved lot and concentration before execution",
+  "source": "Supplementary_Material.docx, Supplementary Table S2, OMEGA Assembly Protocol, GoldenGate Assembly rows 40-42; redesigned target IDs from Table S7",
+  "unresolved_physical_details": [
+    "actual purified insert stock ID and volume",
+    "vector and mix stock IDs and available volumes",
+    "deck and well map",
+    "device adapter and API profile"
+  ],
+  "device_details": "unresolved: no hardware execution or vendor script claimed"
+}

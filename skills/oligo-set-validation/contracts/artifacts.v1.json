@@ -1,0 +1,29 @@
+{
+  "schema_version": "skill_artifacts.v1",
+  "skill_name": "oligo-set-validation",
+  "artifacts": [
+    {
+      "id": "oligo_validation_report",
+      "artifact_type": "oligo_validation_report",
+      "stage": "design",
+      "path_match": {
+        "exact_names": [
+          "oligo_validation_report.json",
+          "oligo_validation_batch.json"
+        ]
+      },
+      "content_match": {
+        "all": [
+          {
+            "field_path": [
+              "schema_version"
+            ],
+            "equals": [
+              "oligo_validation_batch.v1"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

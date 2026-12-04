@@ -1,0 +1,8 @@
+{"at_utc": "2026-12-03T10:44:30.848414+00:00", "stage": "test storage prepared, no application process or Run", "published_tcp_ports": 0}
+{"at_utc": "2026-12-03T10:44:39.043380+00:00", "stage": "isolated services started", "published_tcp_ports": 0}
+{"at_utc": "2026-12-03T10:44:45.265586+00:00", "stage": "allowlisted inputs uploaded and restored with matching digests", "run_submissions": 0, "session_id": "cb95280a-fbaf-498e-9dfa-b804d777f18c"}
+{"at_utc": "2026-12-03T10:44:50.691355+00:00", "stage": "worker claiming original Run", "run_id": "70714f9d-dc33-4b59-8de9-d2f7ab06b320"}
+{"at_utc": "2026-12-03T10:45:17.328259+00:00", "stage": "awaiting metadata-only native plan check", "run_id": "70714f9d-dc33-4b59-8de9-d2f7ab06b320", "plan_sha256": "3680c5026fd6f6d8e173320d23e7ad597262ccfd9fa79d1bfe531a0a22742be8"}
+{"at_utc": "2026-12-03T10:45:48.350466+00:00", "stage": "observing real Run", "run_id": "70714f9d-dc33-4b59-8de9-d2f7ab06b320", "status": "running", "latest_db_event": {"seq": 188, "event_type": "tool_call_end", "tool_name": "inspect_uploaded_inputs"}, "pending_checks": []}
+{"at_utc": "2026-12-03T10:46:18.359066+00:00", "stage": "observing real Run", "run_id": "70714f9d-dc33-4b59-8de9-d2f7ab06b320", "status": "running", "latest_db_event": {"seq": 198, "event_type": "step_updated", "tool_name": null}, "pending_checks": []}
+{"at_utc": "2026-12-03T10:46:23.253936+00:00", "stage": "observation closed", "run_id": "70714f9d-dc33-4b59-8de9-d2f7ab06b320", "status": "completed"}

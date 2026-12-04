@@ -1,0 +1,97 @@
+{
+  "schema_version": "skill_execution_contract.v1",
+  "skill_name": "dnachisel-optimizer",
+  "tool_boundary": "extend_declared",
+  "required_tools": [
+    "read_skill_file",
+    "run_command"
+  ],
+  "optional_tools": [
+    "download_file_from_server_to_sandbox",
+    "upload_file_from_sandbox_to_server",
+    "request_expert_review"
+  ],
+  "forbidden_tools": [
+    "run_code"
+  ],
+  "run_command": {
+    "activation": "assigned",
+    "entrypoint_scope": "exclusive",
+    "entrypoints": [
+      {
+        "path": "scripts/codon_optimize.py",
+        "allowed_options": [
+          "--input",
+          "--organism",
+          "--gc-min",
+          "--gc-max",
+          "--gc-window",
+          "--output",
+          "--report",
+          "--avoid-enzymes",
+          "--homopolymer",
+          "--seed"
+        ],
+        "required_options": [
+          "--input",
+          "--organism",
+          "--output"
+        ],
+        "argv_template": [
+          "--input",
+          "/home/user/bucket/{sequence_output_slug}_sequence_identity_approved.json",
+          "--organism",
+          "{confirmed_expression_host}",
+          "--output",
+          "/home/user/bucket/{sequence_output_slug}_optimized.fasta"
+        ],
+        "exact_cli_bindings": [
+          {
+            "option": "--organism",
+            "input_field": "confirmed_expression_host"
+          }
+        ],
+        "binding_scope": {
+          "workflow": "gene-assembly-workflow",
+          "phase_id": "codon-optimization"
+        }
+      },
+      {
+        "path": "scripts/validate_optimization.py",
+        "allowed_options": [
+          "--input",
+          "--original"
+        ],
+        "required_options": [
+          "--input"
+        ],
+        "argv_template": [
+          "--input",
+          "/home/user/bucket/{sequence_output_slug}_optimized.json"
+        ],
+        "binding_scope": {
+          "workflow": "gene-assembly-workflow",
+          "phase_id": "codon-optimization"
+        }
+      }
+    ],
+    "shell_policy": "strict",
+    "lineage_checks": [
+      {
+        "kind": "approved_sequence_identity",
+        "workflow": "gene-assembly-workflow",
+        "phase_id": "codon-optimization",
+        "optimizer_entrypoint": "codon_optimize.py",
+        "validator_entrypoint": "validate_optimization.py",
+        "input_option": "--input",
+        "organism_option": "--organism",
+        "output_option": "--output",
+        "output_suffixes": [
+          ".fa",
+          ".fasta",
+          ".fna"
+        ]
+      }
+    ]
+  }
+}

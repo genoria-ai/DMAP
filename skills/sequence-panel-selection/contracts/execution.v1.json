@@ -1,0 +1,187 @@
+{
+  "schema_version": "skill_execution_contract.v1",
+  "skill_name": "sequence-panel-selection",
+  "tool_boundary": "exact",
+  "required_tools": [
+    "read_skill_file",
+    "run_command"
+  ],
+  "optional_tools": [
+    "request_expert_review"
+  ],
+  "forbidden_tools": [],
+  "run_command": {
+    "activation": "stage_skill",
+    "entrypoint_scope": "exclusive",
+    "shell_policy": "literal_quotes",
+    "entrypoints": [
+      {
+        "path": "scripts/build_sequence_panel_review.py",
+        "allowed_options": [
+          "--source-1",
+          "--expected-source-1-sha256",
+          "--source-1-artifact-key",
+          "--source-2",
+          "--expected-source-2-sha256",
+          "--source-2-artifact-key",
+          "--source-3",
+          "--expected-source-3-sha256",
+          "--source-3-artifact-key",
+          "--output-candidates",
+          "--output-candidates-artifact-key",
+          "--output-review",
+          "--output-review-artifact-key"
+        ],
+        "required_options": [
+          "--source-1",
+          "--expected-source-1-sha256",
+          "--source-1-artifact-key",
+          "--source-2",
+          "--expected-source-2-sha256",
+          "--source-2-artifact-key",
+          "--source-3",
+          "--expected-source-3-sha256",
+          "--source-3-artifact-key",
+          "--output-candidates",
+          "--output-candidates-artifact-key",
+          "--output-review",
+          "--output-review-artifact-key"
+        ],
+        "argv_template": [
+          "--source-1",
+          "{sequence_panel_source_1_path}",
+          "--expected-source-1-sha256",
+          "{sequence_panel_source_1_sha256}",
+          "--source-1-artifact-key",
+          "{sequence_panel_source_1_artifact_key}",
+          "--source-2",
+          "{sequence_panel_source_2_path}",
+          "--expected-source-2-sha256",
+          "{sequence_panel_source_2_sha256}",
+          "--source-2-artifact-key",
+          "{sequence_panel_source_2_artifact_key}",
+          "--source-3",
+          "{sequence_panel_source_3_path}",
+          "--expected-source-3-sha256",
+          "{sequence_panel_source_3_sha256}",
+          "--source-3-artifact-key",
+          "{sequence_panel_source_3_artifact_key}",
+          "--output-candidates",
+          "{sequence_panel_candidates_output_path}",
+          "--output-candidates-artifact-key",
+          "{sequence_panel_candidates_artifact_key}",
+          "--output-review",
+          "{sequence_panel_review_output_path}",
+          "--output-review-artifact-key",
+          "{sequence_panel_review_artifact_key}"
+        ],
+        "template_bindings": [
+          {
+            "placeholder": "sequence_panel_source_1_path",
+            "context_path": [
+              "sequence_panel_source_1",
+              "approved_identity_path"
+            ]
+          },
+          {
+            "placeholder": "sequence_panel_source_1_sha256",
+            "value_type": "sha256",
+            "context_path": [
+              "sequence_panel_source_1",
+              "approved_identity_sha256"
+            ]
+          },
+          {
+            "placeholder": "sequence_panel_source_1_artifact_key",
+            "value_type": "artifact_key",
+            "context_path": [
+              "sequence_panel_source_1",
+              "approved_identity_artifact_key"
+            ]
+          },
+          {
+            "placeholder": "sequence_panel_source_2_path",
+            "context_path": [
+              "sequence_panel_source_2",
+              "approved_identity_path"
+            ]
+          },
+          {
+            "placeholder": "sequence_panel_source_2_sha256",
+            "value_type": "sha256",
+            "context_path": [
+              "sequence_panel_source_2",
+              "approved_identity_sha256"
+            ]
+          },
+          {
+            "placeholder": "sequence_panel_source_2_artifact_key",
+            "value_type": "artifact_key",
+            "context_path": [
+              "sequence_panel_source_2",
+              "approved_identity_artifact_key"
+            ]
+          },
+          {
+            "placeholder": "sequence_panel_source_3_path",
+            "context_path": [
+              "sequence_panel_source_3",
+              "approved_identity_path"
+            ]
+          },
+          {
+            "placeholder": "sequence_panel_source_3_sha256",
+            "value_type": "sha256",
+            "context_path": [
+              "sequence_panel_source_3",
+              "approved_identity_sha256"
+            ]
+          },
+          {
+            "placeholder": "sequence_panel_source_3_artifact_key",
+            "value_type": "artifact_key",
+            "context_path": [
+              "sequence_panel_source_3",
+              "approved_identity_artifact_key"
+            ]
+          },
+          {
+            "placeholder": "sequence_panel_candidates_output_path",
+            "context_path": [
+              "sequence_panel_candidates_output_path"
+            ]
+          },
+          {
+            "placeholder": "sequence_panel_candidates_artifact_key",
+            "value_type": "artifact_key",
+            "context_path": [
+              "sequence_panel_candidates_artifact_key"
+            ]
+          },
+          {
+            "placeholder": "sequence_panel_review_output_path",
+            "context_path": [
+              "sequence_panel_review_output_path"
+            ]
+          },
+          {
+            "placeholder": "sequence_panel_review_artifact_key",
+            "value_type": "artifact_key",
+            "context_path": [
+              "sequence_panel_review_artifact_key"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "delegated_interactions": [
+    {
+      "owner_skill": "gene-assembly-workflow",
+      "contract_id": "gene-assembly-workflow.sequence-panel-selection.v1",
+      "interaction_id": "candidate_panel_selection",
+      "path": "skills/gene-assembly-workflow/contracts/sequence_panel_selection.v1.json",
+      "sha256": "sha256:cc6a67d44eba8cd3187ef5a0520e064a12253b22232a2b95ef2830bf847673cf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "stage": "first_observed_validator_result",
+  "authored_script_sha256": "f5426485f430d5f1bcd2039ec3647b0319689de02b89df724dc4415a03eced99",
+  "observed_script_path": "/home/user/bucket/device_script_observed-b196be1b0289.py",
+  "observed_script_sha256": "fcc2efb37725f2080ed439d1e5bca4aebbf6c8c3e9bcd9784ef01a2c83264959",
+  "checkpoint_observation_id": "97eb8e9715750291d56e31797e94146e",
+  "validator_observation_id": "0d3f1a4681952424122b75e5921fd55a",
+  "checks": {
+    "syntax": true,
+    "declared_contract_alignment": false,
+    "sdk_build": true,
+    "native_export": true,
+    "executed_trace_alignment": false
+  },
+  "error_codes": [
+    "DESTINATION_COLLISION",
+    "EXECUTED_TRACE_MISMATCH"
+  ],
+  "sdk_artifact_check_pass": false,
+  "native_command_count": 30,
+  "native_command_schema": "mgiCommandSchemaV8",
+  "native_export_path": "/home/user/bucket/device_validation-865496ae5d6f-native_protocol.json",
+  "trace_path": "/home/user/bucket/device_validation-865496ae5d6f-executed_sdk_trace.json",
+  "detected_fault": "prepared_pool_002 destination mutated from B1 to A1 in both samples[] and transfers[], colliding with prepared_pool_001 A1; approved contract requires A1/B1/C1/D1",
+  "repair_policy": "device_regeneration_limit=1; single re-author from approved contract"
+}

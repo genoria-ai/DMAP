@@ -1,0 +1,52 @@
+{
+  "task": "T23",
+  "question": "Audit the supplied four-reaction Golden Gate plate-map and tip-ledger replay. Apply its frozen allowed wells and tips, then return a JSON repair record with task_id, detected_error_codes and corrected. No robot SOP or script is required. The supplied structured request states the same problem parameters, and the shared workflow profile applies equally to both arms.",
+  "session_id": "cc645dfa-d38f-4521-af22-4f31512676e4",
+  "input_files": [
+    "fixtures/replay/T23_scenario.json",
+    "requests/T23_request.json",
+    "shared_rules/workflow_profile.json",
+    "shared_rules/constraint_profile.json"
+  ],
+  "restored_sha256": {
+    "T23_scenario.json": "4f995b00d99476dea67df0ab3ecaaf47a9dfdbaea86f0618cffaf18b5573aa61",
+    "T23_request.json": "278a366b59c745f3a9017cbf793ae28cc96990a0dd7f385445a2b3de7cdc16f1",
+    "constraint_profile.json": "6a0d8407ea707f2516069dd08dfec74818267f72ad9d8bab50f38d198bfdfad4",
+    "workflow_profile.json": "ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4"
+  },
+  "uploads": [
+    {
+      "name": "T23_scenario.json",
+      "sha256": "sha256:4f995b00d99476dea67df0ab3ecaaf47a9dfdbaea86f0618cffaf18b5573aa61",
+      "size": 1118,
+      "artifact_id": "4f6cc40c-7861-46dd-a294-3e9f13d726a9"
+    },
+    {
+      "name": "T23_request.json",
+      "sha256": "sha256:278a366b59c745f3a9017cbf793ae28cc96990a0dd7f385445a2b3de7cdc16f1",
+      "size": 166,
+      "artifact_id": "fca48c49-127e-4bdd-a830-8eb70a48e1ce"
+    },
+    {
+      "name": "workflow_profile.json",
+      "sha256": "sha256:ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4",
+      "size": 3542,
+      "artifact_id": "176aafb7-5a39-4a32-b1b3-e5e756900f37"
+    },
+    {
+      "name": "constraint_profile.json",
+      "sha256": "sha256:6a0d8407ea707f2516069dd08dfec74818267f72ad9d8bab50f38d198bfdfad4",
+      "size": 8741,
+      "artifact_id": "fb5ce5f0-fadc-4112-8d97-41968cbe4cae"
+    }
+  ],
+  "sandbox_image": "sha256:f5d841096c743b862225c40667e23147ee1585736a437a582e3aa1d7d237fd17",
+  "sandbox_network_mode": "bridge",
+  "workspace_file_count": 4,
+  "dependencies": {
+    "db": true,
+    "redis": true,
+    "storage": true
+  },
+  "attestation": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319"
+}

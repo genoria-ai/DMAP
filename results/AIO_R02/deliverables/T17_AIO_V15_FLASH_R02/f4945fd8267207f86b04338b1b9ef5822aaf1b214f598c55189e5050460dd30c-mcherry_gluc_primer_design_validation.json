@@ -1,0 +1,149 @@
+{
+  "status": "warn",
+  "summary": "10/12 checks passed",
+  "checks": [
+    {
+      "name": "target_reconstruction",
+      "pass": true,
+      "severity": "error",
+      "message": "Ordered F/R oligos reconstruct the declared target",
+      "value": {
+        "status": "verified",
+        "length": 717,
+        "sha256": "sha256:b1bb99da60d83264f625fc3796b09b56c44f7e51521501a0694deddedf52d189"
+      },
+      "threshold": "length and sha256 match target"
+    },
+    {
+      "name": "primer_set_identity",
+      "pass": true,
+      "severity": "error",
+      "message": "Primer set hash matches design",
+      "value": "sha256:ec4b748e09285358ff51eee141f51b610e8c7c0e7d384a1e03600e7dc3beb3ab",
+      "threshold": "sha256:ec4b748e09285358ff51eee141f51b610e8c7c0e7d384a1e03600e7dc3beb3ab"
+    },
+    {
+      "name": "vector_homology_binding",
+      "pass": true,
+      "severity": "warning",
+      "message": "No vector homology tails requested for this primer design",
+      "value": "not_requested",
+      "threshold": "required only for a vector-cloning design"
+    },
+    {
+      "name": "tm_minimum",
+      "pass": true,
+      "severity": "error",
+      "message": "All Tm >= 55.0C (min=67.8C)",
+      "value": 67.8,
+      "threshold": ">=55C"
+    },
+    {
+      "name": "tm_stdev",
+      "pass": true,
+      "severity": "warning",
+      "message": "oligo Tm stdev = 2.4C",
+      "value": 2.37,
+      "threshold": "<3C"
+    },
+    {
+      "name": "overlap_range",
+      "pass": false,
+      "severity": "warning",
+      "message": "Overlaps: 14-28bp (2 outside 15-35); orientations={'target_reverse_complement': 9, 'source_reverse_complement': 8}",
+      "value": {
+        "min": 14,
+        "max": 28,
+        "orientations": {
+          "target_reverse_complement": 9,
+          "source_reverse_complement": 8
+        }
+      },
+      "threshold": "15-35bp recommended, 18-27bp ideal"
+    },
+    {
+      "name": "dimer_free_energy",
+      "pass": false,
+      "severity": "warning",
+      "message": "Worst non-overlap complement=9bp ~-13.5 kcal/mol (P8-P11)",
+      "value": -13.5,
+      "threshold": "pass <8bp, warning 8-11bp, error >=12bp"
+    },
+    {
+      "name": "primer_length_range",
+      "pass": true,
+      "severity": "error",
+      "message": "Lengths: 51-60bp",
+      "value": {
+        "min": 51,
+        "max": 60,
+        "annealing_min": 51,
+        "annealing_max": 60
+      },
+      "threshold": "annealing 15-60bp; synthesized <= 60bp"
+    },
+    {
+      "name": "design_parameter_conformance",
+      "pass": true,
+      "severity": "error",
+      "message": "All annealing lengths conform to the requested design interval",
+      "value": {
+        "requested_min": 15,
+        "requested_max": 60,
+        "observed_min": 51,
+        "observed_max": 60,
+        "nonconforming_primer_indexes": []
+      },
+      "threshold": "15-60bp annealing"
+    },
+    {
+      "name": "gc_content_range",
+      "pass": true,
+      "severity": "warning",
+      "message": "GC: 40%-58%",
+      "value": {
+        "min": 0.4,
+        "max": 0.583
+      },
+      "threshold": "0.40-0.60"
+    },
+    {
+      "name": "hamming_distance",
+      "pass": true,
+      "severity": "warning",
+      "message": "Min Hamming distance: 30bp",
+      "value": 30,
+      "threshold": ">=8bp"
+    },
+    {
+      "name": "assembly_feasibility",
+      "pass": true,
+      "severity": "error",
+      "message": "18 primers for 717bp gene",
+      "value": {
+        "primer_count": 18,
+        "gene_length": 717
+      },
+      "threshold": ">=2 primers, gene > 0bp"
+    }
+  ],
+  "pass_count": 10,
+  "fail_count": 0,
+  "warn_count": 2,
+  "sequence_reconstruction": {
+    "status": "verified",
+    "reason": "ordered_oligos_reconstruct_target",
+    "length": 717,
+    "sha256": "sha256:b1bb99da60d83264f625fc3796b09b56c44f7e51521501a0694deddedf52d189"
+  },
+  "primer_set_sha256": "sha256:ec4b748e09285358ff51eee141f51b610e8c7c0e7d384a1e03600e7dc3beb3ab",
+  "output_artifacts": [
+    {
+      "role": "validated_primer_design",
+      "path": "/home/user/bucket/mcherry_gluc_primer_design.json",
+      "sha256": "sha256:f6ffe68d89bf9e35c982b210d8d7671d179e94cc6faea39a6f54abd3ca6300c2",
+      "schema_version": "primerize_pca.v1"
+    }
+  ],
+  "error": null
+}

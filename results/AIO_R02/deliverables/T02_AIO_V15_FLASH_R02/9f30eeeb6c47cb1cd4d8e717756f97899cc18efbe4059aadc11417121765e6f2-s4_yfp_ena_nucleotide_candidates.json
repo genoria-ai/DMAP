@@ -1,0 +1,72 @@
+{
+  "status": "success",
+  "provider": "ena",
+  "database": "ena_sequence",
+  "query": "S4 YFP",
+  "requested_target_raw": "S4 YFP",
+  "identity_term": "S4 YFP",
+  "organism": "",
+  "effective_organism": "",
+  "search_intent": {
+    "schema_version": "target_intent.v1",
+    "requested_target_raw": "S4 YFP",
+    "identity_term": "S4 YFP",
+    "organism_term": null,
+    "accession_terms": [],
+    "gene_hint": "YFP",
+    "qualifiers": [],
+    "discovery_terms": [
+      "S4 YFP"
+    ],
+    "transforms": [
+      {
+        "kind": "gene_hint",
+        "source_text": "YFP",
+        "derived_value": "YFP",
+        "provenance": "lexical_transform"
+      }
+    ]
+  },
+  "requested_accessions": [],
+  "exact": false,
+  "term": "description=\"*S4 YFP*\"",
+  "effective_term": "description:\"S4 YFP\"",
+  "metadata_backend": "ebi_search",
+  "search_attempts": [
+    {
+      "backend": "ena_portal",
+      "status": "empty",
+      "term": "description=\"*S4 YFP*\"",
+      "result_count": 0,
+      "attempts": 1,
+      "max_attempts": 3,
+      "recovered_from_transient_failure": false
+    },
+    {
+      "backend": "ebi_search",
+      "status": "empty",
+      "term": "description:\"S4 YFP\"",
+      "result_count": 0,
+      "attempts": 1,
+      "max_attempts": 3,
+      "recovered_from_transient_failure": false
+    }
+  ],
+  "search_warnings": [],
+  "total_found": 0,
+  "portal_candidates_scanned": 0,
+  "metadata_candidates_scanned": 0,
+  "records": [],
+  "fetch_summary": {
+    "requested": 0,
+    "fetched": 0,
+    "annotated": 0,
+    "fasta_fallback": 0,
+    "skipped": 0,
+    "failures": []
+  },
+  "error": null,
+  "output_files": {
+    "main": "/home/user/bucket/s4_yfp_ena_nucleotide_candidates.json"
+  }
+}

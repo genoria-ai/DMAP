@@ -1,0 +1,16 @@
+{
+  "task_id": "T11",
+  "request_schema": "dmap-rule-request-1",
+  "goal": "device_workflow",
+  "method": "PCA",
+  "include_design": false,
+  "inputs": {
+    "sequence": "fixtures/S4_PCA_5targets.fasta",
+    "device_profile": "shared_rules/device_profile.json",
+    "approved_contract": "device_contracts/T11_approved_contract.json"
+  },
+  "select_ids": [
+    "mCherry"
+  ],
+  "replicates": 1
+}

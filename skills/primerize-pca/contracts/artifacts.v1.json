@@ -1,0 +1,30 @@
+{
+  "schema_version": "skill_artifacts.v1",
+  "skill_name": "primerize-pca",
+  "artifacts": [
+    {
+      "id": "primer_design",
+      "artifact_type": "primer_design",
+      "stage": "design",
+      "path_match": {
+        "name_globs": [
+          "*_primer_design.json",
+          "*_primers.csv"
+        ]
+      },
+      "content_match": {
+        "all": [
+          {
+            "field_path": [
+              "schema_version"
+            ],
+            "equals": [
+              "primerize_pca.v1",
+              "primerize_pca.v2"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

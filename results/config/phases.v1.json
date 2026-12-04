@@ -1,0 +1,1067 @@
+{
+  "schema_version": "gene_assembly.phase_contracts.v1",
+  "workflow": "gene-assembly-workflow",
+  "default_tools": [
+    "read_skill_file",
+    "run_command",
+    "download_file_from_server_to_sandbox",
+    "upload_file_from_sandbox_to_server",
+    "request_expert_review"
+  ],
+  "planner_binding": {
+    "schema_version": "gene_assembly.planner_binding.v1",
+    "required_planning_documents": [
+      "SKILL.md",
+      "references/planning-decision-criteria.md"
+    ],
+    "runtime_owned_fields": [
+      "workflow",
+      "workflow_instance_id",
+      "workflow_run_id",
+      "phase01_uniprot_route",
+      "phase_name",
+      "phase_index",
+      "phase_total",
+      "stage",
+      "stage_skill",
+      "todo_type",
+      "tools",
+      "expected_outputs",
+      "status",
+      "phase_status",
+      "plan_only",
+      "phase_contract_binding"
+    ],
+    "semantic_context": {
+      "target_fields": [
+        "requested_target",
+        "targets"
+      ],
+      "workflow_scope_field": "workflow_scope",
+      "workflow_scope_source_field": "workflow_scope_source",
+      "allowed_workflow_scopes": [
+      "assembly_only",
+      "vector_frame_only",
+      "full_alphatool",
+      "optimize_only"
+      ],
+      "assembly_mode_field": "assembly_mode",
+      "allowed_assembly_modes": [
+        "gene_only_pca",
+        "gene_only_omega",
+        "vector_cloning"
+      ],
+      "assembly_mode_source_field": "assembly_mode_source",
+      "construct_type_field": "construct_type",
+      "allowed_construct_types": [
+        "single_gene",
+        "multiple_genes",
+        "variant_library",
+        "repeated_constructs",
+        "mixed_constructs"
+      ],
+      "semantic_dimensions": {
+        "workflow_scope": {
+          "context_field": "workflow_scope",
+          "allowed_values": [
+            "assembly_only",
+            "vector_frame_only",
+            "full_alphatool",
+            "optimize_only"
+          ],
+          "source_field": "workflow_scope_source",
+          "source_exact_values": [
+            "explicit_request",
+            "product_default"
+          ],
+          "source_clarification_prefix": "clarification:",
+          "default": {
+            "value": "full_alphatool",
+            "source": "product_default"
+          }
+        },
+        "assembly_mode": {
+          "context_field": "assembly_mode",
+          "allowed_values": [
+            "gene_only_pca",
+            "gene_only_omega",
+            "vector_cloning"
+          ],
+          "source_field": "assembly_mode_source",
+          "source_exact_values": [
+            "explicit_request",
+            "controller_contract"
+          ],
+          "source_clarification_prefix": "clarification:"
+        },
+        "construct_type": {
+          "context_field": "construct_type",
+          "allowed_values": [
+            "single_gene",
+            "multiple_genes",
+            "variant_library",
+            "repeated_constructs",
+            "mixed_constructs"
+          ]
+        }
+      },
+      "ordinary_question_context_keys": [
+        "vector_source",
+        "host",
+        "expression_host",
+        "host_confirmation",
+        "host_selection",
+        "expression_host_selection",
+        "expression_host_confirmation"
+      ],
+      "single_target_todo_inheritance": true,
+      "multi_target_todo_policy": "exactly_one_explicit_target"
+    },
+    "phase_selection": {
+      "policy": "exactly_one_manifest_phase_per_todo",
+      "disambiguation_field": "phase_id",
+      "combine_distinct_phases": false
+    },
+    "auxiliary_todos": [
+      {
+        "todo_type": "sequence_panel_selection",
+        "stage": "sequence_panel_selection",
+        "stage_skill": "sequence-panel-selection",
+        "skills": [
+          "sequence-panel-selection"
+        ],
+        "tools": [
+          "read_skill_file",
+          "run_command",
+          "request_expert_review"
+        ],
+        "review_type": "sequence_selection",
+        "expected_outputs": [
+          "sequence_panel_selection_receipt"
+        ],
+        "phase_policy": "control_only_no_phase",
+        "activation": {
+          "context_flag": "sequence_panel_requested",
+          "required_value": true,
+          "source_field": "sequence_panel_request_source",
+          "source_value": "explicit_request"
+        },
+        "context_bindings": {
+          "selection_control_only": true,
+          "phase_policy": "control_only_no_phase"
+        },
+        "ordering": {
+          "after_each_target_phase_id": "sequence-identity:multisource",
+          "before_phase_id": "host-confirmation",
+          "minimum_completed_targets": 3,
+          "input_artifact_schema_version": "sequence_panel_candidates.v1"
+        }
+      }
+    ],
+    "cross_workflow_controller": {
+      "workflow": "lab-automation-workflow",
+      "entry_contract_path": "skills/lab-automation-workflow/contracts/workflow.json",
+      "gene_plan_terminal_phase_id": "oligo-order-review",
+      "materialization_policy": "controller_current_phase_only"
+    },
+    "route_requirements": [
+      {
+        "route_id": "assembly_only_gene_only_pca",
+        "choice_values": [
+          "assembly_only_gene_only_pca"
+        ],
+        "when": {
+          "workflow_scope": "assembly_only",
+          "assembly_mode": "gene_only_pca"
+        },
+        "required_phase_ids": [
+          "sequence-identity:multisource",
+          "host-confirmation",
+          "codon-optimization",
+          "assembly-primer-design",
+          "error-correction",
+          "oligo-order-review"
+        ],
+        "exact_ordered_phase_ids": [
+          "sequence-identity:multisource",
+          "host-confirmation",
+          "codon-optimization",
+          "assembly-primer-design",
+          "error-correction",
+          "oligo-order-review"
+        ]
+      },
+      {
+        "route_id": "assembly_only_gene_only_omega",
+        "choice_values": [
+          "assembly_only_gene_only_omega",
+          "omega_design_only"
+        ],
+        "when": {
+          "workflow_scope": "assembly_only",
+          "assembly_mode": "gene_only_omega"
+        },
+        "required_phase_ids": [
+          "variant-library:assembly"
+        ],
+        "exact_ordered_phase_ids": [
+          "variant-library:assembly"
+        ]
+      },
+      {
+        "route_id": "assembly_only_vector_cloning",
+        "choice_values": [
+          "full_assembly_only_vector_cloning",
+          "assembly_only_vector_cloning"
+        ],
+        "when": {
+          "workflow_scope": "assembly_only",
+          "assembly_mode": "vector_cloning"
+        },
+        "required_phase_ids": [
+          "sequence-identity:multisource",
+          "host-confirmation",
+          "codon-optimization",
+          "vector-frame-validation",
+          "assembly-primer-design",
+          "error-correction",
+          "oligo-order-review"
+        ],
+        "exact_ordered_phase_ids": [
+          "sequence-identity:multisource",
+          "host-confirmation",
+          "codon-optimization",
+          "vector-frame-validation",
+          "assembly-primer-design",
+          "error-correction",
+          "oligo-order-review"
+        ]
+      },
+      {
+        "route_id": "vector_frame_only_vector_cloning",
+        "terminal_phase_id": "vector-frame-validation",
+        "choice_values": [
+          "stop_after_vector_frame_validation",
+          "stop_after_vector_and_insert_frame_validation",
+          "stop_at_identity_and_vector_validation_only",
+          "vector_frame_only_vector_cloning"
+        ],
+        "when": {
+          "workflow_scope": "vector_frame_only",
+          "assembly_mode": "vector_cloning"
+        },
+        "required_phase_ids": [
+          "sequence-identity:multisource",
+          "host-confirmation",
+          "codon-optimization",
+          "vector-frame-validation",
+          "assembly-primer-design",
+          "error-correction",
+          "oligo-order-review"
+        ],
+        "exact_ordered_phase_ids": [
+          "sequence-identity:multisource",
+          "host-confirmation",
+          "codon-optimization",
+          "vector-frame-validation",
+          "assembly-primer-design",
+          "error-correction",
+          "oligo-order-review"
+        ]
+      },
+      {
+        "route_id": "full_alphatool_vector_cloning",
+        "choice_values": [
+          "full_alphatool_vector_cloning",
+          "proceed_with_full_vector_cloning"
+        ],
+        "when": {
+          "workflow_scope": "full_alphatool",
+          "assembly_mode": "vector_cloning"
+        },
+        "required_phase_ids": [
+          "sequence-identity:multisource",
+          "host-confirmation",
+          "codon-optimization",
+          "vector-frame-validation",
+          "assembly-primer-design",
+          "error-correction",
+          "oligo-order-review"
+        ],
+        "exact_ordered_phase_ids": [
+          "sequence-identity:multisource",
+          "host-confirmation",
+          "codon-optimization",
+          "vector-frame-validation",
+          "assembly-primer-design",
+          "error-correction",
+          "oligo-order-review"
+        ]
+      },
+      {
+        "route_id": "optimize_only_codon",
+        "terminal_phase_id": "codon-optimization",
+        "choice_values": [
+          "optimize_only_codon",
+          "codon_optimization_only",
+          "stop_before_oligo_design",
+          "stop_after_codon_optimization"
+        ],
+        "when": {
+          "workflow_scope": "optimize_only"
+        },
+        "required_phase_ids": [
+          "sequence-identity:multisource",
+          "host-confirmation",
+          "codon-optimization"
+        ],
+        "exact_ordered_phase_ids": [
+          "sequence-identity:multisource",
+          "host-confirmation",
+          "codon-optimization"
+        ]
+      }
+    ]
+  },
+  "phases": {
+    "sequence-identity:multisource": {
+      "stage_skill": "multi-source-sequence-search",
+      "skills": [
+        "multi-source-sequence-search"
+      ],
+      "todo_type": "sequence_search",
+      "stage": "search",
+      "review_type": "sequence_selection",
+      "expected_outputs": [
+        "sequence_identity",
+        "sequence_candidates",
+        "sequence_review_payload",
+        "reference_fasta"
+      ],
+      "context_bindings": {
+        "requires_sequence_selection_review": true,
+        "sequence_resolution_mode": "discovery_candidates",
+        "sequence_phase_role": "initial_discovery"
+      },
+      "command_contracts": {
+        "sequence_identity_command_contract": {
+          "uploaded_input_route": {
+            "source_route": "uploaded_inventory",
+            "sequence_phase_role": "uploaded_identity",
+            "sequence_resolution_mode": "legacy",
+            "canonical_entrypoint_order": ["resolve_multisource_identity.py"]
+          },
+          "canonical_entrypoint_order": [
+            "search_uniprot.py",
+            "validate_search.py",
+            "resolve_uniprot_ena_crossrefs.py",
+            "search_ena_nucleotide.py",
+            "resolve_multisource_identity.py"
+          ],
+            "conditional_entrypoint_skips": [
+              {
+                "entrypoint": "resolve_uniprot_ena_crossrefs.py",
+                "when_context_equals": {
+                  "phase01_uniprot_route": "ena_direct"
+                }
+              },
+              {
+                "entrypoint": "search_uniprot.py",
+                "when_context_equals": {
+                  "sequence_phase_role": "selected_identity"
+                }
+              },
+              {
+                "entrypoint": "validate_search.py",
+                "when_context_equals": {
+                  "sequence_phase_role": "selected_identity"
+                }
+              }
+            ],
+          "review_source": "canonical_resolver_next_review",
+          "preserve_required_args_on_retry": true
+        }
+      }
+    },
+    "host-confirmation": {
+      "stage_skill": "host-confirmation",
+      "skills": [
+        "host-confirmation"
+      ],
+      "todo_type": "host_confirmation",
+      "stage": "host_confirmation",
+      "review_type": "host_confirmation",
+      "expected_outputs": [
+        "confirmed_expression_host"
+      ],
+      "tools": [
+        "request_expert_review"
+      ],
+      "context_bindings": {},
+      "command_contracts": {
+        "host_confirmation_contract": {
+          "authority": "explicit_current_workflow_review",
+          "capability_manifest": "dnachisel_optimizer.codon_table_hosts.v1",
+          "preselection_allowed": false
+        }
+      }
+    },
+    "codon-optimization": {
+      "stage_skill": "dnachisel-optimizer",
+      "skills": [
+        "dnachisel-optimizer"
+      ],
+      "todo_type": "codon_optimization",
+      "stage": "codon_optimization",
+      "review_type": "optimization_review",
+      "expected_outputs": [
+        "optimized_sequence",
+        "optimization_report",
+        "optimization_review_payload"
+      ],
+      "context_bindings": {},
+      "command_contracts": {
+        "codon_optimizer_command_contract": {
+          "optimizer_script": "codon_optimize.py",
+          "validator_script": "validate_optimization.py",
+          "canonical_entrypoint_order": [
+            "codon_optimize.py",
+            "validate_optimization.py"
+          ],
+          "optimizer_required_args": [
+            "--input",
+            "--organism",
+            "--output"
+          ],
+          "validator_required_args": [
+            "--input"
+          ],
+          "input_authority": "approved_sequence_identity",
+          "host_authority": "explicit_current_workflow_confirmation",
+          "preserve_required_args_on_retry": true
+        }
+      }
+    },
+    "vector-frame-validation": {
+      "stage_skill": "vector-assembly-design",
+      "skills": [
+        "vector-recommendation",
+        "vector-sequence-resolution",
+        "insert-frame-validation",
+        "vector-assembly-design"
+      ],
+      "todo_type": "vector_frame_validation",
+      "stage": "vector_frame_validation",
+      "review_type": "vector_frame_review",
+      "expected_outputs": [
+        "vector_authority_json",
+        "resolved_vector_json",
+        "vector_candidates_json",
+        "vector_junction_proposal_json",
+        "frame_validation_json",
+        "vector_assembly_design_json",
+        "pca_assembly_target_fasta",
+        "vector_frame_review_payload"
+      ],
+      "context_bindings": {
+        "requires_vector_frame_review": true
+      },
+      "completion_requirements": {
+        "validation_code": "vector_frame_dependency_incomplete",
+        "skip_if_context_equals": {
+          "assembly_mode": "gene_only_pca"
+        },
+        "context_fields": [
+          {
+            "key": "target_vector",
+            "missing_code": "target_vector_missing",
+            "owner": "user"
+          }
+        ],
+        "artifact": {
+          "roles": [
+            "vector_assembly_design",
+            "vector_assembly_design_json",
+            "vector_design"
+          ],
+          "canonical_role": "vector_assembly_design_json",
+          "exact_filenames": [
+            "vector_assembly.json",
+            "vector_design.json"
+          ],
+          "filename_suffixes": [
+            "_vector_assembly.json",
+            "_vector_design.json"
+          ]
+        },
+        "artifact_missing_code": "vector_design_artifact_missing",
+        "artifact_owner": "system"
+      },
+      "command_contracts": {
+        "vector_frame_command_contract": {
+          "execution_order": [
+            "recommend_vector_if_identity_missing",
+            "resolve_exact_vector_sequence",
+            "propose_verified_junction_if_sites_missing",
+            "validate_insert_frame_from_proposal",
+            "design_vector_assembly",
+            "build_vector_frame_review_payload",
+            "request_vector_frame_review"
+          ],
+          "canonical_entrypoint_order": [
+            "recommend_vector.py",
+            "resolve_vector_sequence.py",
+            "propose_vector_junction.py",
+            "validate_insert_frame.py",
+            "design_vector_assembly.py",
+            "build_vector_frame_review_payload.py"
+          ],
+          "conditional_entrypoint_skips": [
+            {
+              "entrypoint": "recommend_vector.py",
+              "when_context_equals": {
+                "vector_authority_route": "explicit_exact_artifact"
+              }
+            }
+          ],
+          "vector_recommender_script": "recommend_vector.py",
+          "vector_resolver_script": "resolve_vector_sequence.py",
+          "junction_proposal_script": "propose_vector_junction.py",
+          "frame_validator_script": "validate_insert_frame.py",
+          "vector_design_script": "design_vector_assembly.py",
+          "vector_review_payload_script": "build_vector_frame_review_payload.py",
+          "vector_source_decision_schema": "vector_source_decision.v1",
+          "vector_junction_decision_schema": "vector_junction_decision.v1",
+          "vector_recommender_required_args": [
+            "--expression-host",
+            "--use-case",
+            "--output",
+            "--output-review-payload"
+          ],
+          "vector_resolver_required_args": [
+            "--output",
+            "--output-fasta",
+            "--output-candidates",
+            "--output-review-payload"
+          ],
+          "vector_resolver_source_decision_args": [
+            "--output-source-decision",
+            "--expression-host",
+            "--use-case"
+          ],
+          "junction_proposal_explicit_required_args": [
+            "--resolved-vector",
+            "--junction-mode",
+            "--expression-host",
+            "--use-case",
+            "--bases-before-insert",
+            "--selection-marker",
+            "--plate-antibiotic",
+            "--plate-antibiotic-concentration-ug-ml",
+            "--selection-confirmation-basis",
+            "--selection-evidence-reference",
+            "--output-decision",
+            "--output"
+          ],
+          "junction_proposal_explicit_boolean_choice_args": [
+            [
+              "--n-terminal-tag",
+              "--no-n-terminal-tag"
+            ],
+            [
+              "--c-terminal-tag",
+              "--no-c-terminal-tag"
+            ],
+            [
+              "--expect-insert-start",
+              "--no-expect-insert-start"
+            ],
+            [
+              "--expect-insert-stop",
+              "--no-expect-insert-stop"
+            ]
+          ],
+          "junction_proposal_explicit_output_role": "vector_junction_decision",
+          "frame_validator_required_args": [
+            "--input",
+            "--output"
+          ],
+          "frame_context_args": [
+            "--junction-proposal"
+          ],
+          "vector_design_required_args": [
+            "--insert",
+            "--resolved-vector",
+            "--junction-proposal",
+            "--frame-validation",
+            "--output",
+            "--output-fasta"
+          ],
+          "vector_review_payload_required_args": [
+            "--resolved-vector",
+            "--junction-proposal",
+            "--frame-validation",
+            "--vector-design",
+            "--assembly-target-fasta",
+            "--output"
+          ],
+          "vector_review_payload_authority_args": [
+            "--vector-recommendation",
+            "--vector-source-decision"
+          ],
+          "vector_review_payload_authority_policy": "exactly_one",
+          "vector_source_args": [
+            "--resolved-vector",
+            "--vector-file"
+          ],
+          "junction_args": [
+            [
+              "--junction-proposal"
+            ],
+            [
+              "--site-5",
+              "--site-3"
+            ],
+            [
+              "--junction-start",
+              "--junction-end"
+            ]
+          ],
+          "disambiguation_args": [
+            "--site-5-position",
+            "--site-3-position"
+          ],
+          "manual_arm_policy": "assertion_only_against_vector_derived_arms",
+          "output_fasta": "{sequence_output_slug}_pca_assembly_target.fasta",
+          "missing_vector_policy": "recommend_then_resolve_then_upload_as_last_fallback",
+          "missing_junction_policy": "propose_from_bound_vector_evidence_then_review",
+          "action_values_are_scientific_inputs": false,
+          "expected_review_payload_fields": [
+            "frame_validation",
+            "vector_design",
+            "vector_junction_proposal",
+            "linearization_primers",
+            "reaction_mix",
+            "expected_post_pcr_reference",
+            "vector_homology_junction_candidate",
+            "selection",
+            "source_vector_evidence",
+            "artifact_bindings"
+          ],
+          "expected_review_payload_authority_fields": [
+            "vector_recommendation",
+            "vector_source_decision"
+          ],
+          "expected_review_payload_authority_policy": "exactly_one",
+          "primerize_cli_input_scope": "core_insert",
+          "primerize_engine_input_scope": "expected_post_pcr_insert",
+          "selection_media_deferred_to_protocol": true,
+          "preserve_required_args_on_retry": true
+        }
+      }
+    },
+    "assembly-primer-design": {
+      "stage_skill": "primerize-pca",
+      "skills": [
+        "primerize-pca"
+      ],
+      "todo_type": "assembly_primer_design",
+      "stage": "assembly_primer_design",
+      "review_type": "assembly_review",
+      "expected_outputs": [
+        "primer_design_json",
+        "assembly_review_payload"
+      ],
+      "context_bindings": {},
+      "selection_recipient": {
+        "source_phase_id": "assembly-strategy-comparison",
+        "required_true_context_fields": [
+          "plan_only",
+          "requires_selected_strategy"
+        ],
+        "context_bindings": {
+          "selection_id": "selected_strategy_id",
+          "selected_record": "selected_strategy",
+          "approval": "strategy_review_approved",
+          "evidence": "evidence_gate"
+        },
+        "selected_record_object_field_bindings": {
+          "primerize_params": "selected_strategy_primerize_params"
+        },
+        "evidence_boolean_field_bindings": {
+          "allows_ordering": "evidence_gate_allows_ordering",
+          "allows_device_execution": "evidence_gate_allows_device_execution"
+        }
+      },
+      "activation_dependencies": [
+        {
+          "phase_id": "vector-frame-validation",
+          "optional_when_absent": true,
+          "scope_policy": "same_workflow_target_or_legacy",
+          "skip_if_context_equals": {
+            "assembly_mode": "gene_only_pca"
+          },
+          "artifact": {
+            "roles": [
+              "vector_assembly_design",
+              "vector_assembly_design_json",
+              "vector_design"
+            ],
+            "canonical_role": "vector_assembly_design_json",
+            "exact_filenames": [
+              "vector_assembly.json",
+              "vector_design.json"
+            ],
+            "filename_suffixes": [
+              "_vector_assembly.json",
+              "_vector_design.json"
+            ]
+          },
+          "context_artifact_key": "vector_design_artifact",
+          "context_dependency_key": "vector_frame_dependency",
+          "input_artifacts_mode": "append",
+          "gate_code": "vector_frame_dependency_incomplete",
+          "command_binding": {
+            "contract_key": "primerize_command_contract",
+            "artifact_field": "vector_design_artifact",
+            "extend_required_args": [
+              "--input",
+              "--vector-design",
+              "--output-dir"
+            ]
+          }
+        }
+      ],
+      "command_contracts": {
+        "primerize_command_contract": {
+          "runner_script": "run_primerize.py",
+          "validator_script": "validate_primers.py",
+          "canonical_entrypoint_order": [
+            "run_primerize.py",
+            "validate_primers.py"
+          ],
+          "required_args": [
+            "--input",
+            "--output-dir",
+            "--assembly-mode"
+          ],
+          "vector_mode_required_args": [
+            "--vector-design"
+          ],
+          "input_authority": "accepted_optimized_sequence",
+          "preserve_required_args_on_retry": true
+        }
+      }
+    },
+    "assembly-strategy-comparison": {
+      "stage_skill": "primerize-pca",
+      "skills": [
+        "primerize-pca"
+      ],
+      "todo_type": "assembly_strategy_comparison",
+      "stage": "assembly_strategy_comparison",
+      "review_type": "assembly_strategy_review",
+      "expected_outputs": [
+        "assembly_strategy_review_payload",
+        "split_strategy_comparison_json"
+      ],
+      "context_bindings": {},
+      "review_selection": {
+        "review_type_aliases": [
+          "assembly_strategy_review",
+          "assembly_strategy",
+          "strategy_selection"
+        ],
+        "action_binding": {
+          "option_collection_field": "options",
+          "option_id_field": "id",
+          "option_value_field": "value",
+          "approval_effect_field": "effect",
+          "approval_effect_value": "approve",
+          "selection_field": "selection",
+          "selection_kind_field": "kind",
+          "selection_kind_value": "assembly_strategy",
+          "selection_id_field": "strategy_id"
+        },
+        "data_binding": {
+          "container_field": "data",
+          "candidate_collection_field": "strategies",
+          "candidate_id_field": "id",
+          "evidence_field": "evidence_gate"
+        },
+        "release_gate": {
+          "required_evidence_boolean_field": "allows_ordering",
+          "downstream_phase_boolean_field": "evidence_gated_downstream",
+          "legacy_todo_types": [
+            "oligo_order_generation",
+            "protocol_generation",
+            "manual_sop_generation",
+            "device_sop_generation",
+            "automation_build"
+          ],
+          "denied_todo_updates": {
+            "status": "cancelled",
+            "phase_status": "cancelled",
+            "validation_status": "fail",
+            "validation_summary": "blocked_by_evidence_gate"
+          }
+        }
+      },
+      "command_contracts": {
+        "strategy_comparison_command_contract": {
+          "planner_script": "plan_split_strategies.py",
+          "canonical_entrypoint_order": [
+            "plan_split_strategies.py"
+          ],
+          "required_args": [
+            "--input",
+            "--count",
+            "--output"
+          ],
+          "selection_authority": "explicit_current_workflow_review"
+        }
+      }
+    },
+    "error-correction": {
+      "stage_skill": "error-correction",
+      "skills": [
+        "error-correction"
+      ],
+      "todo_type": "error_correction_assessment",
+      "stage": "error_correction_assessment",
+      "review_type": null,
+      "expected_outputs": [
+        "correction_plan_json"
+      ],
+      "context_bindings": {
+        "build_only": true,
+        "no_expert_review": true
+      },
+      "completion_requirements": {
+        "validation_code": "error_correction_artifact_incomplete",
+        "skip_if_context_equals": {},
+        "context_fields": [],
+        "artifact": {
+          "roles": [
+            "correction_plan_json",
+            "error_correction_plan",
+            "error_correction_plan_json"
+          ],
+          "canonical_role": "error_correction_plan",
+          "exact_filenames": [
+            "correction_plan.json"
+          ],
+          "filename_suffixes": [
+            "_error_correction_plan.json"
+          ]
+        },
+        "artifact_missing_code": "correction_plan_artifact_missing",
+        "artifact_owner": "system"
+      },
+      "runtime_bindings": [
+        {
+          "kind": "workflow_target_output_scope",
+          "workspace_subdirectory": "ec",
+          "context_key": "error_correction_output_scope",
+          "command_contract_key": "error_correction_command_contract",
+          "command_field": "output_dir"
+        }
+      ],
+      "activation_dependencies": [
+        {
+          "phase_id": "assembly-primer-design",
+          "optional_when_absent": true,
+          "scope_policy": "same_workflow_target_or_legacy",
+          "artifact": {
+            "roles": [
+              "primer_design",
+              "primer_design_json"
+            ],
+            "canonical_role": "primer_design_json",
+            "exact_filenames": [
+              "primer_design.json"
+            ],
+            "filename_suffixes": [
+              "_primer_design.json"
+            ]
+          },
+          "context_artifact_key": "primer_design_artifact",
+          "context_dependency_key": "primer_design_dependency",
+          "input_artifacts_mode": "replace",
+          "gate_code": "primer_design_artifact_incomplete"
+        }
+      ],
+      "command_contracts": {
+        "error_correction_command_contract": {
+          "assess_script": "assess_error_correction.py",
+          "canonical_entrypoint_order": [
+            "assess_error_correction.py"
+          ],
+          "assess_required_args": [
+            "--primer-design",
+            "--output-dir"
+          ],
+          "forbidden_substitutions": [
+            "--length",
+            "--oligo-count"
+          ],
+          "input_authority": "same_workflow_accepted_primer_design_artifact",
+          "output_dir_policy": "workflow_instance_and_target_scoped",
+          "preserve_required_args_on_retry": true
+        }
+      }
+    },
+    "oligo-order-review": {
+      "stage_skill": "oligo-order",
+      "skills": [
+        "oligo-order"
+      ],
+      "todo_type": "oligo_order_generation",
+      "stage": "oligo_order_generation",
+      "review_type": "order_preview",
+      "expected_outputs": [
+        "oligo_order_file",
+        "order_preview_payload",
+        "design_report",
+        "design_handoff"
+      ],
+      "context_bindings": {},
+      "legacy_todo_types": [
+        "oligo_order_generation"
+      ],
+      "evidence_gated_downstream": true,
+      "activation_dependencies": [
+        {
+          "phase_id": "error-correction",
+          "optional_when_absent": true,
+          "scope_policy": "same_workflow_target_or_legacy",
+          "artifact": {
+            "roles": [
+              "correction_plan_json",
+              "error_correction_plan",
+              "error_correction_plan_json"
+            ],
+            "canonical_role": "error_correction_plan",
+            "exact_filenames": [
+              "correction_plan.json"
+            ],
+            "filename_suffixes": [
+              "_error_correction_plan.json"
+            ]
+          },
+          "context_artifact_key": "error_correction_plan_artifact",
+          "context_dependency_key": "error_correction_dependency",
+          "input_artifacts_mode": "none",
+          "gate_code": "error_correction_dependency_incomplete",
+          "command_binding": {
+            "contract_key": "oligo_order_command_contract",
+            "artifact_field": "error_correction_plan_artifact",
+            "extend_required_args": []
+          }
+        }
+      ],
+      "command_contracts": {
+        "oligo_order_command_contract": {
+          "generator_script": "generate_order.py",
+          "validator_script": "validate_order.py",
+          "canonical_entrypoint_order": [
+            "generate_order.py",
+            "validate_order.py"
+          ],
+          "required_args": [
+            "--input",
+            "--output",
+            "--workspace",
+            "--error-correction-plan"
+          ],
+          "validator_required_args": [
+            "--input"
+          ],
+          "input_authority": "same_workflow_accepted_primer_design_artifact"
+        }
+      }
+    },
+    "variant-library:generate": {
+      "stage_skill": "mutant-library-design",
+      "skills": [
+        "mutant-library-design"
+      ],
+      "todo_type": "variant_library_generation",
+      "stage": "variant_library_generation",
+      "review_type": "library_review",
+      "expected_outputs": [
+        "variant_library_fasta",
+        "library_review_payload"
+      ],
+      "context_bindings": {},
+      "command_contracts": {
+        "variant_library_command_contract": {
+          "generator_script": "generate_library.py",
+          "validator_script": "validate_library.py",
+          "required_args": [
+            "--template",
+            "--strategy",
+            "--host",
+            "--gene-name",
+            "--output-dir"
+          ],
+          "strategy_authority": "user_or_reviewed_upstream_parameters",
+          "host_authority": "explicit_current_workflow_confirmation"
+        }
+      }
+    },
+    "variant-library:assembly": {
+      "stage_skill": "omega-assembly",
+      "skills": [
+        "omega-assembly"
+      ],
+      "todo_type": "assembly_design",
+      "stage": "assembly_design",
+      "review_type": "assembly_review",
+      "expected_outputs": [
+        "oligo_design_json",
+        "assembly_review_payload"
+      ],
+      "context_bindings": {},
+      "command_contracts": {
+        "omega_assembly_command_contract": {
+          "runner_script": "run_omega.py",
+          "validator_script": "validate_assembly.py",
+          "runner_required_args": [
+            "--input",
+            "--output-dir"
+          ],
+          "validator_required_args": [
+            "--input"
+          ],
+          "input_authority": "accepted_variant_library_fasta"
+        }
+      }
+    },
+    "variant-library:order": {
+      "stage_skill": "oligo-order",
+      "skills": [
+        "oligo-order"
+      ],
+      "todo_type": "oligo_order_generation",
+      "stage": "oligo_order_generation",
+      "review_type": "order_preview",
+      "expected_outputs": [
+        "oligo_order_file",
+        "order_preview_payload"
+      ],
+      "context_bindings": {},
+      "command_contracts": {
+        "oligo_order_command_contract": {
+          "generator_script": "generate_order.py",
+          "required_args": [
+            "--input",
+            "--output",
+            "--workspace"
+          ],
+          "input_authority": "accepted_variant_library_assembly_artifact"
+        }
+      }
+    }
+  }
+}

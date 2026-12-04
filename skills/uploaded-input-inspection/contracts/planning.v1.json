@@ -1,0 +1,133 @@
+{
+  "schema_version": "skill_planning_contract.v1",
+  "skill_name": "uploaded-input-inspection",
+  "planner_context": "uploaded_inputs",
+  "context_schema_version": "uploaded_input_planning.v2",
+  "repair_instruction": "Re-read the loaded input-planning Skill, decide relevance from the complete request and workspace facts, and regenerate the plan. Do not ask the user for facts the Agent can inspect.",
+  "load_skill_documents": [
+    "uploaded-input-inspection"
+  ],
+  "dispositions": [
+    {
+      "id": "use_available_facts",
+      "description": "Use sufficient typed classification or readable evidence without adding preparation. Readable DNA/protein alone cannot authorize a sequence identity; assembly targets first require a hash-bound semantically classified input_inventory.",
+      "applicability": {
+        "media_kinds": {
+          "include": [],
+          "exclude": []
+        },
+        "fact_availability": {
+          "include": [
+            "classified",
+            "readable_evidence"
+          ],
+          "exclude": []
+        }
+      },
+      "load_skill_documents": [],
+      "todo_binding": null
+    },
+    {
+      "id": "inspect_with_uploaded_input_skill",
+      "description": "Inspect a relevant non-PDF upload to establish typed file facts before dependent work.",
+      "applicability": {
+        "media_kinds": {
+          "include": [],
+          "exclude": [
+            "pdf"
+          ]
+        },
+        "fact_availability": {
+          "include": [],
+          "exclude": []
+        }
+      },
+      "load_skill_documents": [
+        "uploaded-input-inspection"
+      ],
+      "todo_binding": {
+        "todo_type": "upload_inspection",
+        "skill_names": [
+          "uploaded-input-inspection"
+        ],
+        "stage_skill": "uploaded-input-inspection",
+        "execution_contract_skills": [
+          "uploaded-input-inspection"
+        ],
+        "required_tools": [
+          "inspect_uploaded_inputs"
+        ],
+        "source_binding": "required",
+        "position": "first_active"
+      }
+    },
+    {
+      "id": "parse_with_mineru",
+      "description": "Parse a relevant PDF through the dedicated document-parsing capability before dependent work.",
+      "applicability": {
+        "media_kinds": {
+          "include": [
+            "pdf"
+          ],
+          "exclude": []
+        },
+        "fact_availability": {
+          "include": [],
+          "exclude": []
+        }
+      },
+      "load_skill_documents": [
+        "pdf2md-mineru"
+      ],
+      "todo_binding": {
+        "todo_type": "pdf_mineru_parse",
+        "skill_names": [
+          "pdf2md-mineru"
+        ],
+        "stage_skill": "pdf2md-mineru",
+        "execution_contract_skills": [
+          "pdf2md-mineru"
+        ],
+        "required_tools": [
+          "read_skill_file",
+          "request_document_parse",
+          "read_document_parse_file"
+        ],
+        "source_binding": "required",
+        "position": "first_active"
+      }
+    },
+    {
+      "id": "not_relevant",
+      "description": "Exclude a stale or unrelated upload from the current plan without adding an input-preparation Todo.",
+      "applicability": {
+        "media_kinds": {
+          "include": [],
+          "exclude": []
+        },
+        "fact_availability": {
+          "include": [],
+          "exclude": []
+        }
+      },
+      "load_skill_documents": [],
+      "todo_binding": null
+    }
+  ],
+  "clarification": {
+    "resolution_sources": [
+      {
+        "id": "user_authority",
+        "may_interrupt": true
+      },
+      {
+        "id": "workspace_evidence",
+        "may_interrupt": false
+      },
+      {
+        "id": "external_research",
+        "may_interrupt": false
+      }
+    ]
+  }
+}

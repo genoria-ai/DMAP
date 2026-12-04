@@ -1,0 +1,12 @@
+{
+  "schema_version": "skill_execution_contract.v1",
+  "skill_name": "pdf2md-mineru",
+  "tool_boundary": "exact",
+  "required_tools": [
+    "read_skill_file",
+    "request_document_parse",
+    "read_document_parse_file"
+  ],
+  "optional_tools": [],
+  "forbidden_tools": []
+}

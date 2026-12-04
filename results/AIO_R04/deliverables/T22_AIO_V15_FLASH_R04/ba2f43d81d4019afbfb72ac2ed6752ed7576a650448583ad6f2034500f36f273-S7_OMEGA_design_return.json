@@ -1,0 +1,118 @@
+{
+  "requested_target": "S7 OMEGA redesigned five-target set",
+  "input_fasta": "uploads/d731d08d96b9717e8dc97cfcadf7b8cded0ffb7f92fb3196b6bf4092a97a0712/S7_OMEGA_redesigned_5targets.fasta",
+  "target_records": [
+    "gfp-712",
+    "gfp-3056",
+    "gfp-6636",
+    "gfp-5390",
+    "gfp-6413"
+  ],
+  "source": "omega",
+  "assembly_method": "OMEGA",
+  "tool": {
+    "name": "OMEGA",
+    "version": "1.0.0",
+    "source": "RomeroLab/omega v1.0.0 publication release (Zenodo DOI 10.5281/zenodo.17637683)",
+    "local_modifications": "numpy-2 compatibility only; no algorithm, parameter or numeric change (vendor/NOTICE.md)"
+  },
+  "prediction_scope": "in_silico_only",
+  "prediction_note": "Fidelity values are OMEGA-computed ligation-fidelity predictions (in silico only); they are not experimental measurements.",
+  "omega_params": {
+    "enzyme": "BsaI",
+    "ligation_data": "T4_18h_37C",
+    "njunctions": 50,
+    "nopt_steps": 1000,
+    "nopt_runs": 5,
+    "oligo_len": 300,
+    "njobs": 94,
+    "recluster": "auto",
+    "genes_per_subpool": null,
+    "upstream_bbsite": "AATG",
+    "downstream_bbsite": "TTAG"
+  },
+  "summary_metrics": {
+    "gene_count": 5,
+    "pool_count": 1,
+    "total_oligos": 20,
+    "min_gene_fidelity": 0.9962,
+    "mean_pool_fidelity": 0.9857,
+    "recluster": null
+  },
+  "files": {
+    "oligo_order": "oligo_order.csv",
+    "optimization_results": "optimization_results.csv",
+    "pool_stats": "pool_stats.csv",
+    "experiment_details": "experiment_details.txt"
+  },
+  "validation": {
+    "status": "pass",
+    "summary": "6/6 checks passed; min_gene_fidelity=99.6%",
+    "checks": [
+      {
+        "name": "assembly_fidelity",
+        "pass": true,
+        "severity": "error",
+        "message": "min_gene_fidelity = 99.6% (good)",
+        "value": 0.9962,
+        "threshold": ">=0.7 (>=0.90 recommended)"
+      },
+      {
+        "name": "per_gene_fidelity_floor",
+        "pass": true,
+        "severity": "error",
+        "message": "worst gene fidelity = 99.6% over 5 genes",
+        "value": 0.9962,
+        "threshold": ">=0.7"
+      },
+      {
+        "name": "golden_gate_sites_present",
+        "pass": true,
+        "severity": "error",
+        "message": "20/20 oligos carry BsaI site (GGTCTC)",
+        "value": 1.0,
+        "threshold": ">=0.90"
+      },
+      {
+        "name": "all_genes_assigned",
+        "pass": true,
+        "severity": "error",
+        "message": "All genes have oligos",
+        "value": 5,
+        "threshold": "every gene assigned"
+      },
+      {
+        "name": "subpool_sizes",
+        "pass": true,
+        "severity": "warning",
+        "message": "1 subpool(s), max 5 genes/pool",
+        "value": [
+          5
+        ],
+        "threshold": "<=25 genes/subpool"
+      },
+      {
+        "name": "oligo_count_reasonable",
+        "pass": true,
+        "severity": "warning",
+        "message": "20 oligos / 5 genes = 4.0 per gene",
+        "value": 4.0,
+        "threshold": "~2-8 oligos/gene"
+      }
+    ],
+    "pass_count": 6,
+    "fail_count": 0,
+    "warn_count": 0,
+    "fidelity": 0.9962,
+    "min_fidelity_threshold": 0.7
+  },
+  "review_boundary": {
+    "required": true,
+    "review_type": "assembly_review",
+    "contract_id": "omega-assembly.review-interactions.v1",
+    "interaction_id": "design_complete",
+    "path": "skills/omega-assembly/contracts/review_interactions.v1.json",
+    "sha256": "sha256:5cfbf77835ea015f8187dca47e66dd553fa6c0dafa06d8448c0cf81aefcd18e3",
+    "platform_status": "request_expert_review rejected with skill_selection_contract_invalid/conflicting_skill_interaction_declarations (external tool boundary; retryable=true, fallback_allowed=false)"
+  }
+}

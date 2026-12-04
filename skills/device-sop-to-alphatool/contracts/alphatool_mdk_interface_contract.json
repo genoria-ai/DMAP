@@ -1,0 +1,91 @@
+{
+  "schema_version": "code_design.alphatool_mdk_interface.v1",
+  "sdk_package": "mgi_alphatool",
+  "sdk_version": "1.4.11",
+  "python_entrypoint": "mgi.init",
+  "cli_name": "mgi_alphatool",
+  "runtime_execution_supported": false,
+  "device_driver_supported": false,
+  "supported_commands": [
+    {
+      "name": "initialize_protocol_context",
+      "interface_kind": "python_api",
+      "signature": "mgi.init('alphatool', pick_up_tip_order='bottom_to_top', metadata={...})",
+      "purpose": "Create a code-design protocol context without connecting to hardware.",
+      "required": true,
+      "calls_device_runtime": false
+    },
+    {
+      "name": "load_pipette",
+      "interface_kind": "python_api",
+      "signature": "ctx.load_pipette(pipette_name, mount)",
+      "purpose": "Declare pipette resources used by the generated script.",
+      "required": true,
+      "calls_device_runtime": false
+    },
+    {
+      "name": "load_labware",
+      "interface_kind": "python_api",
+      "signature": "ctx.load_labware(labware_name, slot)",
+      "purpose": "Declare deck labware from the frozen Stage 2 slot layout.",
+      "required": true,
+      "calls_device_runtime": false
+    },
+    {
+      "name": "load_module",
+      "interface_kind": "python_api",
+      "signature": "ctx.load_module(module_name, slot)",
+      "purpose": "Declare module placement from the frozen Stage 2 slot layout.",
+      "required": true,
+      "calls_device_runtime": false
+    },
+    {
+      "name": "export_protocol_json",
+      "interface_kind": "cli",
+      "signature": "mgi_alphatool -i <script.py> -o <output_protocol.json>",
+      "purpose": "Export static protocol JSON for validation and expert review.",
+      "required": true,
+      "calls_device_runtime": false
+    }
+  ],
+  "resources": {
+    "modules": [
+      "magneticModuleV2",
+      "temperatureModuleV2",
+      "thermocyclerModuleV2"
+    ],
+    "pipettes": ["p200_single", "p200_multi", "p1000_single"],
+    "adapters": [
+      "mdk_pcrPlate_plateAdapter_general",
+      "mgi_96_pcr_adapter",
+      "mgi_universal_flat_adapter",
+      "mgi_universal_solid_adapter"
+    ],
+    "labware": [
+      "biorad_96_wellplate_200ul_pcr",
+      "mdk_56_aluminumblock_24x1.5ml_32x200ul",
+      "mdk_96_filtertiprack_1000ul",
+      "mgi_12_reservoir_15ml",
+      "mgi_12_reservoir_22ml",
+      "mgi_4_reservoir_45ml",
+      "mgi_8_reservoir_22ml",
+      "mgi_96_filtertiprack_200ul",
+      "mgi_96_wellplate_2.2ml_deep"
+    ],
+    "tipracks": ["mdk_96_filtertiprack_1000ul", "mgi_96_filtertiprack_200ul"]
+  },
+  "deferred_runtime_operations": [
+    "connect_device",
+    "submit_protocol",
+    "start_run",
+    "pause_run",
+    "resume_run",
+    "stop_run",
+    "hardware_sse"
+  ],
+  "notes": [
+    "Stage 3 may generate Python and output_protocol.json.",
+    "Stage 3 must not submit protocols to hardware.",
+    "Pause/resume/stop and hardware SSE are execution-layer concerns."
+  ]
+}

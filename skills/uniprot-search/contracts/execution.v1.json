@@ -1,0 +1,149 @@
+{
+  "schema_version": "skill_execution_contract.v1",
+  "skill_name": "uniprot-search",
+  "tool_boundary": "extend_declared",
+  "required_tools": [
+    "read_skill_file",
+    "run_command"
+  ],
+  "required_skill_reads": [
+    "ena-nucleotide-search"
+  ],
+  "optional_tools": [
+    "run_code",
+    "download_file_from_server_to_sandbox",
+    "upload_file_from_sandbox_to_server",
+    "request_expert_review"
+  ],
+  "forbidden_tools": [],
+  "run_command": {
+    "activation": "standalone_sequence_search",
+    "entrypoint_scope": "shared",
+    "shell_policy": "literal_quotes",
+    "entrypoints": [
+      {
+        "path": "scripts/search_uniprot.py",
+        "allowed_options": [
+          "--query",
+          "--reviewed",
+          "--limit",
+          "--output",
+          "--output-fasta"
+        ],
+        "required_options": [
+          "--query",
+          "--reviewed",
+          "--limit",
+          "--output",
+          "--output-fasta"
+        ],
+        "argv_template": [
+          "--query",
+          "{requested_target}",
+          "--reviewed",
+          "--limit",
+          "20",
+          "--output",
+          "/home/user/bucket/{target_slug}_uniprot_results.json",
+          "--output-fasta",
+          "/home/user/bucket/{target_slug}_uniprot_sequences.fasta"
+        ],
+        "exact_cli_bindings": [
+          {
+            "option": "--query",
+            "input_field": "requested_target"
+          }
+        ],
+        "standalone_completion": {
+          "positive_evidence": "sequence_bearing",
+          "zero_result": "continue"
+        }
+      },
+      {
+        "path": "scripts/validate_search.py",
+        "allowed_options": [
+          "--input",
+          "--organism",
+          "--output"
+        ],
+        "required_options": [
+          "--input",
+          "--output"
+        ],
+        "argv_template": [
+          "--input",
+          "/home/user/bucket/{target_slug}_uniprot_results.json",
+          "--output",
+          "/home/user/bucket/{target_slug}_uniprot_validation.json"
+        ]
+      },
+      {
+        "skill_name": "ena-nucleotide-search",
+        "path": "scripts/search_ena_nucleotide.py",
+        "allowed_options": [
+          "--query",
+          "--accession",
+          "--limit",
+          "--fetch-fasta",
+          "--fetch-limit",
+          "--output",
+          "--output-fasta",
+          "--output-cds-fasta"
+        ],
+        "required_options": [
+          "--query",
+          "--limit",
+          "--fetch-fasta",
+          "--fetch-limit",
+          "--output",
+          "--output-fasta"
+        ],
+        "argv_template": [
+          "--query",
+          "{requested_target}",
+          "--accession",
+          "{requested_sequence_accession}",
+          "--limit",
+          "20",
+          "--fetch-fasta",
+          "--fetch-limit",
+          "5",
+          "--output",
+          "/home/user/bucket/{target_slug}_ena_recovery_results.json",
+          "--output-fasta",
+          "/home/user/bucket/{target_slug}_ena_recovery_sequences.fasta",
+          "--output-cds-fasta",
+          "/home/user/bucket/{target_slug}_reference.fasta"
+        ],
+        "exact_cli_bindings": [
+          {
+            "option": "--query",
+            "input_field": "requested_target"
+          },
+          {
+            "option": "--accession",
+            "input_field": "requested_sequence_accession",
+            "required": false
+          }
+        ],
+        "conditional_options": [
+          {
+            "option": "--output-cds-fasta",
+            "input_field": "requested_sequence_accession",
+            "present": true
+          }
+        ],
+        "standalone_completion": {
+          "positive_evidence": "sequence_bearing",
+          "zero_result": "complete_no_match"
+        }
+      }
+    ]
+  },
+  "standalone_zero_sequence_recovery": {
+    "trigger": "zero_sequence",
+    "skill_name": "ena-nucleotide-search",
+    "entrypoint": "scripts/search_ena_nucleotide.py",
+    "completion_evidence": "sequence_bearing"
+  }
+}

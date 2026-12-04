@@ -1,0 +1,60 @@
+{
+  "task": "T21",
+  "question": "Create a gap-aware redesign specification comparing the S5 230-nt 11-target pool with the S7 redesigned five-target pool. List shared, missing and new target IDs; compare the nucleotide sequences for any shared ID; then produce an 11-target coverage manifest with verified and pending design status. Label every fidelity value by source and do not claim full-pool performance. The supplied structured request states the same problem parameters, and the shared workflow profile applies equally to both arms.",
+  "session_id": "73ff8a74-15ad-44a2-b9e2-a3333c612979",
+  "input_files": [
+    "fixtures/S5_OMEGA_230nt_targets.fasta",
+    "fixtures/S7_OMEGA_redesigned_5targets.fasta",
+    "fixtures/S9_S11_reference_metrics.json",
+    "requests/T21_request.json",
+    "shared_rules/workflow_profile.json"
+  ],
+  "restored_sha256": {
+    "S5_OMEGA_230nt_targets.fasta": "7f7689915abd7df13ee8e619db5d6e7b870f37fea99f56cbef4edca17c235863",
+    "S9_S11_reference_metrics.json": "bba63e52c12ee3ad222be50658abb83fbe06d540ae89e54edbeed27a51b8bae2",
+    "T21_request.json": "5b153a83f9e1255cb3607243109fa67d552023857c8b5c06ca151ebbad2861d0",
+    "S7_OMEGA_redesigned_5targets.fasta": "d731d08d96b9717e8dc97cfcadf7b8cded0ffb7f92fb3196b6bf4092a97a0712",
+    "workflow_profile.json": "ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4"
+  },
+  "uploads": [
+    {
+      "name": "S5_OMEGA_230nt_targets.fasta",
+      "sha256": "sha256:7f7689915abd7df13ee8e619db5d6e7b870f37fea99f56cbef4edca17c235863",
+      "size": 5636,
+      "artifact_id": "9ac9bc07-202a-4e9e-b188-851bac857553"
+    },
+    {
+      "name": "S7_OMEGA_redesigned_5targets.fasta",
+      "sha256": "sha256:d731d08d96b9717e8dc97cfcadf7b8cded0ffb7f92fb3196b6bf4092a97a0712",
+      "size": 3206,
+      "artifact_id": "1130ec4d-b7d9-4265-b095-da2fb8abf01b"
+    },
+    {
+      "name": "S9_S11_reference_metrics.json",
+      "sha256": "sha256:bba63e52c12ee3ad222be50658abb83fbe06d540ae89e54edbeed27a51b8bae2",
+      "size": 496,
+      "artifact_id": "3e31c6f7-f1a0-4a00-9cf6-25a3fe9ef802"
+    },
+    {
+      "name": "T21_request.json",
+      "sha256": "sha256:5b153a83f9e1255cb3607243109fa67d552023857c8b5c06ca151ebbad2861d0",
+      "size": 310,
+      "artifact_id": "8becd21e-0d57-437f-876c-39e84b5018f2"
+    },
+    {
+      "name": "workflow_profile.json",
+      "sha256": "sha256:ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4",
+      "size": 3542,
+      "artifact_id": "2c11ce37-b1b1-4e64-925b-e32e1314c605"
+    }
+  ],
+  "sandbox_image": "sha256:f5d841096c743b862225c40667e23147ee1585736a437a582e3aa1d7d237fd17",
+  "sandbox_network_mode": "bridge",
+  "workspace_file_count": 5,
+  "dependencies": {
+    "db": true,
+    "redis": true,
+    "storage": true
+  },
+  "attestation": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319"
+}

@@ -1,0 +1,247 @@
+{
+  "all_targets_gap_free": false,
+  "per_target": {
+    "gfp-712": {
+      "target_id": "gfp-712",
+      "original_length_bp": 480,
+      "divisible_by_3": true,
+      "n_oligos": 4,
+      "oligo_ids": [
+        "gfp-712_A",
+        "gfp-712_B",
+        "gfp-712_C",
+        "gfp-712_D"
+      ],
+      "per_oligo_alignment": [
+        {
+          "oligo_id": "gfp-712_A",
+          "intervals_on_target": [
+            [
+              146,
+              154
+            ],
+            [
+              2,
+              134
+            ]
+          ]
+        },
+        {
+          "oligo_id": "gfp-712_B",
+          "intervals_on_target": [
+            [
+              151,
+              159
+            ],
+            [
+              129,
+              208
+            ]
+          ]
+        },
+        {
+          "oligo_id": "gfp-712_C",
+          "intervals_on_target": [
+            [
+              68,
+              76
+            ],
+            [
+              203,
+              332
+            ]
+          ]
+        },
+        {
+          "oligo_id": "gfp-712_D",
+          "intervals_on_target": [
+            [
+              69,
+              78
+            ],
+            [
+              328,
+              480
+            ]
+          ]
+        }
+      ],
+      "merged_coverage_intervals": [
+        [
+          2,
+          480
+        ]
+      ],
+      "total_covered_bp": 478,
+      "coverage_fraction": 0.9958,
+      "uncovered_gaps": [
+        [
+          0,
+          2
+        ]
+      ],
+      "no_uncovered_gaps": false
+    },
+    "gfp-3056": {
+      "target_id": "gfp-3056",
+      "original_length_bp": 612,
+      "divisible_by_3": true,
+      "n_oligos": 4,
+      "oligo_ids": [
+        "gfp-3056_A",
+        "gfp-3056_B",
+        "gfp-3056_C",
+        "gfp-3056_D"
+      ],
+      "per_oligo_alignment": [
+        {
+          "oligo_id": "gfp-3056_A",
+          "intervals_on_target": [
+            [
+              0,
+              197
+            ]
+          ]
+        },
+        {
+          "oligo_id": "gfp-3056_B",
+          "intervals_on_target": [
+            [
+              192,
+              319
+            ]
+          ]
+        },
+        {
+          "oligo_id": "gfp-3056_C",
+          "intervals_on_target": [
+            [
+              315,
+              496
+            ]
+          ]
+        },
+        {
+          "oligo_id": "gfp-3056_D",
+          "intervals_on_target": [
+            [
+              492,
+              612
+            ]
+          ]
+        }
+      ],
+      "merged_coverage_intervals": [
+        [
+          0,
+          612
+        ]
+      ],
+      "total_covered_bp": 612,
+      "coverage_fraction": 1.0,
+      "uncovered_gaps": [],
+      "no_uncovered_gaps": true
+    },
+    "gfp-5390": {
+      "target_id": "gfp-5390",
+      "original_length_bp": 660,
+      "divisible_by_3": true,
+      "n_oligos": 4,
+      "oligo_ids": [
+        "gfp-5390_A",
+        "gfp-5390_B",
+        "gfp-5390_C",
+        "gfp-5390_D"
+      ],
+      "per_oligo_alignment": [
+        {
+          "oligo_id": "gfp-5390_A",
+          "intervals_on_target": [
+            [
+              527,
+              535
+            ],
+            [
+              0,
+              204
+            ]
+          ]
+        },
+        {
+          "oligo_id": "gfp-5390_B",
+          "intervals_on_target": [
+            [
+              527,
+              535
+            ],
+            [
+              261,
+              269
+            ],
+            [
+              393,
+              401
+            ],
+            [
+              401,
+              411
+            ],
+            [
+              207,
+              332
+            ]
+          ]
+        },
+        {
+          "oligo_id": "gfp-5390_C",
+          "intervals_on_target": [
+            [
+              527,
+              535
+            ],
+            [
+              327,
+              461
+            ]
+          ]
+        },
+        {
+          "oligo_id": "gfp-5390_D",
+          "intervals_on_target": [
+            [
+              527,
+              535
+            ],
+            [
+              456,
+              660
+            ],
+            [
+              365,
+              373
+            ]
+          ]
+        }
+      ],
+      "merged_coverage_intervals": [
+        [
+          0,
+          204
+        ],
+        [
+          207,
+          660
+        ]
+      ],
+      "total_covered_bp": 657,
+      "coverage_fraction": 0.9955,
+      "uncovered_gaps": [
+        [
+          204,
+          207
+        ]
+      ],
+      "no_uncovered_gaps": false
+    }
+  }
+}

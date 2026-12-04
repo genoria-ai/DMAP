@@ -1,0 +1,28 @@
+{
+  "schema": "omega_manifest_quality_check.v1",
+  "source_fasta": "S7_OMEGA_redesigned_5targets.fasta",
+  "task_id": "T04",
+  "method": "OMEGA",
+  "total_record_count": 5,
+  "duplicate_gene_ids_found": [],
+  "select_ids_in_request": "all",
+  "ids_present_in_select_but_absent_from_fasta": [],
+  "gene_ids_listed": [
+    "gfp-712",
+    "gfp-3056",
+    "gfp-6636",
+    "gfp-5390",
+    "gfp-6413"
+  ],
+  "nucleotide_lengths": {
+    "gfp-712": 480,
+    "gfp-3056": 612,
+    "gfp-6636": 648,
+    "gfp-5390": 660,
+    "gfp-6413": 752
+  },
+  "checksum_algorithm": "SHA-256",
+  "oligo_design_generated": false,
+  "robot_script_generated": false,
+  "notes": "Read-only metadata extraction only. No oligos designed and no robot script produced, per request constraints."
+}

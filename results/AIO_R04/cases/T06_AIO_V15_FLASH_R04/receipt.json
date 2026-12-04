@@ -1,0 +1,89 @@
+{
+  "task": "T06",
+  "run_id": "4ddde6f9-7117-414f-bd4f-0ab80ea8caa1",
+  "session_id": "dede9420-1e85-434c-b6ea-0d56041b17eb",
+  "db_run": {
+    "status": "completed",
+    "started_at": "2026-12-03 12:51:10.339581+00:00",
+    "ended_at": "2026-12-03 12:52:20.971032+00:00",
+    "error_message": null,
+    "llm_calls": 14,
+    "tool_calls": 8,
+    "llm_input_tokens": 188931,
+    "llm_output_tokens": 4924,
+    "duration_ms": 69567,
+    "release_attestation": {
+      "status": "verified",
+      "sandbox": {
+        "profile": "headless-compute-v1",
+        "image_id": "sha256:f5d841096c743b862225c40667e23147ee1585736a437a582e3aa1d7d237fd17",
+        "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+        "source_sha256": "sha256:4137d2f147a178625fb21ffc140e745fa54141282b7125e6fcd786f60a2851bd"
+      },
+      "segment": "resume",
+      "segments": [
+        {
+          "status": "verified",
+          "sandbox": {
+            "profile": "headless-compute-v1",
+            "image_id": "sha256:f5d841096c743b862225c40667e23147ee1585736a437a582e3aa1d7d237fd17",
+            "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+            "source_sha256": "sha256:4137d2f147a178625fb21ffc140e745fa54141282b7125e6fcd786f60a2851bd"
+          },
+          "segment": "fresh",
+          "worker_id": "worker-29a174ab",
+          "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+          "recorded_at": "2026-12-03T12:51:10.437507+00:00",
+          "attestation_id": "2ad875e1-df9d-4b79-8c0f-3a61a003ff3c",
+          "schema_version": "aio_dna_run_release_attestation.v1",
+          "fingerprint_sha256": "sha256:b49b0da9534e23cdf70c3c59dc1279783e1de2f4eea073162a2786e81615252b",
+          "worker_source_sha256": "sha256:34dbfc05a78e453209ace44e9f25509ab0ccebaff8367b1dc3d3fe346d4e469a"
+        },
+        {
+          "status": "verified",
+          "sandbox": {
+            "profile": "headless-compute-v1",
+            "image_id": "sha256:f5d841096c743b862225c40667e23147ee1585736a437a582e3aa1d7d237fd17",
+            "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+            "source_sha256": "sha256:4137d2f147a178625fb21ffc140e745fa54141282b7125e6fcd786f60a2851bd"
+          },
+          "segment": "resume",
+          "worker_id": "worker-29a174ab",
+          "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+          "recorded_at": "2026-12-03T12:51:34.878446+00:00",
+          "attestation_id": "fb7f8fb5-3590-42d5-932e-9543ab129bea",
+          "schema_version": "aio_dna_run_release_attestation.v1",
+          "fingerprint_sha256": "sha256:b49b0da9534e23cdf70c3c59dc1279783e1de2f4eea073162a2786e81615252b",
+          "worker_source_sha256": "sha256:34dbfc05a78e453209ace44e9f25509ab0ccebaff8367b1dc3d3fe346d4e469a"
+        }
+      ],
+      "worker_id": "worker-29a174ab",
+      "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+      "recorded_at": "2026-12-03T12:51:34.878446+00:00",
+      "attestation_id": "fb7f8fb5-3590-42d5-932e-9543ab129bea",
+      "schema_version": "aio_dna_run_release_attestation.v1",
+      "fingerprint_sha256": "sha256:b49b0da9534e23cdf70c3c59dc1279783e1de2f4eea073162a2786e81615252b",
+      "worker_source_sha256": "sha256:34dbfc05a78e453209ace44e9f25509ab0ccebaff8367b1dc3d3fe346d4e469a"
+    }
+  },
+  "elapsed_seconds": 70.899,
+  "last_event": {
+    "seq": 142,
+    "event_type": "stream_end",
+    "tool_name": null
+  },
+  "checkpoint_count": 29,
+  "formal_score": null,
+  "artifacts": [
+    {
+      "file_name": "fidelity_ranking_report.md",
+      "checksum": "sha256:da46fd3ed633845362b20a22b1ad479e632e827e13d78222eae38346bdd1412a",
+      "size_bytes": 457
+    },
+    {
+      "file_name": "input_inventory.json",
+      "checksum": "sha256:0d67b97ed4ca368a8914ee8bb86fd6e2497bfb3d4b8dfd85b30b4b0a01355ca3",
+      "size_bytes": 17518
+    }
+  ]
+}

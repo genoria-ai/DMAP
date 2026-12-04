@@ -1,0 +1,63 @@
+{
+  "schema_version": "skill_execution_contract.v1",
+  "skill_name": "error-correction",
+  "tool_boundary": "extend_declared",
+  "required_tools": [
+    "read_skill_file",
+    "run_command"
+  ],
+  "optional_tools": [
+    "download_file_from_server_to_sandbox",
+    "upload_file_from_sandbox_to_server"
+  ],
+  "forbidden_tools": [
+    "run_code",
+    "request_expert_review"
+  ],
+  "run_command": {
+    "entrypoints": [
+      {
+        "path": "scripts/assess_error_correction.py",
+        "allowed_options": [
+          "--length",
+          "--oligo-count",
+          "--fragment-count",
+          "--output-dir",
+          "--force-rounds",
+          "--primer-design",
+          "--sequence-sha256",
+          "--primer-set-sha256"
+        ],
+        "required_options": [
+          "--primer-design",
+          "--output-dir"
+        ],
+        "argv_template": [
+          "--primer-design",
+          "{primer_design_artifact_path}",
+          "--output-dir",
+          "{error_correction_output_dir}"
+        ],
+        "template_bindings": [
+          {
+            "placeholder": "primer_design_artifact_path",
+            "context_path": [
+              "primer_design_artifact",
+              "path"
+            ]
+          },
+          {
+            "placeholder": "error_correction_output_dir",
+            "context_path": [
+              "error_correction_command_contract",
+              "output_dir"
+            ]
+          }
+        ]
+      }
+    ],
+    "activation": "stage_skill",
+    "shell_policy": "strict",
+    "lineage_checks": []
+  }
+}

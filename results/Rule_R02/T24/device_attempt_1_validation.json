@@ -1,0 +1,30 @@
+{
+  "tool": {
+    "name": "MGI AlphaTool SDK validator",
+    "version": "1.4.9"
+  },
+  "validation_level": "real_sdk_offline_build_and_native_export",
+  "script_sha256": "00947c190676eafb05a82a862be1cf6ea8f3fc4bba4eaacf174f24c7bfec8179",
+  "checks": {
+    "syntax": true,
+    "declared_contract_alignment": false,
+    "sdk_build": false,
+    "native_export": false,
+    "executed_trace_alignment": false
+  },
+  "error_codes": [
+    "INVALID_API_METHOD",
+    "SDK_OR_INTERFACE_ERROR",
+    "VOLUME_DRIFT"
+  ],
+  "hardware_run": "not_run",
+  "controller_validation": "not_run",
+  "native_outputs": [],
+  "limitations": "No physical accuracy, controller acceptance or wet-lab success is inferred.",
+  "exception": {
+    "type": "AttributeError",
+    "message": "'Pipette' object has no attribute 'transfer_invalid'"
+  },
+  "sdk_artifact_check_pass": false,
+  "trace_path": "/tmp/aio-dna-v15-rule-20261126/package/runs/Rule_R02_20261126/T24/tool_01_device_sdk/sdk_validation/executed_sdk_trace.json"
+}

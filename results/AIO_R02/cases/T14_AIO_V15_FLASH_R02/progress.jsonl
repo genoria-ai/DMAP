@@ -1,0 +1,11 @@
+{"at_utc": "2026-12-03T10:05:53.215461+00:00", "stage": "test storage prepared, no application process or Run", "published_tcp_ports": 0}
+{"at_utc": "2026-12-03T10:06:01.451427+00:00", "stage": "isolated services started", "published_tcp_ports": 0}
+{"at_utc": "2026-12-03T10:06:07.547781+00:00", "stage": "allowlisted inputs uploaded and restored with matching digests", "run_submissions": 0, "session_id": "4fb1e54f-480a-4121-8592-c583d0b16587"}
+{"at_utc": "2026-12-03T10:06:12.837821+00:00", "stage": "worker claiming original Run", "run_id": "e17b1dbf-c2a7-4b9b-b303-28c70efbc27f"}
+{"at_utc": "2026-12-03T10:06:42.870801+00:00", "stage": "observing real Run", "run_id": "e17b1dbf-c2a7-4b9b-b303-28c70efbc27f", "status": "running", "latest_db_event": {"seq": 13, "event_type": "step_updated", "tool_name": null}, "pending_checks": []}
+{"at_utc": "2026-12-03T10:06:50.803181+00:00", "stage": "awaiting metadata-only native plan check", "run_id": "e17b1dbf-c2a7-4b9b-b303-28c70efbc27f", "plan_sha256": "ba0573113a3d0a773c92f885f2886db9d8bee5f00f8b85f585d42a60c44f0c9a"}
+{"at_utc": "2026-12-03T10:07:21.822461+00:00", "stage": "observing real Run", "run_id": "e17b1dbf-c2a7-4b9b-b303-28c70efbc27f", "status": "running", "latest_db_event": {"seq": 190, "event_type": "step_updated", "tool_name": null}, "pending_checks": []}
+{"at_utc": "2026-12-03T10:07:51.836374+00:00", "stage": "observing real Run", "run_id": "e17b1dbf-c2a7-4b9b-b303-28c70efbc27f", "status": "running", "latest_db_event": {"seq": 358, "event_type": "agent_retry", "tool_name": null}, "pending_checks": []}
+{"at_utc": "2026-12-03T10:08:21.843416+00:00", "stage": "observing real Run", "run_id": "e17b1dbf-c2a7-4b9b-b303-28c70efbc27f", "status": "running", "latest_db_event": {"seq": 369, "event_type": "step_updated", "tool_name": null}, "pending_checks": []}
+{"at_utc": "2026-12-03T10:08:51.911663+00:00", "stage": "observing real Run", "run_id": "e17b1dbf-c2a7-4b9b-b303-28c70efbc27f", "status": "running", "latest_db_event": {"seq": 375, "event_type": "step_updated", "tool_name": null}, "pending_checks": []}
+{"at_utc": "2026-12-03T10:09:08.386347+00:00", "stage": "observation closed", "run_id": "e17b1dbf-c2a7-4b9b-b303-28c70efbc27f", "status": "completed"}

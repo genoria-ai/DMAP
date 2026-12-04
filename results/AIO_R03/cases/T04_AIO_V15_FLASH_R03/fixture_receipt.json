@@ -1,0 +1,44 @@
+{
+  "task": "T04",
+  "question": "Read the redesigned S7 FASTA and create an OMEGA target manifest listing every gene ID, nucleotide length and sequence checksum. Check for missing or duplicate IDs. Do not design oligos or generate a robot script. The supplied structured request states the same problem parameters, and the shared workflow profile applies equally to both arms.",
+  "session_id": "00721425-4167-4a8a-988e-baa7f2577229",
+  "input_files": [
+    "fixtures/S7_OMEGA_redesigned_5targets.fasta",
+    "requests/T04_request.json",
+    "shared_rules/workflow_profile.json"
+  ],
+  "restored_sha256": {
+    "T04_request.json": "f1d4f855aba418c47a1bd01ba132b9e4cbefb558a822107fc643b12ed2b19187",
+    "S7_OMEGA_redesigned_5targets.fasta": "d731d08d96b9717e8dc97cfcadf7b8cded0ffb7f92fb3196b6bf4092a97a0712",
+    "workflow_profile.json": "ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4"
+  },
+  "uploads": [
+    {
+      "name": "S7_OMEGA_redesigned_5targets.fasta",
+      "sha256": "sha256:d731d08d96b9717e8dc97cfcadf7b8cded0ffb7f92fb3196b6bf4092a97a0712",
+      "size": 3206,
+      "artifact_id": "f99680ef-ce66-49cb-8fb1-e786c57374a8"
+    },
+    {
+      "name": "T04_request.json",
+      "sha256": "sha256:f1d4f855aba418c47a1bd01ba132b9e4cbefb558a822107fc643b12ed2b19187",
+      "size": 222,
+      "artifact_id": "696b4eab-c443-4400-8be8-749df55eb36b"
+    },
+    {
+      "name": "workflow_profile.json",
+      "sha256": "sha256:ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4",
+      "size": 3542,
+      "artifact_id": "64c75932-dcfc-49f7-97bf-49488f8b4352"
+    }
+  ],
+  "sandbox_image": "sha256:f5d841096c743b862225c40667e23147ee1585736a437a582e3aa1d7d237fd17",
+  "sandbox_network_mode": "bridge",
+  "workspace_file_count": 3,
+  "dependencies": {
+    "db": true,
+    "redis": true,
+    "storage": true
+  },
+  "attestation": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319"
+}

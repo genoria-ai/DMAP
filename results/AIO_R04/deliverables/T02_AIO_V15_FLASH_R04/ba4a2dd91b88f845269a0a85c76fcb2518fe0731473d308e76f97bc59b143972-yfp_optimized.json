@@ -1,0 +1,74 @@
+{
+  "schema_version": "dnachisel_optimization.v2",
+  "total_sequences": 1,
+  "optimized_count": 1,
+  "failed_count": 0,
+  "relaxed_count": 0,
+  "organism": "e_coli",
+  "organism_source": "explicit_cli",
+  "reproducibility": {
+    "schema_version": "dnachisel.reproducibility.v1",
+    "random_seed": 42,
+    "seed_source": "default_cli",
+    "rng_backend": "numpy.random.legacy_global_random_state",
+    "dnachisel_version": "3.2.16",
+    "numpy_version": "2.3.5"
+  },
+  "identity_binding": {
+    "schema_version": "dnachisel.identity_binding.v1",
+    "identity_path": "/home/user/bucket/yfp_sequence_identity_approved.json",
+    "identity_artifact_sha256": "sha256:494951cf1c43f067b42bab2daa36500429f595ecd1f64e920e5d6854353178dc",
+    "requested_target": "YFP",
+    "selection_status": "approved",
+    "requires_sequence_confirmation": false,
+    "selected_sequence_kind": "dna",
+    "selected_sequence_role": "user_provided",
+    "selected_sequence_sha256": "sha256:5dc71821190e7864b2d3f0dbf23cd10b9c130698a868fc82e53fc1a0a469304e",
+    "source_accession": "upload-sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb:record-d5fb1d8c05d8c673",
+    "approval_receipt": {
+      "status": "verified",
+      "path": "/home/user/bucket/yfp_sequence_identity_approval_receipt.json",
+      "sha256": "sha256:efce58ea87c59f3bbacad6af9fe1434bf5d42357dca4cd68a93df15b896540e5"
+    }
+  },
+  "results": [
+    {
+      "id": "yfp",
+      "status": "optimized",
+      "original_length": 1275,
+      "optimized_length": 1275,
+      "gc_content": 0.5216,
+      "constraints_passed": true,
+      "hard_constraints_enforced": [
+        "EnforceTranslation",
+        "AvoidPattern:BsaI_site",
+        "AvoidPattern:BbsI_site",
+        "AvoidPattern:BpiI_site",
+        "AvoidPattern:BsmBI_site"
+      ],
+      "relaxed_constraints": [],
+      "max_homopolymer_run": 5,
+      "warnings": [],
+      "optimized_sequence": "ATGGTGAGCAAAGGCGAAGAAGATAACATGGCGATTATTAAAGAATTTATGCGCTTTAAAGTGCATATGGAAGGCAGCGTGAACGGCCATGAATTTGAAATTGAAGGCGAAGGCGAAGGCCGCCCGTATGAAGGCACCCAGACCGCGAAACTGAAAGTGACCAAAGGCGGCCCGCTGCCGTTTGCGTGGGATATTCTGAGCCCGCAGTTTATGTATGGCAGCAAAGCGTATGTGAAACATCCGGCGGATATTCCGGATTATCTGAAACTGAGCTTTCCGGAAGGCTTTAAATGGGAACGCGTGATGAACTTTGAGGATGGCGGCGTGGTGACCGTGACCCAGGATAGCAGCCTGCAGGATGGCGAATTTATTTATAAAGTGAAACTGCGCGGCACCAACTTTCCGAGCGATGGCCCGGTGATGCAGAAAAAGACCATGGGCTGGGAAGCGAGCAGCGAACGCATGTATCCGGAAGATGGCGCGCTGAAAGGCGAAATTAAACAGCGCCTGAAACTGAAAGATGGCGGCCATTATGATGCGGAAGTGAAAACCACCTATAAAGCGAAAAAGCCGGTGCAGCTGCCGGGCGCGTATAACGTGAACATTAAACTGGATATTACCAGCCATAACGAAGATTATACCATTGTGGAACAGTATGAACGCGCGGAAGGCCGCCATAGCACCGGCGGCATGGATGAACTGTATAAAATTGAAGGCCGCACCGGCGGCCTGAACGATATTTTTGAAGCGCAGAAAATTGAATGGCATGAAAAACCGACCGAAAACAACGAAGATTTTAACATTGTGGCGGTGGCGAGCAACTTTGCGACCACCGATCTGGATGCGGATCGCGGCAAACTGCCGGGCAAAAAGCTGCCGCTGGAAGTGCTGAAAGAAATGGAAGCGAACGCGCGCAAAGCGGGCTGCACCCGCGGCTGCCTGATTTGCCTGAGCCATATTAAATGCACCCCGAAAATGAAAAAGTTTATTCCGGGCCGCTGCCATACCTATGAAGGCGATAAAGAAAGCGCGCAGGGCGGCATTGGCGAAGCGATTGTGGATATTCCGGAAATTCCGGGCTTTAAAGATCTGGAACCGATGGAACAGTTTATTGCGCAGGTGGATCTGTGCGTGGATTGCACCACCGGCTGCCTGAAAGGCCTGGCGAACGTGCAGTGCAGCGATCTGCTGAAAAAGTGGCTGCCGCAGCGCTGCGCGACCTTTGCGAGCAAAATTCAGGGCCAGGTGGATAAAATTAAAGGCGCGGGCGGCGAT",
+      "error": null,
+      "source_sequence_kind": "dna",
+      "source_sequence_length": 1275,
+      "source_sequence_sha256": "sha256:5dc71821190e7864b2d3f0dbf23cd10b9c130698a868fc82e53fc1a0a469304e",
+      "input_sequence_sha256": "sha256:5dc71821190e7864b2d3f0dbf23cd10b9c130698a868fc82e53fc1a0a469304e",
+      "protein_to_dna_derivation": null,
+      "output_sequence_sha256": "sha256:427ee8b4bf320d311dfc39df6a0689427f2620f45ba1ed9b115913e3bd293057"
+    }
+  ],
+  "sequence_lineage": [
+    {
+      "id": "yfp",
+      "source_sequence_kind": "dna",
+      "source_sequence_sha256": "sha256:5dc71821190e7864b2d3f0dbf23cd10b9c130698a868fc82e53fc1a0a469304e",
+      "input_sequence_sha256": "sha256:5dc71821190e7864b2d3f0dbf23cd10b9c130698a868fc82e53fc1a0a469304e",
+      "output_sequence_sha256": "sha256:427ee8b4bf320d311dfc39df6a0689427f2620f45ba1ed9b115913e3bd293057",
+      "identity_selected_sequence_sha256": "sha256:5dc71821190e7864b2d3f0dbf23cd10b9c130698a868fc82e53fc1a0a469304e",
+      "protein_to_dna_derivation": null
+    }
+  ],
+  "output_file": "/home/user/bucket/yfp_optimized.fasta"
+}

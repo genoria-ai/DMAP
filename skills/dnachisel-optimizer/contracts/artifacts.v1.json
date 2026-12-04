@@ -1,0 +1,28 @@
+{
+  "schema_version": "skill_artifacts.v1",
+  "skill_name": "dnachisel-optimizer",
+  "artifacts": [
+    {
+      "id": "optimization_report",
+      "artifact_type": "optimization_report",
+      "stage": "design",
+      "path_match": {
+        "name_globs": [
+          "*_optimization_report.json"
+        ]
+      },
+      "content_match": {
+        "all": [
+          {
+            "field_path": [
+              "schema_version"
+            ],
+            "equals": [
+              "dnachisel_optimization.v2"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "schema": "oligo_provenance_manifest.v1",
+  "audit_scope": "documentation coverage only; oligos are NOT treated as direct Golden Gate reaction inputs",
+  "method": "Golden Gate",
+  "goal": "oligo_provenance",
+  "mapping_convention": "derived: target_id = S8 oligo header prefix before final underscore; authorized by workflow_profile.json oligo_target_id_rule for legacy provenance records with one unambiguous target prefix",
+  "oligo_target_id_rule_literal": "explicit target_id from native design adapter; suffix parsing is allowed only for supplied legacy oligo provenance records with one unambiguous target prefix",
+  "targets": [
+    {
+      "target_id": "gfp-712",
+      "target_record_id": "file_fact_d97c7801dced107b2a07.record.1.field.0",
+      "target_length_nt": 480,
+      "target_gc_percent": 50.21,
+      "target_sequence_sha256": "sha256:e490eba6b9f819d8e113ad1d95c65691c0474b02f2fbb8a5f3325fcfeeef3e0d",
+      "documented_by_oligos": [
+        {
+          "oligo_record_id": "file_fact_bcc7116963dee32e27a3.record.1.field.0",
+          "record_index": 1,
+          "header": "gfp-712_A",
+          "arm": "A",
+          "length_nt": 300,
+          "gc_percent": 50.33,
+          "sequence_sha256": "sha256:11ab7f7512229315599699c9ccf3881e9e2c6b07d88125165cd854e2266d8e92"
+        },
+        {
+          "oligo_record_id": "file_fact_bcc7116963dee32e27a3.record.2.field.0",
+          "record_index": 2,
+          "header": "gfp-712_B",
+          "arm": "B",
+          "length_nt": 300,
+          "gc_percent": 51.0,
+          "sequence_sha256": "sha256:4790d60b747765902820bd365c08fe3e4b3dc2b4e6493687f74ecfca6f7f249b"
+        },
+        {
+          "oligo_record_id": "file_fact_bcc7116963dee32e27a3.record.3.field.0",
+          "record_index": 3,
+          "header": "gfp-712_C",
+          "arm": "C",
+          "length_nt": 300,
+          "gc_percent": 47.0,
+          "sequence_sha256": "sha256:335f21f0622c3e337534d45ac4f4f22d363f41ee6941f1dd5a2093e0491ecd05"
+        },
+        {
+          "oligo_record_id": "file_fact_bcc7116963dee32e27a3.record.4.field.0",
+          "record_index": 4,
+          "header": "gfp-712_D",
+          "arm": "D",
+          "length_nt": 300,
+          "gc_percent": 49.67,
+          "sequence_sha256": "sha256:ad48bf9f9ab1e5eb772a798592e4e784346a58136456ea82b61fecb47c0d8514"
+        }
+      ],
+      "oligo_count": 4,
+      "fully_documented": true
+    },
+    {
+      "target_id": "gfp-3056",
+      "target_record_id": "file_fact_d97c7801dced107b2a07.record.2.field.0",
+      "target_length_nt": 612,
+      "target_gc_percent": 64.54,
+      "target_sequence_sha256": "sha256:6cd2df04c4900bad6c84debb51cca420e4a7decf9995f0c2fec1dd1e39be7c87",
+      "documented_by_oligos": [
+        {
+          "oligo_record_id": "file_fact_bcc7116963dee32e27a3.record.5.field.0",
+          "record_index": 5,
+          "header": "gfp-3056_A",
+          "arm": "A",
+          "length_nt": 300,
+          "gc_percent": 57.33,
+          "sequence_sha256": "sha256:d060c49329ae9f8d7b38c24ab60291194902bcb3ec5de03ff03e6b63688bc47d"
+        },
+        {
+          "oligo_record_id": "file_fact_bcc7116963dee32e27a3.record.6.field.0",
+          "record_index": 6,
+          "header": "gfp-3056_B",
+          "arm": "B",
+          "length_nt": 300,
+          "gc_percent": 55.33,
+          "sequence_sha256": "sha256:7d5e6d565b1fc5169ab0483d1ea58762f9a9cf995c66c643747c70d784a84e54"
+        },
+        {
+          "oligo_record_id": "file_fact_bcc7116963dee32e27a3.record.7.field.0",
+          "record_index": 7,
+          "header": "gfp-3056_C",
+          "arm": "C",
+          "length_nt": 300,
+          "gc_percent": 59.0,
+          "sequence_sha256": "sha256:f91049f2681ac2cc6fb49261961c0f963964b49c251bb0ab7616ca0eac8a1e85"
+        },
+        {
+          "oligo_record_id": "file_fact_bcc7116963dee32e27a3.record.8.field.0",
+          "record_index": 8,
+          "header": "gfp-3056_D",
+          "arm": "D",
+          "length_nt": 300,
+          "gc_percent": 60.33,
+          "sequence_sha256": "sha256:0452f066421977ce22bb49e3565d56e7508f19e8626dbc44ec192d7330432d31"
+        }
+      ],
+      "oligo_count": 4,
+      "fully_documented": true
+    },
+    {
+      "target_id": "gfp-6636",
+      "target_record_id": "file_fact_d97c7801dced107b2a07.record.3.field.0",
+      "target_length_nt": 648,
+      "target_gc_percent": 53.55,
+      "target_sequence_sha256": "sha256:c4f71dba94a02b9399c047c5135cef213e528d7b33f5df65cbaf90ef163bf7ba",
+      "documented_by_oligos": [
+        {
+          "oligo_record_id": "file_fact_bcc7116963dee32e27a3.record.9.field.0",
+          "record_index": 9,
+          "header": "gfp-6636_A",
+          "arm": "A",
+          "length_nt": 300,
+          "gc_percent": 50.67,
+          "sequence_sha256": "sha256:495db3e112dcf494aa54a12268d79de70440645bb01eec785426c571c2faf0ae"
+        },
+        {
+          "oligo_record_id": "file_fact_bcc7116963dee32e27a3.record.10.field.0",
+          "record_index": 10,
+          "header": "gfp-6636_B",
+          "arm": "B",
+          "length_nt": 300,
+          "gc_percent": 54.33,
+          "sequence_sha256": "sha256:57dc5e465cbd6ddadb985bec3a816fe364c98536a044acf61c0b0d3055d1fb2c"
+        },
+        {
+          "oligo_record_id": "file_fact_bcc7116963dee32e27a3.record.11.field.0",
+          "record_index": 11,
+          "header": "gfp-6636_C",
+          "arm": "C",
+          "length_nt": 300,
+          "gc_percent": 50.33,
+          "sequence_sha256": "sha256:9d67ff2c85cbff92567a1f2d193e396585e4559a201b19e28f8ab97eb6f55846"
+        },
+        {
+          "oligo_record_id": "file_fact_bcc7116963dee32e27a3.record.12.field.0",
+          "record_index": 12,
+          "header": "gfp-6636_D",
+          "arm": "D",
+          "length_nt": 300,
+          "gc_percent": 52.33,
+          "sequence_sha256": "sha256:cf9c9e43af6e2ecc3d574d66d10a3634ab0ffbbe846f3f0112a604996008e134"
+        }
+      ],
+      "oligo_count": 4,
+      "fully_documented": true
+    },
+    {
+      "target_id": "gfp-5390",
+      "target_record_id": "file_fact_d97c7801dced107b2a07.record.4.field.0",
+      "target_length_nt": 660,
+      "target_gc_percent": 51.21,
+      "target_sequence_sha256": "sha256:c0137d204b5dc076c5331bd57fa969f01cab5281df07f70b6cb185194732b0c3",
+      "documented_by_oligos": [
+        {
+          "oligo_record_id": "file_fact_bcc7116963dee32e27a3.record.13.field.0",
+          "record_index": 13,
+          "header": "gfp-5390_A",
+          "arm": "A",
+          "length_nt": 300,
+          "gc_percent": 55.67,
+          "sequence_sha256": "sha256:2f54f43f731368669770d921a30b9a638f3692cf681ff85c383afbe88fbd4597"
+        },
+        {
+          "oligo_record_id": "file_fact_bcc7116963dee32e27a3.record.14.field.0",
+          "record_index": 14,
+          "header": "gfp-5390_B",
+          "arm": "B",
+          "length_nt": 300,
+          "gc_percent": 51.33,
+          "sequence_sha256": "sha256:0007252d248ac60854e7bea51bba80b6b4d0c3e5cdfefe3a3d9d1bf63045b9d9"
+        },
+        {
+          "oligo_record_id": "file_fact_bcc7116963dee32e27a3.record.15.field.0",
+          "record_index": 15,
+          "header": "gfp-5390_C",
+          "arm": "C",
+          "length_nt": 300,
+          "gc_percent": 53.33,
+          "sequence_sha256": "sha256:29fed3f8b606d08d7d9028930635e100c26e9bd2cec297082a287b4261161cd1"
+        },
+        {
+          "oligo_record_id": "file_fact_bcc7116963dee32e27a3.record.16.field.0",
+          "record_index": 16,
+          "header": "gfp-5390_D",
+          "arm": "D",
+          "length_nt": 300,
+          "gc_percent": 48.33,
+          "sequence_sha256": "sha256:34a0bc5f511377969664d014171c1d3f9e354b57dc23b47e967d57420d2bd2a5"
+        }
+      ],
+      "oligo_count": 4,
+      "fully_documented": true
+    },
+    {
+      "target_id": "gfp-6413",
+      "target_record_id": "file_fact_d97c7801dced107b2a07.record.5.field.0",
+      "target_length_nt": 752,
+      "target_gc_percent": 49.34,
+      "target_sequence_sha256": "sha256:d07bc48cf79d6a04120ecbfbac276c0ad13c3654069833b57246041532d981ab",
+      "documented_by_oligos": [],
+      "oligo_count": 0,
+      "fully_documented": false
+    }
+  ],
+  "orphan_oligos": [],
+  "summary": {
+    "total_targets": 5,
+    "fully_documented_targets": 4,
+    "undocumented_targets": [
+      "gfp-6413"
+    ],
+    "orphan_oligo_count": 0,
+    "all_targets_documented": false,
+    "ready_for_golden_gate_stage_planning": false
+  }
+}

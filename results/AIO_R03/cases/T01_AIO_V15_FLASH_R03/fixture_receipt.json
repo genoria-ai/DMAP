@@ -1,0 +1,44 @@
+{
+  "task": "T01",
+  "question": "From the supplied S4 FASTA, select the EGFP gene for a future PCA task. Return a one-record FASTA and a short report with its record ID, sequence length and input-file checksum. Do not design oligos or generate a robot protocol. The supplied structured request states the same problem parameters, and the shared workflow profile applies equally to both arms.",
+  "session_id": "c80f214a-9c4c-432b-a23e-1a6857956d2f",
+  "input_files": [
+    "fixtures/S4_PCA_5targets.fasta",
+    "requests/T01_request.json",
+    "shared_rules/workflow_profile.json"
+  ],
+  "restored_sha256": {
+    "S4_PCA_5targets.fasta": "adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb",
+    "T01_request.json": "cdf43e243c86802397abc72fd7e36d61d650ad23a6ebf7b3fe8ab2df80b9806e",
+    "workflow_profile.json": "ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4"
+  },
+  "uploads": [
+    {
+      "name": "S4_PCA_5targets.fasta",
+      "sha256": "sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb",
+      "size": 5727,
+      "artifact_id": "17d5a85a-649d-4b19-a6ce-db36127458d5"
+    },
+    {
+      "name": "T01_request.json",
+      "sha256": "sha256:cdf43e243c86802397abc72fd7e36d61d650ad23a6ebf7b3fe8ab2df80b9806e",
+      "size": 216,
+      "artifact_id": "c4fe2549-b478-4a34-9486-8399b2d099d7"
+    },
+    {
+      "name": "workflow_profile.json",
+      "sha256": "sha256:ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4",
+      "size": 3542,
+      "artifact_id": "97f6b692-ee6a-4731-aeb0-438e4770bd2b"
+    }
+  ],
+  "sandbox_image": "sha256:f5d841096c743b862225c40667e23147ee1585736a437a582e3aa1d7d237fd17",
+  "sandbox_network_mode": "bridge",
+  "workspace_file_count": 3,
+  "dependencies": {
+    "db": true,
+    "redis": true,
+    "storage": true
+  },
+  "attestation": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319"
+}

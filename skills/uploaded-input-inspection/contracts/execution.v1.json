@@ -1,0 +1,12 @@
+{
+  "schema_version": "skill_execution_contract.v1",
+  "skill_name": "uploaded-input-inspection",
+  "tool_boundary": "exact",
+  "required_tools": [
+    "read_skill_file",
+    "inspect_uploaded_inputs",
+    "read_uploaded_input_facts"
+  ],
+  "optional_tools": [],
+  "forbidden_tools": []
+}

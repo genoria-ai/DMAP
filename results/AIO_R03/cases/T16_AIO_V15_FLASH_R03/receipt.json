@@ -1,0 +1,104 @@
+{
+  "task": "T16",
+  "run_id": "48e27ac3-738c-4907-9068-931cef9f50e7",
+  "session_id": "f920dcd2-7c86-435f-bfeb-ae30a8839809",
+  "db_run": {
+    "status": "completed",
+    "started_at": "2026-12-03 10:43:39.394238+00:00",
+    "ended_at": "2026-12-03 10:50:07.386538+00:00",
+    "error_message": null,
+    "llm_calls": 56,
+    "tool_calls": 55,
+    "llm_input_tokens": 2200861,
+    "llm_output_tokens": 26068,
+    "duration_ms": 386928,
+    "release_attestation": {
+      "status": "verified",
+      "sandbox": {
+        "profile": "headless-compute-v1",
+        "image_id": "sha256:f5d841096c743b862225c40667e23147ee1585736a437a582e3aa1d7d237fd17",
+        "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+        "source_sha256": "sha256:4137d2f147a178625fb21ffc140e745fa54141282b7125e6fcd786f60a2851bd"
+      },
+      "segment": "resume",
+      "segments": [
+        {
+          "status": "verified",
+          "sandbox": {
+            "profile": "headless-compute-v1",
+            "image_id": "sha256:f5d841096c743b862225c40667e23147ee1585736a437a582e3aa1d7d237fd17",
+            "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+            "source_sha256": "sha256:4137d2f147a178625fb21ffc140e745fa54141282b7125e6fcd786f60a2851bd"
+          },
+          "segment": "fresh",
+          "worker_id": "worker-7c560a2a",
+          "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+          "recorded_at": "2026-12-03T10:43:39.488458+00:00",
+          "attestation_id": "87154d6a-4c26-44dc-a77e-84235c5c74e9",
+          "schema_version": "aio_dna_run_release_attestation.v1",
+          "fingerprint_sha256": "sha256:b49b0da9534e23cdf70c3c59dc1279783e1de2f4eea073162a2786e81615252b",
+          "worker_source_sha256": "sha256:34dbfc05a78e453209ace44e9f25509ab0ccebaff8367b1dc3d3fe346d4e469a"
+        },
+        {
+          "status": "verified",
+          "sandbox": {
+            "profile": "headless-compute-v1",
+            "image_id": "sha256:f5d841096c743b862225c40667e23147ee1585736a437a582e3aa1d7d237fd17",
+            "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+            "source_sha256": "sha256:4137d2f147a178625fb21ffc140e745fa54141282b7125e6fcd786f60a2851bd"
+          },
+          "segment": "resume",
+          "worker_id": "worker-7c560a2a",
+          "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+          "recorded_at": "2026-12-03T10:44:12.055701+00:00",
+          "attestation_id": "1f12fd17-1170-41df-88bf-ba161a37a13c",
+          "schema_version": "aio_dna_run_release_attestation.v1",
+          "fingerprint_sha256": "sha256:b49b0da9534e23cdf70c3c59dc1279783e1de2f4eea073162a2786e81615252b",
+          "worker_source_sha256": "sha256:34dbfc05a78e453209ace44e9f25509ab0ccebaff8367b1dc3d3fe346d4e469a"
+        }
+      ],
+      "worker_id": "worker-7c560a2a",
+      "release_id": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319",
+      "recorded_at": "2026-12-03T10:44:12.055701+00:00",
+      "attestation_id": "1f12fd17-1170-41df-88bf-ba161a37a13c",
+      "schema_version": "aio_dna_run_release_attestation.v1",
+      "fingerprint_sha256": "sha256:b49b0da9534e23cdf70c3c59dc1279783e1de2f4eea073162a2786e81615252b",
+      "worker_source_sha256": "sha256:34dbfc05a78e453209ace44e9f25509ab0ccebaff8367b1dc3d3fe346d4e469a"
+    }
+  },
+  "elapsed_seconds": 388.283,
+  "last_event": {
+    "seq": 455,
+    "event_type": "stream_end",
+    "tool_name": null
+  },
+  "checkpoint_count": 107,
+  "formal_score": null,
+  "artifacts": [
+    {
+      "file_name": "final-document-audit.md",
+      "checksum": "sha256:e6b7e724fce1f0a9ba311173baef9954c479fa647e6ea9def6ec00d98f3e9ad5",
+      "size_bytes": 2488
+    },
+    {
+      "file_name": "input_inventory.json",
+      "checksum": "sha256:5b0be2e2a87792a882274b8b5d9c3dbcc4c33706d10bf271e8f1ef18813fc867",
+      "size_bytes": 159561
+    },
+    {
+      "file_name": "observed-4f13e5579473ce871e75c9314d16cde7.json",
+      "checksum": "sha256:8dd51b455c9336c148ee95248ee149ec80121e9b2e97f1e024c4ff305dfe5356",
+      "size_bytes": 178
+    },
+    {
+      "file_name": "observed-fac58994847b3c3032e612711425484e.json",
+      "checksum": "sha256:2a72ef7406d8fd19cafc040020808048cc35d338d9a77a67c6567b22d268d4da",
+      "size_bytes": 163
+    },
+    {
+      "file_name": "tip_schedule_check_report.json",
+      "checksum": "sha256:7bdee2683f7a717a1c032e46c8a9e59468c33e463b1791902c7078f3b48057eb",
+      "size_bytes": 3908
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{"event": "workflow_start", "elapsed_seconds": 0.0007280609861481935, "goal": "batch_schedule", "method": "PCA"}
+{"event": "checkpoint", "elapsed_seconds": 0.02622900399728678, "stage": "batch_proposal", "occurrence": 1, "before": "checkpoint_batch_proposal_1_before.json", "after": "checkpoint_batch_proposal_1_after.json", "changed": true}
+{"event": "constraint_violation", "elapsed_seconds": 0.026290679001249373, "stage": "batch_proposal", "code": "RUN_CAPACITY_EXCEEDED"}
+{"event": "local_repair", "elapsed_seconds": 0.02632404799805954, "stage": "batch_proposal", "repair_round": 1, "basis": "shared run-capacity rule"}
+{"event": "checkpoint", "elapsed_seconds": 0.05123386697960086, "stage": "batch_after_capacity_check", "occurrence": 1, "before": "checkpoint_batch_after_capacity_check_1_before.json", "after": "checkpoint_batch_after_capacity_check_1_after.json", "changed": true}
+{"event": "constraint_violation", "elapsed_seconds": 0.05127016600454226, "stage": "batch_after_capacity_check", "code": "DESTINATION_COLLISION"}
+{"event": "local_repair", "elapsed_seconds": 0.052564370998879895, "stage": "batch_after_capacity_check", "repair_round": 1, "basis": "shared unique-resource allocator"}
+{"event": "workflow_end", "elapsed_seconds": 0.05289484400418587, "execution_status": "artifacts_produced", "reason": null}

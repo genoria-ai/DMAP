@@ -1,0 +1,14 @@
+{
+  "schema_version": "skill_review_integrity.v1",
+  "skill_name": "mutant-library-design",
+  "artifact_boundary": true,
+  "requires_validator": true,
+  "validator": {
+    "selectors": [
+      {"tool_name": "run_command", "command_script": "/home/user/skills/mutant-library-design/scripts/validate_library.py"},
+      {"operation_kind": "validation"}
+    ],
+    "accepted_statuses": ["pass", "warn"]
+  },
+  "profiles": []
+}

@@ -1,0 +1,38 @@
+{
+  "baseline_status": "repaired",
+  "response": {
+    "task_id": "T14",
+    "detected_error_codes": [
+      "SLOT_COLLISION"
+    ],
+    "corrected": {
+      "items": [
+        {
+          "id": "PCR_plate",
+          "slot": 1,
+          "movable": false
+        },
+        {
+          "id": "tiprack",
+          "slot": 3,
+          "movable": true
+        },
+        {
+          "id": "thermocycler",
+          "slot": 2,
+          "movable": false
+        }
+      ]
+    }
+  },
+  "findings": [
+    {
+      "code": "SLOT_COLLISION",
+      "detail": "Resource is assigned more than once",
+      "rule": "deck_resource_assignment"
+    }
+  ],
+  "matched_rules": [
+    "deck_resource_assignment"
+  ]
+}

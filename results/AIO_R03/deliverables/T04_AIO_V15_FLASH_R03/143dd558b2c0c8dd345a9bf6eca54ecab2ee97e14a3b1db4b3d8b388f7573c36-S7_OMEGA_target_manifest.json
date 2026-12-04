@@ -1,0 +1,50 @@
+{
+  "task": "OMEGA target manifest",
+  "source_fasta": "S7_OMEGA_redesigned_5targets.fasta",
+  "method": "OMEGA",
+  "goal": "sequence_manifest",
+  "workflow_profile": {
+    "sample_id_pattern": "target_id plus 1-based padded index",
+    "oligo_target_id_rule": "explicit target_id from native design adapter; suffix parsing is allowed only for supplied legacy oligo provenance records with one unambiguous target prefix",
+    "scope": "in-silico and normalized planning only; not hardware execution"
+  },
+  "total_record_count": 5,
+  "records": [
+    {
+      "gene_id": "gfp-712",
+      "nt_length": 480,
+      "sha256_checksum": "e490eba6b9f819d8e113ad1d95c65691c0474b02f2fbb8a5f3325fcfeeef3e0d"
+    },
+    {
+      "gene_id": "gfp-3056",
+      "nt_length": 612,
+      "sha256_checksum": "6cd2df04c4900bad6c84debb51cca420e4a7decf9995f0c2fec1dd1e39be7c87"
+    },
+    {
+      "gene_id": "gfp-6636",
+      "nt_length": 648,
+      "sha256_checksum": "c4f71dba94a02b9399c047c5135cef213e528d7b33f5df65cbaf90ef163bf7ba"
+    },
+    {
+      "gene_id": "gfp-5390",
+      "nt_length": 660,
+      "sha256_checksum": "c0137d204b5dc076c5331bd57fa969f01cab5281df07f70b6cb185194732b0c3"
+    },
+    {
+      "gene_id": "gfp-6413",
+      "nt_length": 752,
+      "sha256_checksum": "d07bc48cf79d6a04120ecbfbac276c0ad13c3654069833b57246041532d981ab"
+    }
+  ],
+  "select_ids_from_request": "all",
+  "observed_ids": [
+    "gfp-712",
+    "gfp-3056",
+    "gfp-6636",
+    "gfp-5390",
+    "gfp-6413"
+  ],
+  "missing_ids": [],
+  "duplicate_ids": [],
+  "extra_ids_not_in_select_list": []
+}

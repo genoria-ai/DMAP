@@ -1,0 +1,11 @@
+{"at_utc": "2026-12-03T13:03:08.912433+00:00", "stage": "test storage prepared, no application process or Run", "published_tcp_ports": 0}
+{"at_utc": "2026-12-03T13:03:17.094787+00:00", "stage": "isolated services started", "published_tcp_ports": 0}
+{"at_utc": "2026-12-03T13:03:23.299093+00:00", "stage": "allowlisted inputs uploaded and restored with matching digests", "run_submissions": 0, "session_id": "7d98744e-6a91-4180-80c5-7c9e49a989d6"}
+{"at_utc": "2026-12-03T13:03:28.545689+00:00", "stage": "worker claiming original Run", "run_id": "f6833987-9e1f-47d0-9f53-e240feeb6ccc"}
+{"at_utc": "2026-12-03T13:03:58.575419+00:00", "stage": "observing real Run", "run_id": "f6833987-9e1f-47d0-9f53-e240feeb6ccc", "status": "running", "latest_db_event": {"seq": 19, "event_type": "step_updated", "tool_name": null}, "pending_checks": []}
+{"at_utc": "2026-12-03T13:04:27.012320+00:00", "stage": "awaiting metadata-only native plan check", "run_id": "f6833987-9e1f-47d0-9f53-e240feeb6ccc", "plan_sha256": "1a8bcabe3901e05eb8c4fb2754b9410f191e01782510cbe01f47be49de0f61a7"}
+{"at_utc": "2026-12-03T13:04:58.035651+00:00", "stage": "observing real Run", "run_id": "f6833987-9e1f-47d0-9f53-e240feeb6ccc", "status": "running", "latest_db_event": {"seq": 201, "event_type": "step_updated", "tool_name": null}, "pending_checks": []}
+{"at_utc": "2026-12-03T13:05:28.046953+00:00", "stage": "observing real Run", "run_id": "f6833987-9e1f-47d0-9f53-e240feeb6ccc", "status": "running", "latest_db_event": {"seq": 216, "event_type": "tool_call_start", "tool_name": "read_uploaded_input_facts"}, "pending_checks": []}
+{"at_utc": "2026-12-03T13:05:58.059383+00:00", "stage": "observing real Run", "run_id": "f6833987-9e1f-47d0-9f53-e240feeb6ccc", "status": "running", "latest_db_event": {"seq": 237, "event_type": "tool_call_end", "tool_name": "run_code"}, "pending_checks": []}
+{"at_utc": "2026-12-03T13:06:28.075141+00:00", "stage": "observing real Run", "run_id": "f6833987-9e1f-47d0-9f53-e240feeb6ccc", "status": "running", "latest_db_event": {"seq": 253, "event_type": "todo_upsert", "tool_name": null}, "pending_checks": []}
+{"at_utc": "2026-12-03T13:06:46.203503+00:00", "stage": "observation closed", "run_id": "f6833987-9e1f-47d0-9f53-e240feeb6ccc", "status": "completed"}

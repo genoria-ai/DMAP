@@ -1,0 +1,102 @@
+{
+  "schema_version": "skill_outcome_contract.v1",
+  "skill_name": "dnachisel-optimizer",
+  "transitions": [
+    {
+      "id": "optimization_generated",
+      "tool_name": "run_command",
+      "payload_match": {
+        "status": "success"
+      },
+      "envelope": {
+        "require_wrapper": true,
+        "allowed_exit_codes": [
+          0
+        ],
+        "require_stderr_empty": true,
+        "require_error_empty": true
+      },
+      "effects": {
+        "failure_disposition": "continue",
+        "dbtl_status": "pass",
+        "dbtl_operation_kind": "generation",
+        "defer_review_types": []
+      },
+      "recovery_skills": [],
+      "executor_instruction": "",
+      "summary": "The codon-optimized sequence and its structured report were generated."
+    },
+    {
+      "id": "optimization_validation_passed",
+      "tool_name": "run_command",
+      "payload_match": {
+        "status": "pass"
+      },
+      "envelope": {
+        "require_wrapper": true,
+        "allowed_exit_codes": [
+          0
+        ],
+        "require_stderr_empty": true,
+        "require_error_empty": true
+      },
+      "effects": {
+        "failure_disposition": "continue",
+        "dbtl_status": "pass",
+        "dbtl_operation_kind": "validation",
+        "defer_review_types": []
+      },
+      "recovery_skills": [],
+      "executor_instruction": "",
+      "summary": "The codon-optimization validation passed."
+    },
+    {
+      "id": "optimization_validation_warning",
+      "tool_name": "run_command",
+      "payload_match": {
+        "status": "warn"
+      },
+      "envelope": {
+        "require_wrapper": true,
+        "allowed_exit_codes": [
+          0
+        ],
+        "require_stderr_empty": true,
+        "require_error_empty": true
+      },
+      "effects": {
+        "failure_disposition": "continue",
+        "dbtl_status": "warn",
+        "dbtl_operation_kind": "validation",
+        "defer_review_types": []
+      },
+      "recovery_skills": [],
+      "executor_instruction": "",
+      "summary": "The codon-optimization validation completed with disclosed soft warnings."
+    },
+    {
+      "id": "optimization_validation_failed",
+      "tool_name": "run_command",
+      "payload_match": {
+        "status": "fail"
+      },
+      "envelope": {
+        "require_wrapper": true,
+        "allowed_exit_codes": [
+          1
+        ],
+        "require_stderr_empty": true,
+        "require_error_empty": true
+      },
+      "effects": {
+        "failure_disposition": "fail",
+        "dbtl_status": "fail",
+        "dbtl_operation_kind": "validation",
+        "defer_review_types": []
+      },
+      "recovery_skills": [],
+      "executor_instruction": "",
+      "summary": "The codon-optimization validation failed a hard constraint."
+    }
+  ]
+}

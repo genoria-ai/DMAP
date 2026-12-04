@@ -1,0 +1,115 @@
+{
+  "task_id": "T21",
+  "goal": "redesign_gap",
+  "method": "OMEGA",
+  "comparison": {
+    "s5_pool_file": "S5_OMEGA_230nt_targets.fasta",
+    "s5_target_count": 11,
+    "s7_pool_file": "S7_OMEGA_redesigned_5targets.fasta",
+    "s7_target_count": 5
+  },
+  "shared_ids": [
+    "gfp-712"
+  ],
+  "missing_in_s7_ids": [
+    "gfp-1090",
+    "gfp-1099",
+    "gfp-1199",
+    "gfp-1251",
+    "gfp-1496",
+    "gfp-3326",
+    "gfp-5546",
+    "gfp-6045",
+    "gfp-6634",
+    "gfp-688"
+  ],
+  "new_in_s7_ids": [
+    "gfp-3056",
+    "gfp-5390",
+    "gfp-6413",
+    "gfp-6636"
+  ],
+  "shared_sequence_comparison": [
+    {
+      "target_id": "gfp-712",
+      "identical": false,
+      "s5_length_nt": 477,
+      "s7_length_nt": 480,
+      "verdict": "divergent"
+    }
+  ],
+  "coverage_manifest": [
+    {
+      "target_id": "gfp-712",
+      "status": "pending",
+      "reason": "present in S7 but sequence divergent (477 vs 480 nt); requires redesign verification"
+    },
+    {
+      "target_id": "gfp-6634",
+      "status": "pending",
+      "reason": "absent from S7 pool"
+    },
+    {
+      "target_id": "gfp-1090",
+      "status": "pending",
+      "reason": "absent from S7 pool"
+    },
+    {
+      "target_id": "gfp-1099",
+      "status": "pending",
+      "reason": "absent from S7 pool"
+    },
+    {
+      "target_id": "gfp-1199",
+      "status": "pending",
+      "reason": "absent from S7 pool"
+    },
+    {
+      "target_id": "gfp-1251",
+      "status": "pending",
+      "reason": "absent from S7 pool"
+    },
+    {
+      "target_id": "gfp-1496",
+      "status": "pending",
+      "reason": "absent from S7 pool"
+    },
+    {
+      "target_id": "gfp-3326",
+      "status": "pending",
+      "reason": "absent from S7 pool"
+    },
+    {
+      "target_id": "gfp-5546",
+      "status": "pending",
+      "reason": "absent from S7 pool"
+    },
+    {
+      "target_id": "gfp-6045",
+      "status": "pending",
+      "reason": "absent from S7 pool"
+    },
+    {
+      "target_id": "gfp-688",
+      "status": "pending",
+      "reason": "absent from S7 pool"
+    }
+  ],
+  "fidelity_metrics_by_source": {
+    "source_label": "Supplementary_Material.docx Tables S9 and S11; colony-PCR result from Manuscript.docx",
+    "predicted_fidelity": {
+      "initial_230nt_pool": 0.31139347318495175,
+      "initial_300nt_pool": 0.6812871814603849,
+      "redesigned_5target_subpool": 0.9886426386101271
+    },
+    "observed_expected_size_colony_pcr": {
+      "numerator": 30,
+      "denominator": 32,
+      "rate": 0.9375
+    },
+    "note": "Predicted design fidelity and observed expected-size colony-PCR rate are distinct endpoints."
+  },
+  "full_pool_performance_claim": false,
+  "caveat": "The redesigned_5target_subpool fidelity applies only to the 5-target subpool, not to an 11-target full pool; no full-pool performance is asserted.",
+  "workflow_profile_applies_to_both_arms": true
+}

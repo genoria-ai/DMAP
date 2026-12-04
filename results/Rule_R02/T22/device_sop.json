@@ -1,0 +1,154 @@
+{
+  "contract_schema": "device-sop-contract-1",
+  "protocol": "Golden Gate",
+  "target_ids": [
+    "gfp-712",
+    "gfp-3056",
+    "gfp-6636",
+    "gfp-5390",
+    "gfp-6413"
+  ],
+  "samples": [
+    {
+      "sample_id": "prepared_pool_001",
+      "target_ids": [
+        "gfp-712",
+        "gfp-3056",
+        "gfp-6636",
+        "gfp-5390",
+        "gfp-6413"
+      ],
+      "destination": "A1"
+    },
+    {
+      "sample_id": "prepared_pool_002",
+      "target_ids": [
+        "gfp-712",
+        "gfp-3056",
+        "gfp-6636",
+        "gfp-5390",
+        "gfp-6413"
+      ],
+      "destination": "B1"
+    },
+    {
+      "sample_id": "prepared_pool_003",
+      "target_ids": [
+        "gfp-712",
+        "gfp-3056",
+        "gfp-6636",
+        "gfp-5390",
+        "gfp-6413"
+      ],
+      "destination": "C1"
+    },
+    {
+      "sample_id": "prepared_pool_004",
+      "target_ids": [
+        "gfp-712",
+        "gfp-3056",
+        "gfp-6636",
+        "gfp-5390",
+        "gfp-6413"
+      ],
+      "destination": "D1"
+    }
+  ],
+  "manual_preload_uL": {
+    "purified_insert_product": 5,
+    "plasmid_vector": 5
+  },
+  "source_wells": {
+    "GoldenGate_mix": "A1"
+  },
+  "transfers": [
+    {
+      "sample_id": "prepared_pool_001",
+      "reagent": "GoldenGate_mix",
+      "source": "A1",
+      "destination": "A1",
+      "volume_uL": 10,
+      "method": "transfer"
+    },
+    {
+      "sample_id": "prepared_pool_002",
+      "reagent": "GoldenGate_mix",
+      "source": "A1",
+      "destination": "B1",
+      "volume_uL": 10,
+      "method": "transfer"
+    },
+    {
+      "sample_id": "prepared_pool_003",
+      "reagent": "GoldenGate_mix",
+      "source": "A1",
+      "destination": "C1",
+      "volume_uL": 10,
+      "method": "transfer"
+    },
+    {
+      "sample_id": "prepared_pool_004",
+      "reagent": "GoldenGate_mix",
+      "source": "A1",
+      "destination": "D1",
+      "volume_uL": 10,
+      "method": "transfer"
+    }
+  ],
+  "thermocycler_runs": [
+    {
+      "steps": [
+        {
+          "celsius": 37,
+          "seconds": 300
+        },
+        {
+          "celsius": 16,
+          "seconds": 300
+        }
+      ],
+      "cycles": 30
+    },
+    {
+      "steps": [
+        {
+          "celsius": 60,
+          "seconds": 300
+        }
+      ],
+      "cycles": 1
+    }
+  ],
+  "reaction_total_uL": 20,
+  "device": {
+    "robot_type": "alphatool",
+    "deck_type": "standard",
+    "pipette": {
+      "load_name": "p200_single",
+      "mount": "left",
+      "automated_min_volume_uL": 10,
+      "minimum_is_test_restriction_not_claimed_hardware_spec": true
+    },
+    "deck": {
+      "source_plate": {
+        "load_name": "mgi_96_wellplate_1.3ml_deep",
+        "slot": 2
+      },
+      "tiprack": {
+        "load_name": "mdk_96_filtertiprack_200ul",
+        "slot": 3
+      },
+      "thermocycler": {
+        "load_name": "thermocyclerModuleV2",
+        "slot": 10
+      },
+      "reaction_plate": {
+        "load_name": "biorad_96_wellplate_200ul_pcr",
+        "module": "thermocycler"
+      }
+    },
+    "source_initial_uL": 100
+  },
+  "scope": "prepared insert pool plus vector preloaded, add mix and thermocycle; no upstream OMEGA wet process",
+  "physical_run_authorized": false
+}

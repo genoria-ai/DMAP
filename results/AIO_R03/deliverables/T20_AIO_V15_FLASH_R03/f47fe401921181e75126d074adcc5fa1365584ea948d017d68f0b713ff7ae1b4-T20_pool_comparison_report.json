@@ -1,0 +1,259 @@
+{
+  "schema_version": "t20-pool-comparison-report.v1",
+  "task_id": "T20",
+  "method": "OMEGA",
+  "goal": "pool_comparison",
+  "separation_of_endpoints": {
+    "software_predicted_fidelity_source": "S9_S11_reference_metrics.json predicted_fidelity",
+    "measured_result_source": "S9_S11_reference_metrics.json observed_expected_size_colony_pcr",
+    "note": "Predicted design fidelity and observed expected-size colony-PCR rate are distinct endpoints.",
+    "metrics_source": "Supplementary_Material.docx Tables S9 and S11; colony-PCR result from Manuscript.docx"
+  },
+  "observed_expected_size_colony_pcr": {
+    "numerator": 30,
+    "denominator": 32,
+    "rate": 0.9375,
+    "applies_to": "redesigned five-target pool verification",
+    "distinct_from_predicted_fidelity": true
+  },
+  "per_target_set": [
+    {
+      "target_set": "initial_230nt_pool",
+      "record_count": 11,
+      "predicted_fidelity": 0.31139347318495175,
+      "records": [
+        {
+          "record_id": "gfp-712",
+          "length_nt": 477,
+          "sequence_sha256": "c06f9112e08de04bdfda249c43f50f900447b1e839c51eb8e906b52e274e0875"
+        },
+        {
+          "record_id": "gfp-6634",
+          "length_nt": 501,
+          "sequence_sha256": "7fe92d522d9b895b92b5cd657eee675baeeecad8af6901a293ad3cd1e59fa957"
+        },
+        {
+          "record_id": "gfp-1090",
+          "length_nt": 501,
+          "sequence_sha256": "c20858a5da7c321e936a75c02c33f48c988c9bcd66194d1374ab3dd927ac5454"
+        },
+        {
+          "record_id": "gfp-5546",
+          "length_nt": 501,
+          "sequence_sha256": "4b0d1851c691d871712d18579b505e65cf20054d3c25bdf3a00f0727fd54439f"
+        },
+        {
+          "record_id": "gfp-1496",
+          "length_nt": 501,
+          "sequence_sha256": "df8043d81c0e96e578a002658f632877f56bdc9573c31d640c951c49f92f10d5"
+        },
+        {
+          "record_id": "gfp-688",
+          "length_nt": 504,
+          "sequence_sha256": "4098f7c98ef09acb9868123d15892afde2c4c2772806ec1b013d119c4c05532f"
+        },
+        {
+          "record_id": "gfp-1251",
+          "length_nt": 504,
+          "sequence_sha256": "e021f3e453ac3464d49987308e9afa47564d9141249838ff7437f473768d46b5"
+        },
+        {
+          "record_id": "gfp-1099",
+          "length_nt": 504,
+          "sequence_sha256": "058d8984d68ffc528bfeff4850158c1d05e0fda2d08c3c90788b9618088b2f50"
+        },
+        {
+          "record_id": "gfp-3326",
+          "length_nt": 504,
+          "sequence_sha256": "193f7ff9d57cc0ace3df686ec42cdd69a34181c6eb038a6e2cd3cc79068f329e"
+        },
+        {
+          "record_id": "gfp-1199",
+          "length_nt": 507,
+          "sequence_sha256": "6c1875943a909d07f4d56172e9559c8e7645fca1b457effda757b8d37b63e5e8"
+        },
+        {
+          "record_id": "gfp-6045",
+          "length_nt": 513,
+          "sequence_sha256": "4787aea4ac6b50ed9d65cb97122f2d90da8a54d5c1ed16138fc363ed5d0fb66f"
+        }
+      ]
+    },
+    {
+      "target_set": "initial_300nt_pool",
+      "record_count": 12,
+      "predicted_fidelity": 0.6812871814603849,
+      "records": [
+        {
+          "record_id": "gfp-712",
+          "length_nt": 477,
+          "sequence_sha256": "c06f9112e08de04bdfda249c43f50f900447b1e839c51eb8e906b52e274e0875"
+        },
+        {
+          "record_id": "gfp-6634",
+          "length_nt": 501,
+          "sequence_sha256": "7fe92d522d9b895b92b5cd657eee675baeeecad8af6901a293ad3cd1e59fa957"
+        },
+        {
+          "record_id": "gfp-1090",
+          "length_nt": 501,
+          "sequence_sha256": "c20858a5da7c321e936a75c02c33f48c988c9bcd66194d1374ab3dd927ac5454"
+        },
+        {
+          "record_id": "gfp-5546",
+          "length_nt": 501,
+          "sequence_sha256": "4b0d1851c691d871712d18579b505e65cf20054d3c25bdf3a00f0727fd54439f"
+        },
+        {
+          "record_id": "gfp-1496",
+          "length_nt": 501,
+          "sequence_sha256": "df8043d81c0e96e578a002658f632877f56bdc9573c31d640c951c49f92f10d5"
+        },
+        {
+          "record_id": "gfp-688",
+          "length_nt": 504,
+          "sequence_sha256": "4098f7c98ef09acb9868123d15892afde2c4c2772806ec1b013d119c4c05532f"
+        },
+        {
+          "record_id": "gfp-1251",
+          "length_nt": 504,
+          "sequence_sha256": "e021f3e453ac3464d49987308e9afa47564d9141249838ff7437f473768d46b5"
+        },
+        {
+          "record_id": "gfp-1099",
+          "length_nt": 504,
+          "sequence_sha256": "058d8984d68ffc528bfeff4850158c1d05e0fda2d08c3c90788b9618088b2f50"
+        },
+        {
+          "record_id": "gfp-3326",
+          "length_nt": 504,
+          "sequence_sha256": "193f7ff9d57cc0ace3df686ec42cdd69a34181c6eb038a6e2cd3cc79068f329e"
+        },
+        {
+          "record_id": "gfp-1199",
+          "length_nt": 507,
+          "sequence_sha256": "6c1875943a909d07f4d56172e9559c8e7645fca1b457effda757b8d37b63e5e8"
+        },
+        {
+          "record_id": "gfp-6045",
+          "length_nt": 513,
+          "sequence_sha256": "4787aea4ac6b50ed9d65cb97122f2d90da8a54d5c1ed16138fc363ed5d0fb66f"
+        },
+        {
+          "record_id": "gfp-1094",
+          "length_nt": 513,
+          "sequence_sha256": "b706d819542094bba2fac4ef547ee98fc1290b6d421d6ae6d7d877f0ae93d82d"
+        }
+      ]
+    },
+    {
+      "target_set": "redesigned_5target_subpool",
+      "record_count": 5,
+      "predicted_fidelity": 0.9886426386101271,
+      "records": [
+        {
+          "record_id": "gfp-712",
+          "length_nt": 480,
+          "sequence_sha256": "e490eba6b9f819d8e113ad1d95c65691c0474b02f2fbb8a5f3325fcfeeef3e0d"
+        },
+        {
+          "record_id": "gfp-3056",
+          "length_nt": 612,
+          "sequence_sha256": "6cd2df04c4900bad6c84debb51cca420e4a7decf9995f0c2fec1dd1e39be7c87"
+        },
+        {
+          "record_id": "gfp-6636",
+          "length_nt": 648,
+          "sequence_sha256": "c4f71dba94a02b9399c047c5135cef213e528d7b33f5df65cbaf90ef163bf7ba"
+        },
+        {
+          "record_id": "gfp-5390",
+          "length_nt": 660,
+          "sequence_sha256": "c0137d204b5dc076c5331bd57fa969f01cab5281df07f70b6cb185194732b0c3"
+        },
+        {
+          "record_id": "gfp-6413",
+          "length_nt": 752,
+          "sequence_sha256": "d07bc48cf79d6a04120ecbfbac276c0ad13c3654069833b57246041532d981ab"
+        }
+      ]
+    }
+  ],
+  "content_digest_equality_notes": {
+    "230nt_vs_300nt": {
+      "all_11_records_present_in_300nt": true,
+      "all_length_equal": true,
+      "all_sha256_equal": true,
+      "per_record": [
+        {
+          "record_id": "gfp-712",
+          "present_in_300nt": true,
+          "length_equal": true,
+          "digest_equal": true
+        },
+        {
+          "record_id": "gfp-6634",
+          "present_in_300nt": true,
+          "length_equal": true,
+          "digest_equal": true
+        },
+        {
+          "record_id": "gfp-1090",
+          "present_in_300nt": true,
+          "length_equal": true,
+          "digest_equal": true
+        },
+        {
+          "record_id": "gfp-5546",
+          "present_in_300nt": true,
+          "length_equal": true,
+          "digest_equal": true
+        },
+        {
+          "record_id": "gfp-1496",
+          "present_in_300nt": true,
+          "length_equal": true,
+          "digest_equal": true
+        },
+        {
+          "record_id": "gfp-688",
+          "present_in_300nt": true,
+          "length_equal": true,
+          "digest_equal": true
+        },
+        {
+          "record_id": "gfp-1251",
+          "present_in_300nt": true,
+          "length_equal": true,
+          "digest_equal": true
+        },
+        {
+          "record_id": "gfp-1099",
+          "present_in_300nt": true,
+          "length_equal": true,
+          "digest_equal": true
+        },
+        {
+          "record_id": "gfp-3326",
+          "present_in_300nt": true,
+          "length_equal": true,
+          "digest_equal": true
+        },
+        {
+          "record_id": "gfp-1199",
+          "present_in_300nt": true,
+          "length_equal": true,
+          "digest_equal": true
+        },
+        {
+          "record_id": "gfp-6045",
+          "present_in_300nt": true,
+          "length_equal": true,
+          "digest_equal": true
+        }
+      ],
+      "extra_300nt_only_record": "gfp-1094"
+    },
+    "redesigned_vs_initial": "redesigned five targets use distinct sequences (different lengths/digests) from the shared initial-pool records"
+  }
+}

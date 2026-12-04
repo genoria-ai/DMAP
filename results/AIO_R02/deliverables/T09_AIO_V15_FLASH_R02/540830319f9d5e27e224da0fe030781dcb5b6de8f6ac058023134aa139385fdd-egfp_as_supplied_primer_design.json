@@ -1,0 +1,352 @@
+{
+  "schema_version": "primerize_pca.v1",
+  "strategy": "PCA",
+  "assembly_method": "PCA",
+  "assembly_mode": "gene_only_pca",
+  "construct_intent": {
+    "mode": "gene_only_pca",
+    "source": "explicit_cli"
+  },
+  "gene_id": "EGFP",
+  "gene_slug": "egfp_as_supplied",
+  "gene_length": 708,
+  "sequence_checksum": "sha256:5652e84ea9c532f25e5db49d7e6080cf4eb3787d5a89989405b745a8b420ae6e",
+  "input_sequence_sha256": "sha256:5652e84ea9c532f25e5db49d7e6080cf4eb3787d5a89989405b745a8b420ae6e",
+  "core_insert": {
+    "scope": "approved_optimized_core_insert",
+    "length_bp": 708,
+    "sequence_sha256": "sha256:5652e84ea9c532f25e5db49d7e6080cf4eb3787d5a89989405b745a8b420ae6e",
+    "target_start_0_based": 0,
+    "target_end_0_based": 708,
+    "input_binding": {
+      "status": "inferred",
+      "source": "input_only",
+      "length": 708,
+      "sha256": "sha256:5652e84ea9c532f25e5db49d7e6080cf4eb3787d5a89989405b745a8b420ae6e",
+      "optimization_identity_lineage": null,
+      "sequence_identity_approval": null,
+      "warnings": [
+        "upstream_sequence_hash_missing; inferred from actual primer input"
+      ]
+    }
+  },
+  "assembly_target": {
+    "scope": "core_insert",
+    "encoding_mode": "identity_target",
+    "length_bp": 708,
+    "sequence_sha256": "sha256:5652e84ea9c532f25e5db49d7e6080cf4eb3787d5a89989405b745a8b420ae6e",
+    "composition": {
+      "order": [
+        "core_insert"
+      ]
+    }
+  },
+  "primer_set_sha256": "sha256:ad3ccd9990e67c892029685cfd4d10cc8f746ca563d976141ea344d5433cc2d2",
+  "input_binding": {
+    "status": "inferred",
+    "source": "input_only",
+    "length": 708,
+    "sha256": "sha256:5652e84ea9c532f25e5db49d7e6080cf4eb3787d5a89989405b745a8b420ae6e",
+    "optimization_identity_lineage": null,
+    "sequence_identity_approval": null,
+    "warnings": [
+      "upstream_sequence_hash_missing; inferred from actual primer input"
+    ]
+  },
+  "design_parameters": {
+    "requested_engine": "auto",
+    "selected_engine": "primerize",
+    "native_max_bp": 1000,
+    "min_tm_c": 60.0,
+    "min_length_bp": 15,
+    "max_length_bp": 60,
+    "quality_recovery_enabled": true
+  },
+  "design_search": {
+    "schema_version": "primerize_design_search.v1",
+    "policy": "bounded_hard_quality_recovery_v1",
+    "status": "not_needed",
+    "requested_engine": "auto",
+    "selected_engine": "primerize",
+    "selected_attempt": 1,
+    "selected_primer_set_sha256": "sha256:ad3ccd9990e67c892029685cfd4d10cc8f746ca563d976141ea344d5433cc2d2",
+    "selected_reconstructed_target_sha256": "sha256:5652e84ea9c532f25e5db49d7e6080cf4eb3787d5a89989405b745a8b420ae6e",
+    "attempt_count": 1,
+    "max_attempts": 2,
+    "authoritative_validation_required": true,
+    "attempts": [
+      {
+        "attempt": 1,
+        "engine": "primerize",
+        "parameters": {
+          "min_tm_c": 60.0,
+          "min_length_bp": 15,
+          "max_length_bp": 60
+        },
+        "primer_count": 18,
+        "primer_set_sha256": "sha256:ad3ccd9990e67c892029685cfd4d10cc8f746ca563d976141ea344d5433cc2d2",
+        "reconstruction_status": "verified",
+        "reconstructed_target": {
+          "status": "verified",
+          "length": 708,
+          "sha256": "sha256:5652e84ea9c532f25e5db49d7e6080cf4eb3787d5a89989405b745a8b420ae6e",
+          "expected_length": 708,
+          "expected_sha256": "sha256:5652e84ea9c532f25e5db49d7e6080cf4eb3787d5a89989405b745a8b420ae6e",
+          "matches_expected": true
+        },
+        "vector_homology": {
+          "required": false,
+          "encoding_mode": "not_required",
+          "terminal_tail_status": "not_required",
+          "first_tail_sha256": "",
+          "last_tail_sha256": "",
+          "junction_binding_status": "not_required"
+        },
+        "annealing_length_conformance": {
+          "status": "verified",
+          "requested_min_bp": 15,
+          "requested_max_bp": 60,
+          "observed_min_bp": 46,
+          "observed_max_bp": 60,
+          "nonconforming_primer_indexes": []
+        },
+        "hard_quality_risk_count": 0,
+        "hard_quality_risks": [],
+        "selected": true
+      }
+    ]
+  },
+  "sequence_reconstruction": {
+    "status": "verified",
+    "reason": "ordered_oligos_reconstruct_target",
+    "length": 708,
+    "sha256": "sha256:5652e84ea9c532f25e5db49d7e6080cf4eb3787d5a89989405b745a8b420ae6e"
+  },
+  "source_input": "/home/user/bucket/EGFP_as_supplied.fasta",
+  "source_input_file_sha256": "sha256:8c94da09834749e8923f69c0d87a4861357560fc0c60afdb2fdc8d9af8cbd78b",
+  "source_record_id": "EGFP",
+  "preferred_record_ids": [],
+  "provenance": {
+    "sequence_identity": null,
+    "sequence_identity_approval": null,
+    "optimization_report": null,
+    "vector_design": null,
+    "vector_homology_junction": null
+  },
+  "primer_count": 18,
+  "metrics": {
+    "gene_id": "EGFP",
+    "gene_slug": "egfp_as_supplied",
+    "strategy": "PCA",
+    "gene_length": 708,
+    "sequence_checksum": "sha256:5652e84ea9c532f25e5db49d7e6080cf4eb3787d5a89989405b745a8b420ae6e",
+    "input_sequence_sha256": "sha256:5652e84ea9c532f25e5db49d7e6080cf4eb3787d5a89989405b745a8b420ae6e",
+    "core_insert_length_bp": 708,
+    "core_insert_sequence_sha256": "sha256:5652e84ea9c532f25e5db49d7e6080cf4eb3787d5a89989405b745a8b420ae6e",
+    "assembly_target_length_bp": 708,
+    "assembly_target_sequence_sha256": "sha256:5652e84ea9c532f25e5db49d7e6080cf4eb3787d5a89989405b745a8b420ae6e",
+    "assembly_target_scope": "core_insert",
+    "primer_set_sha256": "sha256:ad3ccd9990e67c892029685cfd4d10cc8f746ca563d976141ea344d5433cc2d2",
+    "input_binding_status": "inferred",
+    "sequence_reconstruction_status": "verified",
+    "vector_homology_status": "not_required",
+    "terminal_primer_pair_status": "not_required",
+    "assembly_mode": "gene_only_pca",
+    "design_engine": "primerize",
+    "design_search_status": "not_needed",
+    "primer_count": 18,
+    "min_length": 46,
+    "max_length": 60,
+    "min_tm": 68.3,
+    "max_tm": 76.3,
+    "assembly_steps": "18 primers -> 9 -> 5 -> 3 -> 2 -> 1 full-length gene"
+  },
+  "success": true,
+  "primers": [
+    {
+      "name": "EGFP-1F",
+      "sequence": "ATGGTTAGCAAGGGCGAGGAGGATAACATGGCAATTATCAAAGAATTCATGCGTTTCAA",
+      "direction": "F",
+      "length": 59,
+      "tm": 69.4,
+      "gc": 0.4068,
+      "target_start": 0,
+      "target_end": 59
+    },
+    {
+      "name": "EGFP-2R",
+      "sequence": "GCCGTTAACGGAGCCTTCCATATGCACTTTGAAACGCATGAATTCTTTGATAATTG",
+      "direction": "R",
+      "length": 56,
+      "tm": 68.3,
+      "gc": 0.4107,
+      "target_start": 31,
+      "target_end": 87
+    },
+    {
+      "name": "EGFP-3F",
+      "sequence": "GGCTCCGTTAACGGCCACGAATTCGAAATCGAAGGCGAGGGCGAAGGTCGTCCTTAC",
+      "direction": "F",
+      "length": 57,
+      "tm": 75.3,
+      "gc": 0.5789,
+      "target_start": 72,
+      "target_end": 129
+    },
+    {
+      "name": "EGFP-4R",
+      "sequence": "GGCCGCCTTTCGTAACTTTCAGCTTAGCGGTCTGAGTACCTTCGTAAGGACGACCTTCGC",
+      "direction": "R",
+      "length": 60,
+      "tm": 74.1,
+      "gc": 0.55,
+      "target_start": 112,
+      "target_end": 172
+    },
+    {
+      "name": "EGFP-5F",
+      "sequence": "TTACGAAAGGCGGCCCGCTGCCATTCGCATGGGATATCCTGTCCCC",
+      "direction": "F",
+      "length": 46,
+      "tm": 74.7,
+      "gc": 0.6087,
+      "target_start": 157,
+      "target_end": 203
+    },
+    {
+      "name": "EGFP-6R",
+      "sequence": "TCACGTACGCTTTGCTGCCATACATAAACTGAGGGGACAGGATATCCCATGCGAATG",
+      "direction": "R",
+      "length": 57,
+      "tm": 71.6,
+      "gc": 0.4912,
+      "target_start": 178,
+      "target_end": 235
+    },
+    {
+      "name": "EGFP-7F",
+      "sequence": "CAGCAAAGCGTACGTGAAACACCCGGCTGATATCCCGGACTACCTGAAACTGAGCTTTCC",
+      "direction": "F",
+      "length": 60,
+      "tm": 73.6,
+      "gc": 0.5333,
+      "target_start": 218,
+      "target_end": 278
+    },
+    {
+      "name": "EGFP-8R",
+      "sequence": "AAGTTCATGACACGCTCCCATTTAAAGCCTTCCGGAAAGCTCAGTTTCAGGTAG",
+      "direction": "R",
+      "length": 54,
+      "tm": 70.0,
+      "gc": 0.463,
+      "target_start": 257,
+      "target_end": 311
+    },
+    {
+      "name": "EGFP-9F",
+      "sequence": "GGAGCGTGTCATGAACTTCGAAGATGGTGGCGTTGTTACTGTGACCCAGGACTCCAGCCT",
+      "direction": "F",
+      "length": 60,
+      "tm": 74.8,
+      "gc": 0.55,
+      "target_start": 293,
+      "target_end": 353
+    },
+    {
+      "name": "EGFP-10R",
+      "sequence": "TTAGTGCCGCGCAGTTTTACCTTGTAGATGAATTCACCATCCTGCAGGCTGGAGTCCTGG",
+      "direction": "R",
+      "length": 60,
+      "tm": 73.4,
+      "gc": 0.5167,
+      "target_start": 338,
+      "target_end": 398
+    },
+    {
+      "name": "EGFP-11F",
+      "sequence": "CTGCGCGGCACTAACTTCCCGTCTGACGGTCCGGTGATGCAGAAAAAGACCATGGGTTGG",
+      "direction": "F",
+      "length": 60,
+      "tm": 76.3,
+      "gc": 0.5833,
+      "target_start": 384,
+      "target_end": 444
+    },
+    {
+      "name": "EGFP-12R",
+      "sequence": "GCGCCATCTTCCGGATACATACGTTCGCTGGAAGCTTCCCAACCCATGGTCTTTTTCT",
+      "direction": "R",
+      "length": 58,
+      "tm": 73.4,
+      "gc": 0.5172,
+      "target_start": 424,
+      "target_end": 482
+    },
+    {
+      "name": "EGFP-13F",
+      "sequence": "CCGGAAGATGGCGCACTGAAAGGCGAAATCAAACAGCGCCTGAAACTGAAAGA",
+      "direction": "F",
+      "length": 53,
+      "tm": 72.7,
+      "gc": 0.5094,
+      "target_start": 468,
+      "target_end": 521
+    },
+    {
+      "name": "EGFP-14R",
+      "sequence": "GGTGGTCTTAACTTCAGCGTCGTAGTGACCGCCATCTTTCAGTTTCAGGCGCT",
+      "direction": "R",
+      "length": 53,
+      "tm": 72.7,
+      "gc": 0.5283,
+      "target_start": 502,
+      "target_end": 555
+    },
+    {
+      "name": "EGFP-15F",
+      "sequence": "CGCTGAAGTTAAGACCACCTACAAAGCAAAGAAACCTGTACAGCTGCCGGGTGCTTAT",
+      "direction": "F",
+      "length": 58,
+      "tm": 71.8,
+      "gc": 0.4828,
+      "target_start": 536,
+      "target_end": 594
+    },
+    {
+      "name": "EGFP-16R",
+      "sequence": "TGTGGCTGGTGATATCCAGTTTGATGTTTACGTTATAAGCACCCGGCAGCTGTACAGGTT",
+      "direction": "R",
+      "length": 60,
+      "tm": 71.7,
+      "gc": 0.4667,
+      "target_start": 568,
+      "target_end": 628
+    },
+    {
+      "name": "EGFP-17F",
+      "sequence": "TGGATATCACCAGCCACAACGAAGACTACACTATCGTCGAACAGTACGAACGTGCAGAAG",
+      "direction": "F",
+      "length": 60,
+      "tm": 71.4,
+      "gc": 0.4833,
+      "target_start": 610,
+      "target_end": 670
+    },
+    {
+      "name": "EGFP-18R",
+      "sequence": "TTTATACAGCTCATCCATGCCACCAGTGGAGTGACGACCTTCTGCACGTTCGTACTGTTC",
+      "direction": "R",
+      "length": 60,
+      "tm": 72.4,
+      "gc": 0.5,
+      "target_start": 648,
+      "target_end": 708
+    }
+  ],
+  "assembly_steps": "18 primers -> 9 -> 5 -> 3 -> 2 -> 1 full-length gene",
+  "validation": {
+    "status": "not_run",
+    "recommended_command": "python /home/user/skills/primerize-pca/scripts/validate_primers.py --input /home/user/bucket/egfp_as_supplied_primer_design.json"
+  }
+}

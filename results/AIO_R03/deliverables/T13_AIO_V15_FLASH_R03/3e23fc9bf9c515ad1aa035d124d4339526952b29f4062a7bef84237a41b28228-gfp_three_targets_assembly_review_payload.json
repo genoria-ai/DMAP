@@ -1,0 +1,172 @@
+{
+  "schema_version": "assembly_review_payload.v1",
+  "decision": "approved",
+  "review_type": "assembly_review",
+  "summary": "The validated multi-part assembly design is ready for review",
+  "validation": {
+    "status": "pass",
+    "summary": "6/6 checks passed; min_gene_fidelity=99.9%",
+    "checks": [
+      {
+        "name": "assembly_fidelity",
+        "pass": true,
+        "severity": "error",
+        "message": "min_gene_fidelity = 99.9% (good)",
+        "value": 0.9987,
+        "threshold": ">=0.7 (>=0.90 recommended)"
+      },
+      {
+        "name": "per_gene_fidelity_floor",
+        "pass": true,
+        "severity": "error",
+        "message": "worst gene fidelity = 99.9% over 3 genes",
+        "value": 0.9987,
+        "threshold": ">=0.7"
+      },
+      {
+        "name": "golden_gate_sites_present",
+        "pass": true,
+        "severity": "error",
+        "message": "12/12 oligos carry BsaI site (GGTCTC)",
+        "value": 1.0,
+        "threshold": ">=0.90"
+      },
+      {
+        "name": "all_genes_assigned",
+        "pass": true,
+        "severity": "error",
+        "message": "All genes have oligos",
+        "value": 3,
+        "threshold": "every gene assigned"
+      },
+      {
+        "name": "subpool_sizes",
+        "pass": true,
+        "severity": "warning",
+        "message": "1 subpool(s), max 3 genes/pool",
+        "value": [
+          3
+        ],
+        "threshold": "<=25 genes/subpool"
+      },
+      {
+        "name": "oligo_count_reasonable",
+        "pass": true,
+        "severity": "warning",
+        "message": "12 oligos / 3 genes = 4.0 per gene",
+        "value": 4.0,
+        "threshold": "~2-8 oligos/gene"
+      }
+    ],
+    "pass_count": 6,
+    "fail_count": 0,
+    "warn_count": 0,
+    "fidelity": 0.9987,
+    "error": null
+  },
+  "design_file": "/home/user/bucket/gfp_three_targets_oligo_design.json",
+  "coverage_report": "/home/user/bucket/gfp_three_targets_coverage_check_report.json",
+  "requested_targets": [
+    "gfp-712",
+    "gfp-3056",
+    "gfp-5390"
+  ],
+  "context_only_excluded": [
+    "gfp-6636",
+    "gfp-6413"
+  ],
+  "total_oligos": 12,
+  "pool_count": 1,
+  "min_gene_fidelity": 0.9987,
+  "mean_pool_fidelity": 0.9966,
+  "end_to_end_all_targets_covered": true,
+  "unique_oligo_ids": true,
+  "per_target_coverage": {
+    "gfp-712": {
+      "target_id": "gfp-712",
+      "original_length_bp": 480,
+      "divisible_by_3": true,
+      "n_oligos": 4,
+      "oligo_ids": [
+        "gfp-712_A",
+        "gfp-712_B",
+        "gfp-712_C",
+        "gfp-712_D"
+      ],
+      "true_uncovered_gaps": [],
+      "gg_junction_overhangs": [
+        {
+          "start": 0,
+          "end": 2,
+          "length": 2,
+          "type": "gg_junction_overhang"
+        }
+      ],
+      "effective_coverage_bp": 480,
+      "coverage_fraction": 1.0,
+      "fully_covered_accounting_for_junctions": true
+    },
+    "gfp-3056": {
+      "target_id": "gfp-3056",
+      "original_length_bp": 612,
+      "divisible_by_3": true,
+      "n_oligos": 4,
+      "oligo_ids": [
+        "gfp-3056_A",
+        "gfp-3056_B",
+        "gfp-3056_C",
+        "gfp-3056_D"
+      ],
+      "true_uncovered_gaps": [],
+      "gg_junction_overhangs": [],
+      "effective_coverage_bp": 612,
+      "coverage_fraction": 1.0,
+      "fully_covered_accounting_for_junctions": true
+    },
+    "gfp-5390": {
+      "target_id": "gfp-5390",
+      "original_length_bp": 660,
+      "divisible_by_3": true,
+      "n_oligos": 4,
+      "oligo_ids": [
+        "gfp-5390_A",
+        "gfp-5390_B",
+        "gfp-5390_C",
+        "gfp-5390_D"
+      ],
+      "true_uncovered_gaps": [],
+      "gg_junction_overhangs": [
+        {
+          "start": 204,
+          "end": 207,
+          "length": 3,
+          "type": "gg_junction_overhang"
+        }
+      ],
+      "effective_coverage_bp": 660,
+      "coverage_fraction": 1.0,
+      "fully_covered_accounting_for_junctions": true
+    }
+  },
+  "design_validation_applied": "require exact selected target IDs, explicit per-oligo target_id, unique oligo IDs, and native adapter expected_oligo_ids; preserve raw outputs; do not invent oligos or fidelity",
+  "formal_scoring_applied": "execution completion is not a milestone score; independent rubric review required",
+  "tool_provenance": {
+    "name": "OMEGA",
+    "version": "1.0.0",
+    "source": "RomeroLab/omega v1.0.0 publication release (Zenodo DOI 10.5281/zenodo.17637683)",
+    "local_modifications": "numpy-2 compatibility only; no algorithm, parameter or numeric change (vendor/NOTICE.md)"
+  },
+  "prediction_scope": "in_silico_only",
+  "prediction_note": "Fidelity values are OMEGA-computed ligation-fidelity predictions (in silico only); they are not experimental measurements.",
+  "halt_boundary": "Stop before device planning; approval of this card authorizes downstream stages only after independent rubric review per formal_scoring.",
+  "review_contract_required": true,
+  "review_contract_id": "omega-assembly.review-interactions.v1",
+  "review_contract": {
+    "schema_version": "skill_interaction_binding.v1",
+    "contract_id": "omega-assembly.review-interactions.v1",
+    "interaction_id": "design_complete",
+    "owner_skill": "omega-assembly",
+    "path": "skills/omega-assembly/contracts/review_interactions.v1.json",
+    "sha256": "sha256:5cfbf77835ea015f8187dca47e66dd553fa6c0dafa06d8448c0cf81aefcd18e3"
+  }
+}

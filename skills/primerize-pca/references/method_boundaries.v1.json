@@ -1,0 +1,39 @@
+{
+  "schema_version": "primerize_pca_method_boundaries.v1",
+  "method": "PCA",
+  "single_gene_automation": {
+    "max_length_bp": 1500,
+    "direct_evidence_length_bp": {
+      "min": 139,
+      "max": 1042
+    },
+    "evidence_claim_ids": [
+      "claim_pca_single_gene_1500bp_boundary",
+      "claim_dnaworks_pcr_gene_synthesis"
+    ]
+  },
+  "oligo_design": {
+    "primerize_default_max_nt": 60,
+    "platform_window_nt": {
+      "min": 40,
+      "max": 80
+    },
+    "evidence_claim_ids": [
+      "claim_primerize_default_60nt_boundary",
+      "claim_platform_40_80bp_window_requires_review_above_60"
+    ]
+  },
+  "difficulty": {
+    "routine_gc_fraction": {
+      "min": 0.35,
+      "max": 0.65
+    },
+    "homopolymer_review_threshold_bp": 7,
+    "l4_length_gt_bp": 8000,
+    "evidence_claim_ids": [
+      "claim_idt_complexity_gc_repeat_boundary",
+      "claim_j5_hierarchical_assembly_design",
+      "claim_genedesign_multikilobase_requires_modular_planning"
+    ]
+  }
+}

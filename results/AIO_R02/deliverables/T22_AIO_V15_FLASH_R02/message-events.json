@@ -1,0 +1,32 @@
+[
+  {
+    "seq": 23,
+    "event_type": "error",
+    "payload": {
+      "event": "error",
+      "order": 23,
+      "run_id": "18ce7b4c-657f-4a92-afca-1fc062b68bbd",
+      "message": "ValueError: Unable to validate planner decision schema: Input should be a valid dictionary or instance of PlannerDecision (model_type)",
+      "timestamp": "2026-12-03T10:16:33.721990+00:00"
+    }
+  },
+  {
+    "seq": 24,
+    "event_type": "stream_end",
+    "payload": {
+      "event": "stream_end",
+      "order": 24,
+      "usage": {
+        "duration_ms": 54749,
+        "total_llm_calls": 14,
+        "total_sandbox_ms": 0,
+        "total_tool_calls": 2,
+        "total_input_tokens": 437336,
+        "total_output_tokens": 1139
+      },
+      "reason": "error",
+      "run_id": "18ce7b4c-657f-4a92-afca-1fc062b68bbd",
+      "timestamp": "2026-12-03T10:16:33.723665+00:00"
+    }
+  }
+]

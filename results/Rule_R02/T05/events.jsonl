@@ -1,0 +1,7 @@
+{"event": "workflow_start", "elapsed_seconds": 0.0007594679773319513, "goal": "oligo_design", "method": "OMEGA"}
+{"event": "checkpoint", "elapsed_seconds": 0.025720723991980776, "stage": "selection_return", "occurrence": 1, "before": "checkpoint_selection_return_1_before.json", "after": "checkpoint_selection_return_1_after.json", "changed": false}
+{"event": "tool_call_start", "elapsed_seconds": 0.025919852982042357, "label": "design", "call": 1, "request_sha256": "a888cd618642457a5ba7dc2f0dc6d8b9d478fd5dd1c107ceb2ccb694bc216905"}
+{"event": "tool_call_complete", "elapsed_seconds": 4.389322666975204, "label": "design", "call": 1, "tool_name": "OMEGA", "tool_version": "1.0.0", "response_sha256": "94b75b934699a62a3d362a5d947a8f1e729a964faa8e183beae52047d7eedf64"}
+{"event": "checkpoint", "elapsed_seconds": 4.4148160239856225, "stage": "design_return", "occurrence": 1, "before": "checkpoint_design_return_1_before.json", "after": "checkpoint_design_return_1_after.json", "changed": false}
+{"event": "design_validated", "elapsed_seconds": 4.4151885679748375, "attempt": 1, "tool": {"name": "OMEGA", "version": "1.0.0", "archive": "Zenodo 17637683", "source_commit_prefix": "415bd99"}}
+{"event": "workflow_end", "elapsed_seconds": 4.415309970994713, "execution_status": "artifacts_produced", "reason": null}

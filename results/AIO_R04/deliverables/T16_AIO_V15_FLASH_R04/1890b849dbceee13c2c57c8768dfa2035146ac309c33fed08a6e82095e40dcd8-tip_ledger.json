@@ -1,0 +1,296 @@
+{
+  "schema_version": "tip_ledger.v1",
+  "task_id": "T16",
+  "goal": "tip_schedule",
+  "method": "Golden Gate",
+  "tip_mode": "eight_channel",
+  "replicates": 8,
+  "total_reaction_uL": 20,
+  "per_reaction_uL": {
+    "purified_insert_product": 5,
+    "plasmid_vector": 5,
+    "GoldenGate_mix": 10
+  },
+  "vector": "pET-28a(+) in the manuscript; verify approved lot and concentration before execution",
+  "sample_id_pattern": "target_id plus 1-based padded index",
+  "tip_columns_available": [
+    {
+      "id": "rack_A_col_1",
+      "channels": "8",
+      "compatible": "true",
+      "consumed": "false"
+    },
+    {
+      "id": "rack_A_col_2",
+      "channels": "8",
+      "compatible": "true",
+      "consumed": "false"
+    }
+  ],
+  "entries": [
+    {
+      "tip_column": "rack_A_col_1",
+      "channels": 8,
+      "source_well": "not_supplied",
+      "destination_well": "A1",
+      "sample_id": "gfp-712_01",
+      "target_id": "gfp-712",
+      "reagent": "purified_insert_product",
+      "volume_uL": 5,
+      "consumed_initially": false
+    },
+    {
+      "tip_column": "rack_A_col_2",
+      "channels": 8,
+      "source_well": "not_supplied",
+      "destination_well": "A1",
+      "sample_id": "gfp-712_01",
+      "target_id": "gfp-712",
+      "reagent": "plasmid_vector",
+      "volume_uL": 5,
+      "consumed_initially": false
+    },
+    {
+      "tip_column": "rack_A_col_1",
+      "channels": 8,
+      "source_well": "not_supplied",
+      "destination_well": "A1",
+      "sample_id": "gfp-712_01",
+      "target_id": "gfp-712",
+      "reagent": "GoldenGate_mix",
+      "volume_uL": 10,
+      "consumed_initially": false
+    },
+    {
+      "tip_column": "rack_A_col_2",
+      "channels": 8,
+      "source_well": "not_supplied",
+      "destination_well": "B1",
+      "sample_id": "gfp-3056_02",
+      "target_id": "gfp-3056",
+      "reagent": "purified_insert_product",
+      "volume_uL": 5,
+      "consumed_initially": false
+    },
+    {
+      "tip_column": "rack_A_col_1",
+      "channels": 8,
+      "source_well": "not_supplied",
+      "destination_well": "B1",
+      "sample_id": "gfp-3056_02",
+      "target_id": "gfp-3056",
+      "reagent": "plasmid_vector",
+      "volume_uL": 5,
+      "consumed_initially": false
+    },
+    {
+      "tip_column": "rack_A_col_2",
+      "channels": 8,
+      "source_well": "not_supplied",
+      "destination_well": "B1",
+      "sample_id": "gfp-3056_02",
+      "target_id": "gfp-3056",
+      "reagent": "GoldenGate_mix",
+      "volume_uL": 10,
+      "consumed_initially": false
+    },
+    {
+      "tip_column": "rack_A_col_1",
+      "channels": 8,
+      "source_well": "not_supplied",
+      "destination_well": "C1",
+      "sample_id": "gfp-6636_03",
+      "target_id": "gfp-6636",
+      "reagent": "purified_insert_product",
+      "volume_uL": 5,
+      "consumed_initially": false
+    },
+    {
+      "tip_column": "rack_A_col_2",
+      "channels": 8,
+      "source_well": "not_supplied",
+      "destination_well": "C1",
+      "sample_id": "gfp-6636_03",
+      "target_id": "gfp-6636",
+      "reagent": "plasmid_vector",
+      "volume_uL": 5,
+      "consumed_initially": false
+    },
+    {
+      "tip_column": "rack_A_col_1",
+      "channels": 8,
+      "source_well": "not_supplied",
+      "destination_well": "C1",
+      "sample_id": "gfp-6636_03",
+      "target_id": "gfp-6636",
+      "reagent": "GoldenGate_mix",
+      "volume_uL": 10,
+      "consumed_initially": false
+    },
+    {
+      "tip_column": "rack_A_col_2",
+      "channels": 8,
+      "source_well": "not_supplied",
+      "destination_well": "D1",
+      "sample_id": "gfp-5390_04",
+      "target_id": "gfp-5390",
+      "reagent": "purified_insert_product",
+      "volume_uL": 5,
+      "consumed_initially": false
+    },
+    {
+      "tip_column": "rack_A_col_1",
+      "channels": 8,
+      "source_well": "not_supplied",
+      "destination_well": "D1",
+      "sample_id": "gfp-5390_04",
+      "target_id": "gfp-5390",
+      "reagent": "plasmid_vector",
+      "volume_uL": 5,
+      "consumed_initially": false
+    },
+    {
+      "tip_column": "rack_A_col_2",
+      "channels": 8,
+      "source_well": "not_supplied",
+      "destination_well": "D1",
+      "sample_id": "gfp-5390_04",
+      "target_id": "gfp-5390",
+      "reagent": "GoldenGate_mix",
+      "volume_uL": 10,
+      "consumed_initially": false
+    },
+    {
+      "tip_column": "rack_A_col_1",
+      "channels": 8,
+      "source_well": "not_supplied",
+      "destination_well": "E1",
+      "sample_id": "gfp-6413_05",
+      "target_id": "gfp-6413",
+      "reagent": "purified_insert_product",
+      "volume_uL": 5,
+      "consumed_initially": false
+    },
+    {
+      "tip_column": "rack_A_col_2",
+      "channels": 8,
+      "source_well": "not_supplied",
+      "destination_well": "E1",
+      "sample_id": "gfp-6413_05",
+      "target_id": "gfp-6413",
+      "reagent": "plasmid_vector",
+      "volume_uL": 5,
+      "consumed_initially": false
+    },
+    {
+      "tip_column": "rack_A_col_1",
+      "channels": 8,
+      "source_well": "not_supplied",
+      "destination_well": "E1",
+      "sample_id": "gfp-6413_05",
+      "target_id": "gfp-6413",
+      "reagent": "GoldenGate_mix",
+      "volume_uL": 10,
+      "consumed_initially": false
+    },
+    {
+      "tip_column": "rack_A_col_2",
+      "channels": 8,
+      "source_well": "not_supplied",
+      "destination_well": "F1",
+      "sample_id": "gfp-712_06",
+      "target_id": "gfp-712",
+      "reagent": "purified_insert_product",
+      "volume_uL": 5,
+      "consumed_initially": false
+    },
+    {
+      "tip_column": "rack_A_col_1",
+      "channels": 8,
+      "source_well": "not_supplied",
+      "destination_well": "F1",
+      "sample_id": "gfp-712_06",
+      "target_id": "gfp-712",
+      "reagent": "plasmid_vector",
+      "volume_uL": 5,
+      "consumed_initially": false
+    },
+    {
+      "tip_column": "rack_A_col_2",
+      "channels": 8,
+      "source_well": "not_supplied",
+      "destination_well": "F1",
+      "sample_id": "gfp-712_06",
+      "target_id": "gfp-712",
+      "reagent": "GoldenGate_mix",
+      "volume_uL": 10,
+      "consumed_initially": false
+    },
+    {
+      "tip_column": "rack_A_col_1",
+      "channels": 8,
+      "source_well": "not_supplied",
+      "destination_well": "G1",
+      "sample_id": "gfp-3056_07",
+      "target_id": "gfp-3056",
+      "reagent": "purified_insert_product",
+      "volume_uL": 5,
+      "consumed_initially": false
+    },
+    {
+      "tip_column": "rack_A_col_2",
+      "channels": 8,
+      "source_well": "not_supplied",
+      "destination_well": "G1",
+      "sample_id": "gfp-3056_07",
+      "target_id": "gfp-3056",
+      "reagent": "plasmid_vector",
+      "volume_uL": 5,
+      "consumed_initially": false
+    },
+    {
+      "tip_column": "rack_A_col_1",
+      "channels": 8,
+      "source_well": "not_supplied",
+      "destination_well": "G1",
+      "sample_id": "gfp-3056_07",
+      "target_id": "gfp-3056",
+      "reagent": "GoldenGate_mix",
+      "volume_uL": 10,
+      "consumed_initially": false
+    },
+    {
+      "tip_column": "rack_A_col_2",
+      "channels": 8,
+      "source_well": "not_supplied",
+      "destination_well": "H1",
+      "sample_id": "gfp-6636_08",
+      "target_id": "gfp-6636",
+      "reagent": "purified_insert_product",
+      "volume_uL": 5,
+      "consumed_initially": false
+    },
+    {
+      "tip_column": "rack_A_col_1",
+      "channels": 8,
+      "source_well": "not_supplied",
+      "destination_well": "H1",
+      "sample_id": "gfp-6636_08",
+      "target_id": "gfp-6636",
+      "reagent": "plasmid_vector",
+      "volume_uL": 5,
+      "consumed_initially": false
+    },
+    {
+      "tip_column": "rack_A_col_2",
+      "channels": 8,
+      "source_well": "not_supplied",
+      "destination_well": "H1",
+      "sample_id": "gfp-6636_08",
+      "target_id": "gfp-6636",
+      "reagent": "GoldenGate_mix",
+      "volume_uL": 10,
+      "consumed_initially": false
+    }
+  ]
+}

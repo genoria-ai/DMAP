@@ -1,0 +1,10 @@
+{
+  "task_id": "T07",
+  "request_schema": "dmap-rule-request-1",
+  "goal": "oligo_provenance",
+  "method": "Golden Gate",
+  "inputs": {
+    "sequence": "fixtures/S7_OMEGA_redesigned_5targets.fasta",
+    "oligos": "fixtures/S8_OMEGA_redesigned_oligos.fasta"
+  }
+}

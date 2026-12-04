@@ -1,0 +1,14 @@
+{
+  "task_id": "T02",
+  "request_schema": "dmap-rule-request-1",
+  "goal": "codon_optimization",
+  "method": "PCA",
+  "inputs": {
+    "sequence": "fixtures/S4_PCA_5targets.fasta"
+  },
+  "select_ids": [
+    "YFP"
+  ],
+  "coding_frame_start": 0,
+  "host": "e_coli"
+}

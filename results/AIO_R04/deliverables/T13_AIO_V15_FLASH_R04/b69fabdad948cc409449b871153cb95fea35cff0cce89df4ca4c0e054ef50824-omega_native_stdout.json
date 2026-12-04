@@ -1,0 +1,33 @@
+{
+  "status": "success",
+  "assembly_method": "OMEGA",
+  "tool": {
+    "name": "OMEGA",
+    "version": "1.0.0",
+    "source": "RomeroLab/omega v1.0.0 publication release (Zenodo DOI 10.5281/zenodo.17637683)",
+    "local_modifications": "numpy-2 compatibility only; no algorithm, parameter or numeric change (vendor/NOTICE.md)"
+  },
+  "prediction_scope": "in_silico_only",
+  "prediction_note": "Fidelity values are OMEGA-computed ligation-fidelity predictions (in silico only); they are not experimental measurements.",
+  "summary": "OMEGA designed 12 oligos for 3 gene(s) in 1 subpool(s); min_gene_fidelity=0.9987",
+  "output_files": {
+    "oligo_order_csv": "/home/user/bucket/omega_output/oligo_order.csv",
+    "optimization_results_csv": "/home/user/bucket/omega_output/optimization_results.csv",
+    "pool_stats_csv": "/home/user/bucket/omega_output/pool_stats.csv",
+    "experiment_details_txt": "/home/user/bucket/omega_output/experiment_details.txt",
+    "oligo_design_json": "/home/user/bucket/omega_output/oligo_design.json"
+  },
+  "metrics": {
+    "gene_count": 3,
+    "pool_count": 1,
+    "total_oligos": 12,
+    "min_gene_fidelity": 0.9987,
+    "mean_pool_fidelity": 0.9966,
+    "min_length": 300,
+    "max_length": 300,
+    "avg_length": 300.0,
+    "reclustered": false,
+    "n_clusters": null
+  },
+  "error": null
+}

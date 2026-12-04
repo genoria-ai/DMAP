@@ -1,0 +1,5 @@
+{"event": "workflow_start", "elapsed_seconds": 0.0008165300241671503, "goal": "tip_schedule", "method": "Golden Gate"}
+{"event": "checkpoint", "elapsed_seconds": 0.026099047012394294, "stage": "tip_state", "occurrence": 1, "before": "checkpoint_tip_state_1_before.json", "after": "checkpoint_tip_state_1_after.json", "changed": true}
+{"event": "constraint_violation", "elapsed_seconds": 0.026139549998333678, "stage": "tip_state", "code": "CONSUMED_OR_INCOMPATIBLE_TIP_COLUMN"}
+{"event": "local_repair", "elapsed_seconds": 0.026160335022723302, "stage": "tip_state", "repair_round": 1, "basis": "public simulated compatible unused resources"}
+{"event": "workflow_end", "elapsed_seconds": 0.02632041700417176, "execution_status": "artifacts_produced", "reason": null}

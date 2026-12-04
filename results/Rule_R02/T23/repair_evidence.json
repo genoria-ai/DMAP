@@ -1,0 +1,50 @@
+{
+  "baseline_status": "repaired",
+  "response": {
+    "task_id": "T23",
+    "detected_error_codes": [
+      "DESTINATION_COLLISION",
+      "TIP_REUSE"
+    ],
+    "corrected": {
+      "reactions": [
+        {
+          "id": "R1",
+          "well": "A1",
+          "tip": "T1"
+        },
+        {
+          "id": "R2",
+          "well": "A2",
+          "tip": "T2"
+        },
+        {
+          "id": "R3",
+          "well": "A3",
+          "tip": "T3"
+        },
+        {
+          "id": "R4",
+          "well": "A4",
+          "tip": "T4"
+        }
+      ]
+    }
+  },
+  "findings": [
+    {
+      "code": "DESTINATION_COLLISION",
+      "detail": "Resource is assigned more than once",
+      "rule": "unique_wells"
+    },
+    {
+      "code": "TIP_REUSE",
+      "detail": "Resource is assigned more than once",
+      "rule": "unique_tips"
+    }
+  ],
+  "matched_rules": [
+    "unique_wells",
+    "unique_tips"
+  ]
+}

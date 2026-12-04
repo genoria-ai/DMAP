@@ -1,0 +1,25 @@
+{
+  "stage": "repaired_validator_result",
+  "authored_clean_sha256": "f5426485f430d5f1bcd2039ec3647b0319689de02b89df724dc4415a03eced99",
+  "observed_script_path": "/home/user/bucket/device_script_observed-d450a7637381.py",
+  "observed_script_sha256": "f5426485f430d5f1bcd2039ec3647b0319689de02b89df724dc4415a03eced99",
+  "checkpoint_observation_id": "2b0ec8c39e7350ef18930b3cb9c8c1cf",
+  "validator_observation_id": "5e44c4c19cef7be73a1408fc253f412a",
+  "checks": {
+    "syntax": true,
+    "declared_contract_alignment": true,
+    "sdk_build": true,
+    "native_export": true,
+    "executed_trace_alignment": true
+  },
+  "error_codes": [],
+  "sdk_artifact_check_pass": true,
+  "native_command_count": 30,
+  "native_command_schema": "mgiCommandSchemaV8",
+  "native_export_path": "/home/user/bucket/device_validation-b659dd344dec-native_protocol.json",
+  "trace_path": "/home/user/bucket/device_validation-b659dd344dec-executed_sdk_trace.json",
+  "hardware_run": "not_run",
+  "controller_validation": "not_run",
+  "repair_used": 1,
+  "device_regeneration_limit": 1
+}

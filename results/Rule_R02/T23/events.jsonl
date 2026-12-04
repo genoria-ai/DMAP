@@ -1,0 +1,4 @@
+{"event": "workflow_start", "elapsed_seconds": 0.0007329299987759441, "goal": "artifact_repair", "method": null}
+{"event": "constraint_violation", "elapsed_seconds": 0.0012149159738328308, "code": "DESTINATION_COLLISION", "detail": "Resource is assigned more than once", "rule": "unique_wells"}
+{"event": "constraint_violation", "elapsed_seconds": 0.0012427599867805839, "code": "TIP_REUSE", "detail": "Resource is assigned more than once", "rule": "unique_tips"}
+{"event": "workflow_end", "elapsed_seconds": 0.0013125249824952334, "execution_status": "artifacts_produced", "reason": null}

@@ -1,0 +1,44 @@
+{
+  "task": "T03",
+  "question": "Use the mCherry record in the supplied S4 FASTA to run the approved PCA oligo-design tool for one target. Return the oligo file and the tool's basic design-validation report. Stop before device planning or script generation. The supplied structured request states the same problem parameters, and the shared workflow profile applies equally to both arms.",
+  "session_id": "b0deb532-8e13-4977-8433-d932699e1b2e",
+  "input_files": [
+    "fixtures/S4_PCA_5targets.fasta",
+    "requests/T03_request.json",
+    "shared_rules/workflow_profile.json"
+  ],
+  "restored_sha256": {
+    "S4_PCA_5targets.fasta": "adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb",
+    "workflow_profile.json": "ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4",
+    "T03_request.json": "037bf0e4f6bed0f09ddb409087c36ac862a5b6b4d16cad225ad1bc8db00ecef0"
+  },
+  "uploads": [
+    {
+      "name": "S4_PCA_5targets.fasta",
+      "sha256": "sha256:adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb",
+      "size": 5727,
+      "artifact_id": "6ec2805d-a277-4b8b-bbf2-95e04d76061f"
+    },
+    {
+      "name": "T03_request.json",
+      "sha256": "sha256:037bf0e4f6bed0f09ddb409087c36ac862a5b6b4d16cad225ad1bc8db00ecef0",
+      "size": 216,
+      "artifact_id": "22accc56-cb4e-4937-8f19-a9663e342185"
+    },
+    {
+      "name": "workflow_profile.json",
+      "sha256": "sha256:ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4",
+      "size": 3542,
+      "artifact_id": "22ad646a-38b9-4913-a831-5ca3b25f1b12"
+    }
+  ],
+  "sandbox_image": "sha256:f5d841096c743b862225c40667e23147ee1585736a437a582e3aa1d7d237fd17",
+  "sandbox_network_mode": "none",
+  "workspace_file_count": 3,
+  "dependencies": {
+    "db": true,
+    "redis": true,
+    "storage": true
+  },
+  "attestation": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319"
+}

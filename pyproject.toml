@@ -1,0 +1,60 @@
+[project]
+name = "bio-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "asyncpg>=0.30.0",
+    "dashscope>=1.24.9",
+    "dotenv>=0.9.9",
+    "docker>=7.0.0",
+    "fastapi>=0.121.3",
+    "fastapi-cli>=0.0.16",
+    "greenlet>=3.2.4",
+    "langchain>=1.0.3",
+    "langchain-community>=0.4.1",
+    "langchain-openai>=1.0.3",
+    "langfuse>=3.10.0",
+    "langgraph>=1.1.6",
+    "langgraph-checkpoint>=4.0.1",
+    "langgraph-cli[inmem]>=0.4.7",
+    "langsmith>=0.4.41",
+    "loguru>=0.7.3",
+    "openai>=2.8.0",
+    "pydantic-settings>=2.11.0",
+    "sqlalchemy>=2.0.44",
+    "sqlmodel>=0.0.27",
+    "tavily-python>=0.7.13",
+    "boto3>=1.36.0",
+    "mem0ai>=1.0.1",
+    "redis>=6.4.0",
+    "auth0-api-python>=0.1.0",
+    "pydantic[email]",
+    "alembic>=1.18.1",
+    "tenacity>=9.1.2",
+    "langgraph-checkpoint-postgres>=3.0.5",
+    "psycopg[binary]>=3.3.2",
+    "psycopg-pool>=3.3.0",
+    "gunicorn>=25.1.0",
+    "uvicorn>=0.38.0",
+    "agent-sandbox>=0.0.30",
+    "python-multipart>=0.0.24",
+    "requests-toolbelt>=1.0.0",
+    "pypdf>=6.4.0",
+]
+
+[dependency-groups]
+dev = [
+    # The browser-free full-flow evaluators execute the scientific CLIs from
+    # the host environment.  Production worker execution remains isolated in
+    # the bio-agent-sandbox image, which installs the same packages there.
+    "biopython>=1.86",
+    "dnachisel>=3.2.16",
+    "pytest>=9.0.3",
+    "pytest-asyncio>=1.3.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

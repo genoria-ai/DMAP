@@ -1,0 +1,14 @@
+{
+  "schema_version": "skill_review_integrity.v1",
+  "skill_name": "omega-assembly",
+  "artifact_boundary": true,
+  "requires_validator": true,
+  "validator": {
+    "selectors": [
+      {"tool_name": "run_command", "command_script": "/home/user/skills/omega-assembly/scripts/validate_assembly.py"},
+      {"operation_kind": "validation"}
+    ],
+    "accepted_statuses": ["pass", "warn"]
+  },
+  "profiles": []
+}

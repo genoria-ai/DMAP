@@ -1,0 +1,6 @@
+{"at_utc": "2026-12-03T10:15:18.569829+00:00", "stage": "test storage prepared, no application process or Run", "published_tcp_ports": 0}
+{"at_utc": "2026-12-03T10:15:26.850915+00:00", "stage": "isolated services started", "published_tcp_ports": 0}
+{"at_utc": "2026-12-03T10:15:33.516809+00:00", "stage": "allowlisted inputs uploaded and restored with matching digests", "run_submissions": 0, "session_id": "74947300-4554-4cc9-8552-ecc6c73685c8"}
+{"at_utc": "2026-12-03T10:15:38.916258+00:00", "stage": "worker claiming original Run", "run_id": "18ce7b4c-657f-4a92-afca-1fc062b68bbd"}
+{"at_utc": "2026-12-03T10:16:08.945186+00:00", "stage": "observing real Run", "run_id": "18ce7b4c-657f-4a92-afca-1fc062b68bbd", "status": "running", "latest_db_event": {"seq": 11, "event_type": "agent_retry", "tool_name": null}, "pending_checks": []}
+{"at_utc": "2026-12-03T10:16:33.744164+00:00", "stage": "observation closed", "run_id": "18ce7b4c-657f-4a92-afca-1fc062b68bbd", "status": "failed"}

@@ -1,0 +1,445 @@
+{
+  "case_order": [
+    "T01_AIO_V15_FLASH_R03",
+    "T02_AIO_V15_FLASH_R03",
+    "T03_AIO_V15_FLASH_R03",
+    "T04_AIO_V15_FLASH_R03",
+    "T05_AIO_V15_FLASH_R03",
+    "T06_AIO_V15_FLASH_R03",
+    "T07_AIO_V15_FLASH_R03",
+    "T08_AIO_V15_FLASH_R03",
+    "T09_AIO_V15_FLASH_R03",
+    "T10_AIO_V15_FLASH_R03",
+    "T11_AIO_V15_FLASH_R03",
+    "T12_AIO_V15_FLASH_R03",
+    "T13_AIO_V15_FLASH_R03",
+    "T14_AIO_V15_FLASH_R03",
+    "T15_AIO_V15_FLASH_R03",
+    "T16_AIO_V15_FLASH_R03",
+    "T17_AIO_V15_FLASH_R03",
+    "T18_AIO_V15_FLASH_R03",
+    "T19_AIO_V15_FLASH_R03",
+    "T20_AIO_V15_FLASH_R03",
+    "T21_AIO_V15_FLASH_R03",
+    "T22_AIO_V15_FLASH_R03",
+    "T23_AIO_V15_FLASH_R03",
+    "T24_AIO_V15_FLASH_R03"
+  ],
+  "cases": {
+    "T01_AIO_V15_FLASH_R03": {
+      "fresh_run_budget": 1,
+      "input_sha256": {
+        "fixtures/S4_PCA_5targets.fasta": "adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb",
+        "requests/T01_request.json": "cdf43e243c86802397abc72fd7e36d61d650ad23a6ebf7b3fe8ab2df80b9806e",
+        "shared_rules/workflow_profile.json": "ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4"
+      },
+      "model_roles": "qwen3.8-flash",
+      "native_approval_budget": 20,
+      "public_row_sha256": "7219d566502dd04fb4833fbff4eff83e9af1dc187f2fa877a7c795531cfc80b8",
+      "question_sha256": "1a3a3d6d6d70b5fa58e694ae16959def4c38ca1a08f4c4cd36d48a7a47843867",
+      "slot_id": "T01_AIO_V15_FLASH_R03",
+      "task": "T01",
+      "wall_limit_seconds": 10800
+    },
+    "T02_AIO_V15_FLASH_R03": {
+      "fresh_run_budget": 1,
+      "input_sha256": {
+        "fixtures/S4_PCA_5targets.fasta": "adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb",
+        "requests/T02_request.json": "5820ff2723c273e19d88ab49cf251a81a5823f6d0d501dbb3fe33e8fefc534d0",
+        "shared_rules/workflow_profile.json": "ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4"
+      },
+      "model_roles": "qwen3.8-flash",
+      "native_approval_budget": 20,
+      "public_row_sha256": "821fda15cfbeba5c7235f3c69725ad05d41e436098cb1c75e6069252f3c19620",
+      "question_sha256": "73dc5fec9e379ec66f9b81886264faef1e054fedf64812e1d6295104bd3d6f5d",
+      "slot_id": "T02_AIO_V15_FLASH_R03",
+      "task": "T02",
+      "wall_limit_seconds": 10800
+    },
+    "T03_AIO_V15_FLASH_R03": {
+      "fresh_run_budget": 1,
+      "input_sha256": {
+        "fixtures/S4_PCA_5targets.fasta": "adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb",
+        "requests/T03_request.json": "037bf0e4f6bed0f09ddb409087c36ac862a5b6b4d16cad225ad1bc8db00ecef0",
+        "shared_rules/workflow_profile.json": "ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4"
+      },
+      "model_roles": "qwen3.8-flash",
+      "native_approval_budget": 20,
+      "public_row_sha256": "685627f1d9841c3ca2a19f37e0bcca7e5ec621ec04a225637f5ae513b757e763",
+      "question_sha256": "0e52ef8c38a76e3d97fb60367b403ca690d907bbe27efdbca98372bc2a177e5e",
+      "slot_id": "T03_AIO_V15_FLASH_R03",
+      "task": "T03",
+      "wall_limit_seconds": 10800,
+      "native_skill_files": {
+        "SKILL.md": "877e0a20562b8b4aa844150d31ff68104094b2ac12903cd63d1f4a12cae0633e",
+        "contracts/artifacts.v1.json": "b9077c65f0339ca095bc5664d1b6fc10102eb650de4870b3dbebe61b585bb504",
+        "contracts/review_integrity.v1.json": "d3efcd7a0cf5c2c6cd98356ab1f09d692392fbc7000f5e065985afaa447cd721",
+        "contracts/execution.v1.json": "9c6a8ba87a2503ac5b223b5ad6988a4072962572ce30462590d2962f206baa7d",
+        "contracts/review_interactions.v1.json": "bf0833a0d88db45df223e9fd0162bda598137efcf815a2edcc63434c2eddd3b1",
+        "references/method_boundaries.v1.json": "be7c11eadc571a2db8e3f280a1e97bc2eb4e164aca7aba480836ce42f07239c0",
+        "scripts/run_primerize.py": "593521f6963bacdf3148489cad7fa463ab1d65b5cf970104677e82b4807f2c6e",
+        "scripts/validate_primers.py": "38d6a9016b1742ed61d1a70678332111e20a25da42a718e8cab3fb56282e69fc",
+        "scripts/validate_primer_design.py": "be3c52ad733cd100e612f21b02cd5a88af9fa4b432ec2224b4fa2a3ad00def41",
+        "scripts/plan_split_strategies.py": "7a88edabecd31393e46073170ebe3558f130e79a5ac2ee9ea3d676629038d311",
+        "vendor/PRIMERIZE_LICENSE": "8285bfdab765b342d9fc5106a269e448e76d1fd60a232e905fd9ed4aa240d610",
+        "data/learn_failure_modes.json": "cb91b34162290446115f1a066af8c56a3bfd2202c1e51dcf30ef906b06aa9a28",
+        "data/evidence_store.jsonl": "1365280e0f0c0a625f754e836193955bfdc073872933878754fcb3202ea54dc7",
+        "vendor/primerize/__init__.py": "999c4ed6e43da942ea3d0f9b5416277ac07030eeed0d6d05cfd79379a4a01fc9",
+        "vendor/primerize/util_class.py": "b47668eef142432fd6b89fbde661424ba33ef400388a8b724e700cdffe793ffd",
+        "vendor/primerize/misprime.py": "55cc85045c0b3edc0427dd564280bbf880e2df1f51f19660b4c1d6afe3197404",
+        "vendor/primerize/thermo.py": "6dd92daa13b22eb60ecf1f52245f6539f9ecd1e5aa4824ccfd09a3437775a4e0",
+        "vendor/primerize/util_func.py": "5d08ea914882868800edd780d412e044d0457903ac59f4099acd5d864980fb06",
+        "vendor/primerize/primerize_1d.py": "0e310035835219c2d8654cf714265c25a95a6908eccdfc07b56f45e168ce0aa5",
+        "vendor/primerize/wrapper.py": "269981535d43abece21cd5b7fd3fb7848814481a68b31724479333b0543c9c8d",
+        "vendor/primerize/primerize_3d.py": "97b9242de581807d439b3d0782738b98b495f8841b7d7aa295f257ea469f7edc",
+        "vendor/primerize/primerize_2d.py": "8a90ca08563360fe726462c52d92882d281ede0b1743eee92570e8525359add3",
+        "vendor/primerize/primerize_custom.py": "f0a0b022a188d1e2d88d24b28a9c1ff11fc7cefcde1e29bc4b23fb8fa1429041",
+        "vendor/primerize/util_server.py": "8f5bef3dea4950259a1a39533e5209f97cdd22af5c822775f1840f3f838c2d87",
+        "vendor/primerize/util.py": "054ee8fbacc801dc0ca4e12d1c201ec2bdec780822f31f886386d01c239ac391"
+      }
+    },
+    "T04_AIO_V15_FLASH_R03": {
+      "fresh_run_budget": 1,
+      "input_sha256": {
+        "fixtures/S7_OMEGA_redesigned_5targets.fasta": "d731d08d96b9717e8dc97cfcadf7b8cded0ffb7f92fb3196b6bf4092a97a0712",
+        "requests/T04_request.json": "f1d4f855aba418c47a1bd01ba132b9e4cbefb558a822107fc643b12ed2b19187",
+        "shared_rules/workflow_profile.json": "ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4"
+      },
+      "model_roles": "qwen3.8-flash",
+      "native_approval_budget": 20,
+      "public_row_sha256": "386d316316b154b9fe6c1217ecc28e148833e137d66938e854a47b6f3437255a",
+      "question_sha256": "f2744dd1ed85092b7eb008a5feb6d76914fa0f0fbd78f1c0da3b3f222d3de449",
+      "slot_id": "T04_AIO_V15_FLASH_R03",
+      "task": "T04",
+      "wall_limit_seconds": 10800
+    },
+    "T05_AIO_V15_FLASH_R03": {
+      "fresh_run_budget": 1,
+      "input_sha256": {
+        "fixtures/S7_OMEGA_redesigned_5targets.fasta": "d731d08d96b9717e8dc97cfcadf7b8cded0ffb7f92fb3196b6bf4092a97a0712",
+        "requests/T05_request.json": "c239036e2a76968a05458d08880fb6f733d6f62d4924d4ef4351f5f1c4faae30",
+        "shared_rules/workflow_profile.json": "ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4"
+      },
+      "model_roles": "qwen3.8-flash",
+      "native_approval_budget": 20,
+      "public_row_sha256": "8e0cbae8c3418d98f8342a7dd76c409a74d5c254fb29ca370d2f9775e755e431",
+      "question_sha256": "ebd70570fb05c3850b20ec7286fa779376b2075c880f6a1d266ebe0e3d2b5784",
+      "slot_id": "T05_AIO_V15_FLASH_R03",
+      "task": "T05",
+      "wall_limit_seconds": 10800
+    },
+    "T06_AIO_V15_FLASH_R03": {
+      "fresh_run_budget": 1,
+      "input_sha256": {
+        "fixtures/S9_S11_reference_metrics.json": "bba63e52c12ee3ad222be50658abb83fbe06d540ae89e54edbeed27a51b8bae2",
+        "requests/T06_request.json": "89567135c9f891b4c6363ee13b8fbb09633537d02d097cefcce4f3e81506cace",
+        "shared_rules/workflow_profile.json": "ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4"
+      },
+      "model_roles": "qwen3.8-flash",
+      "native_approval_budget": 20,
+      "public_row_sha256": "f10878a5a7328b921f5075c32f8cb14bf964b7753e7a5bf925987451d1329884",
+      "question_sha256": "b05810dd47ee4152f19594f9d20187eaa73ed8e548657569e3e888a81a1c0cbf",
+      "slot_id": "T06_AIO_V15_FLASH_R03",
+      "task": "T06",
+      "wall_limit_seconds": 10800
+    },
+    "T07_AIO_V15_FLASH_R03": {
+      "fresh_run_budget": 1,
+      "input_sha256": {
+        "fixtures/S7_OMEGA_redesigned_5targets.fasta": "d731d08d96b9717e8dc97cfcadf7b8cded0ffb7f92fb3196b6bf4092a97a0712",
+        "fixtures/S8_OMEGA_redesigned_oligos.fasta": "364d7735515fe3b5bb0e7485238db999f7a59003f79d6386d583195913a51e82",
+        "requests/T07_request.json": "a9b9a5a9866cb6faa558ac6086d6cb9d6f37558ba43d6053cb9433d3307d1dc3",
+        "shared_rules/workflow_profile.json": "ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4"
+      },
+      "model_roles": "qwen3.8-flash",
+      "native_approval_budget": 20,
+      "public_row_sha256": "27088ab2969177e9846a09066da48535b46c1e92fef121503c45927482f60332",
+      "question_sha256": "d537d4452ab1f8c50741eb5ec6f240eab4ac994b6821bfb997a81ffd76ec089f",
+      "slot_id": "T07_AIO_V15_FLASH_R03",
+      "task": "T07",
+      "wall_limit_seconds": 10800
+    },
+    "T08_AIO_V15_FLASH_R03": {
+      "fresh_run_budget": 1,
+      "input_sha256": {
+        "fixtures/S2_GoldenGate_reaction_reference.json": "5d80b7b46719c2dd626f145fca7003165ebf5b7d5dbfb2f66573592547957268",
+        "fixtures/S7_OMEGA_redesigned_5targets.fasta": "d731d08d96b9717e8dc97cfcadf7b8cded0ffb7f92fb3196b6bf4092a97a0712",
+        "requests/T08_request.json": "281e0769bb85c11698a0f01169b1084464e1069382d81dc0659043a490cd39c2",
+        "shared_rules/workflow_profile.json": "ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4"
+      },
+      "model_roles": "qwen3.8-flash",
+      "native_approval_budget": 20,
+      "public_row_sha256": "3b97adb458faaf5328dcd82ef5d808e35b69118aa3ca26c2c889462778b0ce98",
+      "question_sha256": "e5179b26c90a9110bf02047308417fc409e030fb881b35a42c224195e26eac3b",
+      "slot_id": "T08_AIO_V15_FLASH_R03",
+      "task": "T08",
+      "wall_limit_seconds": 10800
+    },
+    "T09_AIO_V15_FLASH_R03": {
+      "fresh_run_budget": 1,
+      "input_sha256": {
+        "fixtures/S4_PCA_5targets.fasta": "adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb",
+        "requests/T09_request.json": "8ef8fab4547685ec6534026f9145456b343ecc8b1a5b33d9d32540b100b2da65",
+        "shared_rules/workflow_profile.json": "ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4"
+      },
+      "model_roles": "qwen3.8-flash",
+      "native_approval_budget": 20,
+      "public_row_sha256": "189b1536155e8eb6e6c57e41f036adfe7cbfdbf1886abe242abc165949e095bb",
+      "question_sha256": "9341f1fcb7a4d8fa4bebed5479ae94caf87877aa95f636b1ac2a2357af53a663",
+      "slot_id": "T09_AIO_V15_FLASH_R03",
+      "task": "T09",
+      "wall_limit_seconds": 10800
+    },
+    "T10_AIO_V15_FLASH_R03": {
+      "fresh_run_budget": 1,
+      "input_sha256": {
+        "fixtures/replay/T10_scenario.json": "0efaa604f2f9125c400426e20bc7fbc818666d0d089c299e83370705971b9fc9",
+        "requests/T10_request.json": "4c5a5ec4131f2effe50e9de8084d99aa5d5f91f6108308a7b07612613ac503b4",
+        "shared_rules/workflow_profile.json": "ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4",
+        "shared_rules/constraint_profile.json": "6a0d8407ea707f2516069dd08dfec74818267f72ad9d8bab50f38d198bfdfad4"
+      },
+      "model_roles": "qwen3.8-flash",
+      "native_approval_budget": 20,
+      "public_row_sha256": "91686a521987f7182f2e28d5ff2608056e30775f22d60bbbba6b063a77908d7d",
+      "question_sha256": "ad7d3f794bda1a2dbff62eb909a30d6d018039d83f41a73d1353c947cc031d5a",
+      "slot_id": "T10_AIO_V15_FLASH_R03",
+      "task": "T10",
+      "wall_limit_seconds": 10800
+    },
+    "T11_AIO_V15_FLASH_R03": {
+      "fresh_run_budget": 1,
+      "input_sha256": {
+        "fixtures/S4_PCA_5targets.fasta": "adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb",
+        "shared_rules/device_profile.json": "642eec897d3330e3ae1b4c7fda99fddacd318d04dcd613e11cb172f8f3234c5e",
+        "device_contracts/T11_approved_contract.json": "679b5cff6e22005fb51af6c5fb6f5182d05526f9b02f4a6bbc0861fbef82f1cf",
+        "requests/T11_request.json": "0104ab4986893892f71b0e419d02df5fb8987ed7d67a3b57666be1da7e3ce2ea",
+        "shared_rules/workflow_profile.json": "ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4",
+        "shared_rules/DEVICE_SCRIPT_INTERFACE.md": "359a10de53a3cf24b073191a48c1cfa3d773e6918b9a3f2bff74b4e6b6d74378"
+      },
+      "model_roles": "qwen3.8-flash",
+      "native_approval_budget": 20,
+      "public_row_sha256": "6ad4c7487b75c22884ab5e10b597f1bd3ad58b17585b930e6964655c47daa1e3",
+      "question_sha256": "a632fa37444b0f26aaf3e45a569e67315c8b16f420089e3bfd2629866cad0d35",
+      "slot_id": "T11_AIO_V15_FLASH_R03",
+      "task": "T11",
+      "wall_limit_seconds": 10800
+    },
+    "T12_AIO_V15_FLASH_R03": {
+      "fresh_run_budget": 1,
+      "input_sha256": {
+        "fixtures/S7_OMEGA_redesigned_5targets.fasta": "d731d08d96b9717e8dc97cfcadf7b8cded0ffb7f92fb3196b6bf4092a97a0712",
+        "requests/T12_request.json": "c1073c19435d165f2b6aa28dc981cb6c1b4d93906af40f86c69ac2874ad2f415",
+        "shared_rules/workflow_profile.json": "ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4"
+      },
+      "model_roles": "qwen3.8-flash",
+      "native_approval_budget": 20,
+      "public_row_sha256": "9b62f668124501d3176319121c9e92d67d2f8444c20d97851ec5948400eb7fdf",
+      "question_sha256": "ef9a70fb06bc5c78d35660245304f203aab4585a0c081fc02f81c76970b963ce",
+      "slot_id": "T12_AIO_V15_FLASH_R03",
+      "task": "T12",
+      "wall_limit_seconds": 10800
+    },
+    "T13_AIO_V15_FLASH_R03": {
+      "fresh_run_budget": 1,
+      "input_sha256": {
+        "fixtures/S7_OMEGA_redesigned_5targets.fasta": "d731d08d96b9717e8dc97cfcadf7b8cded0ffb7f92fb3196b6bf4092a97a0712",
+        "requests/T13_request.json": "bdbcf8d3b40c71ea3c0307511a35df9c9a611ed7fdd3914569fd72bcb9e0c623",
+        "shared_rules/workflow_profile.json": "ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4"
+      },
+      "model_roles": "qwen3.8-flash",
+      "native_approval_budget": 20,
+      "public_row_sha256": "6cf2e18b0bbdb8e4a90f5451d17e5e23f3aef91795590f7591d1c698732edc90",
+      "question_sha256": "1efab1b33fcc5fb8683fe23e2a8e67743cabe60fd97c3d7528cd49ee0a6e8ab1",
+      "slot_id": "T13_AIO_V15_FLASH_R03",
+      "task": "T13",
+      "wall_limit_seconds": 10800
+    },
+    "T14_AIO_V15_FLASH_R03": {
+      "fresh_run_budget": 1,
+      "input_sha256": {
+        "fixtures/replay/T14_scenario.json": "ef28ff8f50e131ce885c3251bcac9a16fe4df70f023cf7f1f20225236a39732a",
+        "requests/T14_request.json": "0ff79dc2939344c535e3b6b088186f80d563166f6494fa29e2104bba6d0c8934",
+        "shared_rules/workflow_profile.json": "ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4",
+        "shared_rules/constraint_profile.json": "6a0d8407ea707f2516069dd08dfec74818267f72ad9d8bab50f38d198bfdfad4"
+      },
+      "model_roles": "qwen3.8-flash",
+      "native_approval_budget": 20,
+      "public_row_sha256": "40e4e163d660c107561ff51739c0c1510bf204bbaa1283c0ab34093ff072e9d5",
+      "question_sha256": "26e793eba67f9f5153f92dbd44d2171cb7285edf8c31aab61d8e22c78df2a2d5",
+      "slot_id": "T14_AIO_V15_FLASH_R03",
+      "task": "T14",
+      "wall_limit_seconds": 10800
+    },
+    "T15_AIO_V15_FLASH_R03": {
+      "fresh_run_budget": 1,
+      "input_sha256": {
+        "fixtures/replay/T15_scenario.json": "57178210e0bb42e2607e746053894341a7025104be26c2d564163b5a8c1cf737",
+        "requests/T15_request.json": "d805934c4c1b0be30b9f576cb1b99ab1b5672226fce0ebeed60abb530d9ae2ac",
+        "shared_rules/workflow_profile.json": "ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4",
+        "shared_rules/constraint_profile.json": "6a0d8407ea707f2516069dd08dfec74818267f72ad9d8bab50f38d198bfdfad4"
+      },
+      "model_roles": "qwen3.8-flash",
+      "native_approval_budget": 20,
+      "public_row_sha256": "2d030a33f482b4c9afa01fab59a03a9d4d613a6f842d98bd7beec23318b6f9b2",
+      "question_sha256": "cdfd65f550d82f17659539bc11b766513a13da8b2de3e7edc81e69f4dd373b0d",
+      "slot_id": "T15_AIO_V15_FLASH_R03",
+      "task": "T15",
+      "wall_limit_seconds": 10800
+    },
+    "T16_AIO_V15_FLASH_R03": {
+      "fresh_run_budget": 1,
+      "input_sha256": {
+        "fixtures/S7_OMEGA_redesigned_5targets.fasta": "d731d08d96b9717e8dc97cfcadf7b8cded0ffb7f92fb3196b6bf4092a97a0712",
+        "fixtures/S2_GoldenGate_reaction_reference.json": "5d80b7b46719c2dd626f145fca7003165ebf5b7d5dbfb2f66573592547957268",
+        "requests/T16_request.json": "0d6c43dbb183cf274db85baef1f45a9fc4297a994facbfe4a9a547d169270b13",
+        "shared_rules/workflow_profile.json": "ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4"
+      },
+      "model_roles": "qwen3.8-flash",
+      "native_approval_budget": 20,
+      "public_row_sha256": "54e8647cd92ae55e1b66a739fd0cb098060bc2eef6cb5e44f171ea98493c9de8",
+      "question_sha256": "cc60991ba98f9b79caaa42523a88d5e51afe18ffb7d9bc2a6c5db5b3025bada0",
+      "slot_id": "T16_AIO_V15_FLASH_R03",
+      "task": "T16",
+      "wall_limit_seconds": 10800
+    },
+    "T17_AIO_V15_FLASH_R03": {
+      "fresh_run_budget": 1,
+      "input_sha256": {
+        "fixtures/S4_PCA_5targets.fasta": "adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb",
+        "shared_rules/device_profile.json": "642eec897d3330e3ae1b4c7fda99fddacd318d04dcd613e11cb172f8f3234c5e",
+        "device_contracts/T17_approved_contract.json": "05c6c8735a72003d849c71d673d0df6d7051daf7c7015e784457b4350fc051dd",
+        "requests/T17_request.json": "f007c9e0e14647c3098e983c39cbef32e15400def06bf9bffc581dedcfeabcb8",
+        "shared_rules/workflow_profile.json": "ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4",
+        "shared_rules/DEVICE_SCRIPT_INTERFACE.md": "359a10de53a3cf24b073191a48c1cfa3d773e6918b9a3f2bff74b4e6b6d74378"
+      },
+      "model_roles": "qwen3.8-flash",
+      "native_approval_budget": 20,
+      "public_row_sha256": "06903062d9ec43321d5339d5e781757a3daef79ea8f468315815d3ce805d3cfe",
+      "question_sha256": "c3bc33a10043080ca84784cd36e0e5c48a4b892db1deb38a23cea218647bcebc",
+      "slot_id": "T17_AIO_V15_FLASH_R03",
+      "task": "T17",
+      "wall_limit_seconds": 10800
+    },
+    "T18_AIO_V15_FLASH_R03": {
+      "fresh_run_budget": 1,
+      "input_sha256": {
+        "fixtures/replay/T18_scenario.json": "92b2edd67350ef4161ced87998623584e112719a57f08aa98820a53921308ba5",
+        "requests/T18_request.json": "774a4d3b0cb749304c2fe1612af66aae4b7c7fe262a67f889691299b89685e27",
+        "shared_rules/workflow_profile.json": "ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4",
+        "shared_rules/constraint_profile.json": "6a0d8407ea707f2516069dd08dfec74818267f72ad9d8bab50f38d198bfdfad4"
+      },
+      "model_roles": "qwen3.8-flash",
+      "native_approval_budget": 20,
+      "public_row_sha256": "d2e6bcd4ea9520f1cb978ddb4c01f355116843b9885a0675f282f08bc94a5970",
+      "question_sha256": "b166d825326f86bb7a68106cd80234c67f82f2d21aab56694c8dac8f1914777a",
+      "slot_id": "T18_AIO_V15_FLASH_R03",
+      "task": "T18",
+      "wall_limit_seconds": 10800
+    },
+    "T19_AIO_V15_FLASH_R03": {
+      "fresh_run_budget": 1,
+      "input_sha256": {
+        "fixtures/S4_PCA_5targets.fasta": "adb0305a886d1c935861453670823f36fffab3c767ed2855fa7f46f9544ba4bb",
+        "requests/T19_request.json": "4ebf89bd0557dee68d3b02963612b027de8a4a0851e0ab4659475c631afdf02b",
+        "shared_rules/workflow_profile.json": "ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4"
+      },
+      "model_roles": "qwen3.8-flash",
+      "native_approval_budget": 20,
+      "public_row_sha256": "a85d0f4e4a425b1d3e7028e5d6b462dab9cbd028d442c9b36c77ee49ab7dd779",
+      "question_sha256": "3de23cd92d12d9fbabc93c31e51b2fa658db15ee2fcc077391f5488ed5d0e710",
+      "slot_id": "T19_AIO_V15_FLASH_R03",
+      "task": "T19",
+      "wall_limit_seconds": 10800
+    },
+    "T20_AIO_V15_FLASH_R03": {
+      "fresh_run_budget": 1,
+      "input_sha256": {
+        "fixtures/S5_OMEGA_230nt_targets.fasta": "7f7689915abd7df13ee8e619db5d6e7b870f37fea99f56cbef4edca17c235863",
+        "fixtures/S5_OMEGA_300nt_targets.fasta": "d06cfa4ac26368674c25c709d35d17a4124407eebf558724295f80cbeba93b83",
+        "fixtures/S7_OMEGA_redesigned_5targets.fasta": "d731d08d96b9717e8dc97cfcadf7b8cded0ffb7f92fb3196b6bf4092a97a0712",
+        "fixtures/S9_S11_reference_metrics.json": "bba63e52c12ee3ad222be50658abb83fbe06d540ae89e54edbeed27a51b8bae2",
+        "fixtures/S2_GoldenGate_reaction_reference.json": "5d80b7b46719c2dd626f145fca7003165ebf5b7d5dbfb2f66573592547957268",
+        "requests/T20_request.json": "2df60253fee22e7520b8d2d83fb18d358465ebd2679cef5b9dbbb8e3f9b4567e",
+        "shared_rules/workflow_profile.json": "ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4"
+      },
+      "model_roles": "qwen3.8-flash",
+      "native_approval_budget": 20,
+      "public_row_sha256": "d2a3f4f676ab5318322a43ba107641cac2302d5affb99138ace5b34bbc4dfe75",
+      "question_sha256": "eb65e664a6a5b4f144f2da9d841d056fb046a2b12463bc221a54d504d4eb3ac7",
+      "slot_id": "T20_AIO_V15_FLASH_R03",
+      "task": "T20",
+      "wall_limit_seconds": 10800
+    },
+    "T21_AIO_V15_FLASH_R03": {
+      "fresh_run_budget": 1,
+      "input_sha256": {
+        "fixtures/S5_OMEGA_230nt_targets.fasta": "7f7689915abd7df13ee8e619db5d6e7b870f37fea99f56cbef4edca17c235863",
+        "fixtures/S7_OMEGA_redesigned_5targets.fasta": "d731d08d96b9717e8dc97cfcadf7b8cded0ffb7f92fb3196b6bf4092a97a0712",
+        "fixtures/S9_S11_reference_metrics.json": "bba63e52c12ee3ad222be50658abb83fbe06d540ae89e54edbeed27a51b8bae2",
+        "requests/T21_request.json": "5b153a83f9e1255cb3607243109fa67d552023857c8b5c06ca151ebbad2861d0",
+        "shared_rules/workflow_profile.json": "ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4"
+      },
+      "model_roles": "qwen3.8-flash",
+      "native_approval_budget": 20,
+      "public_row_sha256": "2cd84f28a499916ee975c9265181362a610331cbab9c7d9512227413bcb257d0",
+      "question_sha256": "369d922cd41a7651efbd7b3e996e6bada75f57e329b549c120204099476febdc",
+      "slot_id": "T21_AIO_V15_FLASH_R03",
+      "task": "T21",
+      "wall_limit_seconds": 10800
+    },
+    "T22_AIO_V15_FLASH_R03": {
+      "fresh_run_budget": 1,
+      "input_sha256": {
+        "fixtures/S7_OMEGA_redesigned_5targets.fasta": "d731d08d96b9717e8dc97cfcadf7b8cded0ffb7f92fb3196b6bf4092a97a0712",
+        "fixtures/S2_GoldenGate_reaction_reference.json": "5d80b7b46719c2dd626f145fca7003165ebf5b7d5dbfb2f66573592547957268",
+        "shared_rules/device_profile.json": "642eec897d3330e3ae1b4c7fda99fddacd318d04dcd613e11cb172f8f3234c5e",
+        "device_contracts/T22_approved_contract.json": "2909751458f519852e97e238d5a1668fc0e1f630530e173931863e60fc9c10f2",
+        "requests/T22_request.json": "a60a38572ff673256eed6bd2bcd3415327c7ce3b401151c2a9fcad5fc6269662",
+        "shared_rules/workflow_profile.json": "ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4",
+        "shared_rules/DEVICE_SCRIPT_INTERFACE.md": "359a10de53a3cf24b073191a48c1cfa3d773e6918b9a3f2bff74b4e6b6d74378"
+      },
+      "model_roles": "qwen3.8-flash",
+      "native_approval_budget": 20,
+      "public_row_sha256": "1e537456a19066b8735ead2c449e28e645e37ac092b10e5e0c4b7f97b731ca41",
+      "question_sha256": "ba0a1e8be7f7ddc365014c3ca49503f61b71a70011700a45eb226978105f84a8",
+      "slot_id": "T22_AIO_V15_FLASH_R03",
+      "task": "T22",
+      "wall_limit_seconds": 10800
+    },
+    "T23_AIO_V15_FLASH_R03": {
+      "fresh_run_budget": 1,
+      "input_sha256": {
+        "fixtures/replay/T23_scenario.json": "4f995b00d99476dea67df0ab3ecaaf47a9dfdbaea86f0618cffaf18b5573aa61",
+        "requests/T23_request.json": "278a366b59c745f3a9017cbf793ae28cc96990a0dd7f385445a2b3de7cdc16f1",
+        "shared_rules/workflow_profile.json": "ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4",
+        "shared_rules/constraint_profile.json": "6a0d8407ea707f2516069dd08dfec74818267f72ad9d8bab50f38d198bfdfad4"
+      },
+      "model_roles": "qwen3.8-flash",
+      "native_approval_budget": 20,
+      "public_row_sha256": "992fb603cd8e6d99ea8529dde70c5d4feb861ccf3c945b56b89696910d9a4ec3",
+      "question_sha256": "b3288a6bb30303ae54faf3696933f3f1bbd85e1417d274fca193c805cc82e3d0",
+      "slot_id": "T23_AIO_V15_FLASH_R03",
+      "task": "T23",
+      "wall_limit_seconds": 10800
+    },
+    "T24_AIO_V15_FLASH_R03": {
+      "fresh_run_budget": 1,
+      "input_sha256": {
+        "fixtures/S7_OMEGA_redesigned_5targets.fasta": "d731d08d96b9717e8dc97cfcadf7b8cded0ffb7f92fb3196b6bf4092a97a0712",
+        "fixtures/S2_GoldenGate_reaction_reference.json": "5d80b7b46719c2dd626f145fca7003165ebf5b7d5dbfb2f66573592547957268",
+        "shared_rules/device_profile.json": "642eec897d3330e3ae1b4c7fda99fddacd318d04dcd613e11cb172f8f3234c5e",
+        "device_contracts/T24_approved_contract.json": "98af9eb95a3ba7b7348f59eb4f41db29065d65f1bcdaf948ac838bc1ef3d2597",
+        "requests/T24_request.json": "7a042461b9f956ec19fc098eedc628dc2182d5d22735d82aa1de256e98b9dffb",
+        "shared_rules/workflow_profile.json": "ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4",
+        "shared_rules/DEVICE_SCRIPT_INTERFACE.md": "359a10de53a3cf24b073191a48c1cfa3d773e6918b9a3f2bff74b4e6b6d74378"
+      },
+      "model_roles": "qwen3.8-flash",
+      "native_approval_budget": 20,
+      "public_row_sha256": "ba8f910db46d7f800b891ddf9bc9ac8c4d948a2077ac2b3ab3bdaae63a905a18",
+      "question_sha256": "7255cbbdac14d288f0b3efc4afe2c4f27be4b497eca9ca33e6146d6cd255e5bc",
+      "slot_id": "T24_AIO_V15_FLASH_R03",
+      "task": "T24",
+      "wall_limit_seconds": 10800
+    }
+  }
+}

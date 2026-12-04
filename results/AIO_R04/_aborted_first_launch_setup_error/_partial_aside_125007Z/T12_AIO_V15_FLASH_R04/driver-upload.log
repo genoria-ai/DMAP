@@ -1,0 +1,26 @@
+Traceback (most recent call last):
+  File "/root/workspace/AIO_DNA/paper/论文的benchmark/engineering-diagnostics/20261203-v15-fullrunner-r04/aio_runner/case_runner.py", line 67, in <module>
+    asyncio.run(main(sys.argv[1]))
+  File "/usr/local/python3.12/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/usr/local/python3.12/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/python3.12/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/root/workspace/AIO_DNA/paper/论文的benchmark/engineering-diagnostics/20261203-v15-fullrunner-r04/aio_runner/case_runner.py", line 12, in main
+    spec.loader.exec_module(native)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/root/workspace/AIO_DNA/paper/论文的benchmark/engineering-diagnostics/20261203-v15-fullrunner-r04/aio_runner/native/catalogs/runner.py", line 31, in <module>
+    packet = (INPUT / "questions_model_visible.jsonl").read_bytes().splitlines()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/python3.12/lib/python3.12/pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/python3.12/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/root/.local/state/aio-dna/paper-benchmark/restricted/formal/20261203-v15-fullrunner-r04/packets/T12_AIO_V15_FLASH_R04/questions_model_visible.jsonl'

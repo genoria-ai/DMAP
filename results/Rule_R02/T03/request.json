@@ -1,0 +1,12 @@
+{
+  "task_id": "T03",
+  "request_schema": "dmap-rule-request-1",
+  "goal": "oligo_design",
+  "method": "PCA",
+  "inputs": {
+    "sequence": "fixtures/S4_PCA_5targets.fasta"
+  },
+  "select_ids": [
+    "mCherry"
+  ]
+}

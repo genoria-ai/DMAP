@@ -1,0 +1,11 @@
+{"event": "workflow_start", "elapsed_seconds": 0.0008147899934556335, "goal": "device_workflow", "method": "PCA"}
+{"event": "checkpoint", "elapsed_seconds": 0.02761473401915282, "stage": "selection_return", "occurrence": 1, "before": "checkpoint_selection_return_1_before.json", "after": "checkpoint_selection_return_1_after.json", "changed": false}
+{"event": "checkpoint", "elapsed_seconds": 0.06165274800150655, "stage": "device_script_return", "occurrence": 1, "before": "checkpoint_device_script_return_1_before.json", "after": "checkpoint_device_script_return_1_after.json", "changed": true}
+{"event": "tool_call_start", "elapsed_seconds": 0.06183916301233694, "label": "device_sdk", "call": 1, "request_sha256": "c76cb62ef9c073fb260420d33b4d8a3e15e48612a75d59d06e3aa52ce2997137"}
+{"event": "tool_call_complete", "elapsed_seconds": 0.2668102710158564, "label": "device_sdk", "call": 1, "tool_name": "MGI AlphaTool SDK validator", "tool_version": "1.4.9", "response_sha256": "3fde6c36f12bdcdd95437ce8a0a8d3894db65d27bf84ec1de79a8edb5e4e84f0"}
+{"event": "constraint_violation", "elapsed_seconds": 0.2669225860154256, "stage": "device_script_return", "attempt": 1, "codes": ["EXECUTED_TRACE_MISMATCH", "SAMPLE_MAP_MISMATCH"]}
+{"event": "fixed_regeneration", "elapsed_seconds": 0.26694817701354623, "stage": "device_script_return", "basis": "same approved contract and same protocol-family template", "next_attempt": 2}
+{"event": "checkpoint", "elapsed_seconds": 0.2928459160029888, "stage": "device_script_return", "occurrence": 2, "before": "checkpoint_device_script_return_2_before.json", "after": "checkpoint_device_script_return_2_after.json", "changed": false}
+{"event": "tool_call_start", "elapsed_seconds": 0.2930178469978273, "label": "device_sdk", "call": 2, "request_sha256": "fcfd69b792037dbf6d727fe13da549ebd91487df506f8260e0258520c5b93a70"}
+{"event": "tool_call_complete", "elapsed_seconds": 0.49676742701558396, "label": "device_sdk", "call": 2, "tool_name": "MGI AlphaTool SDK validator", "tool_version": "1.4.9", "response_sha256": "b51c1c1808f1f44434a8c724f4def0b3a9503bf85e03129a55b23e253bfa5fcd"}
+{"event": "workflow_end", "elapsed_seconds": 0.4972039580170531, "execution_status": "artifacts_produced", "reason": null}

@@ -1,0 +1,103 @@
+{
+  "schema_version": "skill_review_integrity.v1",
+  "skill_name": "protocol-to-manual-sop",
+  "artifact_boundary": true,
+  "requires_validator": true,
+  "validator": {
+    "selectors": [
+      {"operation_kind": "validation"},
+      {"output_status_path": "validation_status"},
+      {"output_status_path": "validator_status"}
+    ],
+    "accepted_statuses": ["pass", "warn"]
+  },
+  "profiles": [
+    {
+      "review_type": "sop_review",
+      "todo_scope": {
+        "workflow": "lab-automation-workflow",
+        "stage": "stage1_protocol_to_manual_sop",
+        "phase_template_id": "manual_sop"
+      },
+      "revision_policy": "latest_canonical_producer_attempt",
+      "snapshot_namespace": "manual_sop",
+      "snapshot_revision_policy": "latest_canonical_manual_sop_build_attempt",
+      "revision_missing_code": "latest_manual_sop_artifact_revision",
+      "validation_missing_code": "latest_manual_sop_validation",
+      "active_todo_only": true,
+      "producer": {
+        "selector": {
+          "tool_name": "run_command",
+          "command_script": "/home/user/skills/protocol-to-manual-sop/scripts/compile_protocol_to_manual_sop.py",
+          "exclude_sources": ["dbtl"]
+        },
+        "accepted_output_statuses": ["success", "warn", "pass"],
+        "required_artifacts": [
+          {
+            "role": "stage_bundle_manifest",
+            "required_count": 1,
+            "required_fields": ["path", "sha256"]
+          },
+          {
+            "role": "review_input_manifest",
+            "required_count": 1,
+            "required_fields": ["path", "sha256"]
+          },
+          {
+            "role": "review_payload",
+            "required_count": 1,
+            "required_fields": ["path", "sha256"]
+          },
+          {
+            "role": "validation_report",
+            "required_count": 1,
+            "required_fields": ["path", "sha256"]
+          },
+          {
+            "role": "manual_sop",
+            "required_count": 1,
+            "required_fields": ["path", "sha256"]
+          }
+        ]
+      },
+      "validator": {
+        "selectors": [
+          {
+            "tool_name": "run_command",
+            "command_script": "/home/user/skills/protocol-to-manual-sop/scripts/compile_protocol_to_manual_sop.py",
+            "output_status_path": "validation.status",
+            "exclude_sources": ["dbtl"]
+          }
+        ],
+        "accepted_statuses": ["pass", "warn"]
+      },
+      "evidence_roles": [
+        {
+          "role": "stage_bundle_manifest",
+          "required_count": 1,
+          "required_fields": ["path", "sha256"]
+        },
+        {
+          "role": "review_input_manifest",
+          "required_count": 1,
+          "required_fields": ["path", "sha256"]
+        },
+        {
+          "role": "review_payload",
+          "required_count": 1,
+          "required_fields": ["path", "sha256"]
+        },
+        {
+          "role": "validation_report",
+          "required_count": 1,
+          "required_fields": ["path", "sha256"]
+        },
+        {
+          "role": "manual_sop",
+          "required_count": 1,
+          "required_fields": ["path", "sha256"]
+        }
+      ]
+    }
+  ]
+}

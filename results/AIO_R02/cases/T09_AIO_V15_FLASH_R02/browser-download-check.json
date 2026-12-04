@@ -1,0 +1,40 @@
+{
+  "run_id": "a00be0c6-e6b1-4b8e-97f7-cf00e6ef42d3",
+  "controlled_route_downloads": [
+    {
+      "file_name": "EGFP_as_supplied.fasta",
+      "http_status": 200,
+      "response_bytes": 715,
+      "matches_run_artifact": true,
+      "http_response_sha256": "8c94da09834749e8923f69c0d87a4861357560fc0c60afdb2fdc8d9af8cbd78b"
+    },
+    {
+      "file_name": "egfp_as_supplied_primer_design.json",
+      "http_status": 200,
+      "response_bytes": 10797,
+      "matches_run_artifact": false,
+      "http_response_sha256": "9647c5a5507860d27967bbde433ff444c11f19e65a10c44f4a6b8e82a49ce965"
+    },
+    {
+      "file_name": "egfp_as_supplied_primers.csv",
+      "http_status": 200,
+      "response_bytes": 1510,
+      "matches_run_artifact": true,
+      "http_response_sha256": "ef0c4874de440ec09d99e06935a5d772962a52e93eff442133039eb13f6497e9"
+    },
+    {
+      "file_name": "primer_design.json",
+      "http_status": 200,
+      "response_bytes": 10797,
+      "matches_run_artifact": false,
+      "http_response_sha256": "9647c5a5507860d27967bbde433ff444c11f19e65a10c44f4a6b8e82a49ce965"
+    },
+    {
+      "file_name": "primers.csv",
+      "http_status": 200,
+      "response_bytes": 1510,
+      "matches_run_artifact": true,
+      "http_response_sha256": "ef0c4874de440ec09d99e06935a5d772962a52e93eff442133039eb13f6497e9"
+    }
+  ]
+}

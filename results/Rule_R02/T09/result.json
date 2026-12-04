@@ -1,0 +1,152 @@
+{
+  "tool": {
+    "name": "Primerize",
+    "version": "2.0.0",
+    "source_commit": "b7151400bae58ee3d3a2802de65a5be497b5706c"
+  },
+  "oligos": [
+    {
+      "id": "EGFP_primer_001",
+      "target_id": "EGFP",
+      "sequence": "ATGGTTAGCAAGGGCGAGGAGGATAACATGGCAATTATCAAAGAATTCATGCGTTTCAA"
+    },
+    {
+      "id": "EGFP_primer_002",
+      "target_id": "EGFP",
+      "sequence": "GCCGTTAACGGAGCCTTCCATATGCACTTTGAAACGCATGAATTCTTTGATAATTG"
+    },
+    {
+      "id": "EGFP_primer_003",
+      "target_id": "EGFP",
+      "sequence": "GGCTCCGTTAACGGCCACGAATTCGAAATCGAAGGCGAGGGCGAAGGTCGTCCTTAC"
+    },
+    {
+      "id": "EGFP_primer_004",
+      "target_id": "EGFP",
+      "sequence": "GGCCGCCTTTCGTAACTTTCAGCTTAGCGGTCTGAGTACCTTCGTAAGGACGACCTTCGC"
+    },
+    {
+      "id": "EGFP_primer_005",
+      "target_id": "EGFP",
+      "sequence": "TTACGAAAGGCGGCCCGCTGCCATTCGCATGGGATATCCTGTCCCC"
+    },
+    {
+      "id": "EGFP_primer_006",
+      "target_id": "EGFP",
+      "sequence": "TCACGTACGCTTTGCTGCCATACATAAACTGAGGGGACAGGATATCCCATGCGAATG"
+    },
+    {
+      "id": "EGFP_primer_007",
+      "target_id": "EGFP",
+      "sequence": "CAGCAAAGCGTACGTGAAACACCCGGCTGATATCCCGGACTACCTGAAACTGAGCTTTCC"
+    },
+    {
+      "id": "EGFP_primer_008",
+      "target_id": "EGFP",
+      "sequence": "AAGTTCATGACACGCTCCCATTTAAAGCCTTCCGGAAAGCTCAGTTTCAGGTAG"
+    },
+    {
+      "id": "EGFP_primer_009",
+      "target_id": "EGFP",
+      "sequence": "GGAGCGTGTCATGAACTTCGAAGATGGTGGCGTTGTTACTGTGACCCAGGACTCCAGCCT"
+    },
+    {
+      "id": "EGFP_primer_010",
+      "target_id": "EGFP",
+      "sequence": "TTAGTGCCGCGCAGTTTTACCTTGTAGATGAATTCACCATCCTGCAGGCTGGAGTCCTGG"
+    },
+    {
+      "id": "EGFP_primer_011",
+      "target_id": "EGFP",
+      "sequence": "CTGCGCGGCACTAACTTCCCGTCTGACGGTCCGGTGATGCAGAAAAAGACCATGGGTTGG"
+    },
+    {
+      "id": "EGFP_primer_012",
+      "target_id": "EGFP",
+      "sequence": "GCGCCATCTTCCGGATACATACGTTCGCTGGAAGCTTCCCAACCCATGGTCTTTTTCT"
+    },
+    {
+      "id": "EGFP_primer_013",
+      "target_id": "EGFP",
+      "sequence": "CCGGAAGATGGCGCACTGAAAGGCGAAATCAAACAGCGCCTGAAACTGAAAGA"
+    },
+    {
+      "id": "EGFP_primer_014",
+      "target_id": "EGFP",
+      "sequence": "GGTGGTCTTAACTTCAGCGTCGTAGTGACCGCCATCTTTCAGTTTCAGGCGCT"
+    },
+    {
+      "id": "EGFP_primer_015",
+      "target_id": "EGFP",
+      "sequence": "CGCTGAAGTTAAGACCACCTACAAAGCAAAGAAACCTGTACAGCTGCCGGGTGCTTAT"
+    },
+    {
+      "id": "EGFP_primer_016",
+      "target_id": "EGFP",
+      "sequence": "TGTGGCTGGTGATATCCAGTTTGATGTTTACGTTATAAGCACCCGGCAGCTGTACAGGTT"
+    },
+    {
+      "id": "EGFP_primer_017",
+      "target_id": "EGFP",
+      "sequence": "TGGATATCACCAGCCACAACGAAGACTACACTATCGTCGAACAGTACGAACGTGCAGAAG"
+    },
+    {
+      "id": "EGFP_primer_018",
+      "target_id": "EGFP",
+      "sequence": "TTTATACAGCTCATCCATGCCACCAGTGGAGTGACGACCTTCTGCACGTTCGTACTGTTC"
+    }
+  ],
+  "native_outputs": [
+    "/tmp/aio-dna-v15-rule-20261126/package/runs/Rule_R02_20261126/T09/tool_01_design/native/target_001.txt"
+  ],
+  "validation": {
+    "target_coverage_complete": true,
+    "constraint_failures": [],
+    "tool_warnings": [
+      "(1, 4, 41, [1, 2])",
+      "(3, 4, 161, [4, 5])",
+      "(4, 5, 455, [12])",
+      "(6, 4, 293, [8])",
+      "(7, 4, 471, [12, 13])",
+      "(8, 4, 636, [17])",
+      "(9, 5, 72, [2])",
+      "(10, 4, 452, [12])",
+      "(12, 5, 566, [15])",
+      "(13, 5, 44, [1, 2])",
+      "(14, 4, 454, [12])",
+      "(15, 4, 593, [15, 16])",
+      "(16, 4, 442, [11, 12])",
+      "(17, 4, 634, [17])",
+      "(18, 4, 457, [12])"
+    ]
+  },
+  "target_ids": [
+    "EGFP"
+  ],
+  "expected_oligo_ids": [
+    "EGFP_primer_001",
+    "EGFP_primer_002",
+    "EGFP_primer_003",
+    "EGFP_primer_004",
+    "EGFP_primer_005",
+    "EGFP_primer_006",
+    "EGFP_primer_007",
+    "EGFP_primer_008",
+    "EGFP_primer_009",
+    "EGFP_primer_010",
+    "EGFP_primer_011",
+    "EGFP_primer_012",
+    "EGFP_primer_013",
+    "EGFP_primer_014",
+    "EGFP_primer_015",
+    "EGFP_primer_016",
+    "EGFP_primer_017",
+    "EGFP_primer_018"
+  ],
+  "settings": {
+    "MIN_TM": 60.0,
+    "MIN_LENGTH": 15,
+    "MAX_LENGTH": 60,
+    "NUM_PRIMERS": 0
+  }
+}

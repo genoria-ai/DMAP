@@ -1,0 +1,56 @@
+{
+  "transfers": [
+    {
+      "volume_uL": 10,
+      "source": [
+        {
+          "slot": 2,
+          "well": "A1"
+        }
+      ],
+      "destination": [
+        {
+          "slot": 10,
+          "well": "A1"
+        }
+      ]
+    }
+  ],
+  "thermocycler_runs": [
+    {
+      "steps": [
+        {
+          "celsius": 37,
+          "seconds": 300
+        },
+        {
+          "celsius": 16,
+          "seconds": 300
+        }
+      ],
+      "cycles": 30,
+      "volume_uL": 20,
+      "slot": 10
+    },
+    {
+      "steps": [
+        {
+          "celsius": 60,
+          "seconds": 300
+        }
+      ],
+      "cycles": 1,
+      "volume_uL": 20,
+      "slot": 10
+    }
+  ],
+  "initial_liquids": [
+    {
+      "location": {
+        "slot": 2,
+        "well": "A1"
+      },
+      "volume_uL": 100
+    }
+  ]
+}

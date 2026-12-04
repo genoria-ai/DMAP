@@ -1,0 +1,101 @@
+{
+  "schema_version": "skill_artifacts.v1",
+  "skill_name": "uniprot-search",
+  "artifacts": [
+    {
+      "id": "sequence_identity",
+      "artifact_type": "sequence_identity",
+      "stage": "search",
+      "path_match": {
+        "exact_names": [
+          "sequence_identity.json"
+        ],
+        "name_globs": [
+          "*_sequence_identity.json"
+        ]
+      },
+      "content_match": {
+        "all": [
+          {
+            "field_path": [
+              "schema_version"
+            ],
+            "equals": [
+              "sequence_identity.v3"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "approved_sequence_identity",
+      "artifact_type": "sequence_identity_approved",
+      "stage": "search",
+      "path_match": {
+        "name_globs": [
+          "*_sequence_identity_approved.json"
+        ]
+      }
+    },
+    {
+      "id": "sequence_identity_approval_receipt",
+      "artifact_type": "sequence_identity_approval_receipt",
+      "stage": "search",
+      "path_match": {
+        "name_globs": [
+          "*_sequence_identity_approval_receipt.json"
+        ]
+      },
+      "content_match": {
+        "all": [
+          {
+            "field_path": [
+              "schema_version"
+            ],
+            "equals": [
+              "sequence_identity_approval_receipt.v1"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "sequence_candidates",
+      "artifact_type": "sequence_candidates",
+      "stage": "search",
+      "path_match": {
+        "exact_names": [
+          "sequence_candidates.json"
+        ],
+        "name_globs": [
+          "*_sequence_candidates.json"
+        ]
+      },
+      "content_match": {
+        "all": [
+          {
+            "field_path": [
+              "schema_version"
+            ],
+            "equals": [
+              "sequence_candidates.v1"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "sequence_review_payload",
+      "artifact_type": "sequence_review_payload",
+      "stage": "search",
+      "path_match": {
+        "exact_names": [
+          "sequence_review_payload.json"
+        ],
+        "name_globs": [
+          "*_sequence_review_payload.json"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "source": "omega",
+  "assembly_method": "OMEGA",
+  "tool": {
+    "name": "OMEGA",
+    "version": "1.0.0",
+    "source": "RomeroLab/omega v1.0.0 publication release (Zenodo DOI 10.5281/zenodo.17637683)",
+    "local_modifications": "numpy-2 compatibility only; no algorithm, parameter or numeric change (vendor/NOTICE.md)"
+  },
+  "prediction_scope": "in_silico_only",
+  "prediction_note": "Fidelity values are OMEGA-computed ligation-fidelity predictions (in silico only); they are not experimental measurements.",
+  "gene_count": 3,
+  "pool_count": 1,
+  "total_oligos": 12,
+  "min_gene_fidelity": 0.9987,
+  "mean_pool_fidelity": 0.9966,
+  "omega_params": {
+    "enzyme": "BsaI",
+    "ligation_data": "T4_18h_37C",
+    "njunctions": 50,
+    "nopt_steps": 1000,
+    "nopt_runs": 5,
+    "oligo_len": 300,
+    "njobs": 94,
+    "recluster": "auto",
+    "genes_per_subpool": null,
+    "upstream_bbsite": "AATG",
+    "downstream_bbsite": "TTAG"
+  },
+  "pools": [
+    {
+      "pool": "0",
+      "fidelity": 0.996647023740746,
+      "min_gene": 0.9986974454828581,
+      "min_site": 0.9992079835260573,
+      "n_genes": 3,
+      "n_sites": 11,
+      "enzyme": "BsaI"
+    }
+  ],
+  "genes": [
+    {
+      "gene_id": "gfp-712",
+      "pool_id": "0",
+      "min_gene_fidelity": 0.9986974454828581,
+      "gene_fidelity": 0.9984865839835881,
+      "fwd_primer": "AAACACGTGGCAAACATTCC",
+      "rev_primer": "ATTAGGATTGCGAGCGACAC"
+    },
+    {
+      "gene_id": "gfp-3056",
+      "pool_id": "0",
+      "min_gene_fidelity": 0.9986974454828581,
+      "gene_fidelity": 0.9990185598252943,
+      "fwd_primer": "AAACACGTGGCAAACATTCC",
+      "rev_primer": "ATTAGGATTGCGAGCGACAC"
+    },
+    {
+      "gene_id": "gfp-5390",
+      "pool_id": "0",
+      "min_gene_fidelity": 0.9986974454828581,
+      "gene_fidelity": 0.9981289799173876,
+      "fwd_primer": "AAACACGTGGCAAACATTCC",
+      "rev_primer": "ATTAGGATTGCGAGCGACAC"
+    }
+  ],
+  "oligos": [
+    {
+      "name": "gfp-712_A",
+      "sequence": "AAACACGTGGCAAACATTCCtcgtactcaagaaaggccagggaaacgtgaagtacggttgggaggatgtgcccaaGGTCTCAAATGCTGTGCAAACGCAGCGATCTGACCCTGGCGAGCAGCAAAGGCATTACCAAAGATATGACCATGAAATATAAAATGGAAGGCTGCGTGAACGGCCATCCGTTTACCATTACCGGCGTGGGCAACGGCAACCCGTAGAGACCgacgtaagacttacaaagttgtcttcgcaagggaggctttcagtaccgcatgtaGTGTCGCTCGCAATCCTAAT",
+      "length": 300,
+      "gene": "gfp-712"
+    },
+    {
+      "name": "gfp-712_B",
+      "sequence": "AAACACGTGGCAAACATTCCgtttacgtgagtctcgttcagacccaatttgtgacttcgcgttcgttgtttcgctctgcgctgtggtagagtgatctaccgtacGGTCTCACCGTATGATCTGGAAGGCAAATGCTTTCATCATAAAAGCATGTTTCATGGCGTGAACTTTCCGGCGGATGGCCCGATTAGAGACCggtttaaatcttccgggtgactgtccaacacctggggatgtgcggcgacttaatgtccttgttagcatgtggggttcaaggaagGTGTCGCTCGCAATCCTAAT",
+      "length": 300,
+      "gene": "gfp-712"
+    },
+    {
+      "name": "gfp-712_C",
+      "sequence": "AAACACGTGGCAAACATTCCgaaaatgagctcagacgtttactagttactctcgcaactgcaatcaagttgcacacttaGGTCTCAGATTATGAAAAAAGAAACCACCGGCTGGGATCCGAGCTTTGAAAAAATGACCGTGAGCGAAGGCCTGCTGAAAGGCGATGTGACCATGTTTCTGGTGCTGAAAGGCGGCGGCTATCATAAATGCCAGTTAGAGACCgaccgacatctgttgttcagcttcgcaatgtcaatgagtaaagttgcattccttctccGTGTCGCTCGCAATCCTAAT",
+      "length": 300,
+      "gene": "gfp-712"
+    },
+    {
+      "name": "gfp-712_D",
+      "sequence": "AAACACGTGGCAAACATTCCaacacagtttacagaaaccacaacgaatgactacaggcgcatccaGGTCTCAAGTTTCATACCACCTATAAAACCAAACAGCCGATTACCCTGCCGCCGAACCATGTGGTGGAACATTATATTGTGCGCACCGGCGATGGCGATAAAGTGAACCTGGTGGAAATTGCGGAAGCGCATGTGAACCCGCTGAAAGTGACCTGATGATTAGAGAGACCctcgtcttgagtgaactacattctgtagaaatcaagtacgttgccGTGTCGCTCGCAATCCTAAT",
+      "length": 300,
+      "gene": "gfp-712"
+    },
+    {
+      "name": "gfp-3056_A",
+      "sequence": "AAACACGTGGCAAACATTCCtgcttactcatttcaccgcaaatGGTCTCAAATGGATGCGGGCCATTATCGCTGCGTGGCGGAAAACGAAGCGGGCACCGCGGCGAAAGTGGTGACCCTGGTGCTGCAAAGTGCGCCGACCGTGGCGGTGACTCCACGTGCAGTTTTAGTGCGCGCGGGCCAGCGTGTGTTACTGCATTGCGCGGTGAGCGGCGAACCGACCCCGAGCGTGGAATGGCAACAAGATGGCGAGAGACCaagggcaatcgcgtcggttctagGTGTCGCTCGCAATCCTAAT",
+      "length": 300,
+      "gene": "gfp-3056"
+    },
+    {
+      "name": "gfp-3056_B",
+      "sequence": "AAACACGTGGCAAACATTCCgcaatttaccagtaacccttagcccactagctggagcgggccagtgtgcggccttaagatGGTCTCAGGCGAACCGCTGCCGGATGGCCCGCGTGGCCGTATTCTGCCGAACGCGATGCTGCTGCTGCCAGCAGCGAGTCCGCGTGATACCGGCACCTATGCGTGCATTGCGCGCAACGCGCTGGGCAGTGCAGAGAGACCccagcaacgtccagccgttcattacgacagcgagtacttgtaaggaacatggtaactagGTGTCGCTCGCAATCCTAAT",
+      "length": 300,
+      "gene": "gfp-3056"
+    },
+    {
+      "name": "gfp-3056_C",
+      "sequence": "AAACACGTGGCAAACATTCCggatgcacaatcttgaatttaagttgcgttgtcGGTCTCAGCAGCAGCGCATGCGAGCCTGGTGGTTCAGGGTGAACCGCCACGCGCGAGAGGCAGCCTGATTGGCGTGATTAACACCCGCGAATTTGGCGTGACCACCCTGAACGCGAGCGTGCTGGATGATCCGCGCAGCGGTACCACCGCAGTGCGCACCTCTATTAGCGGCATTCCGCGCGATGTGGAGAGACCacggctcgtttccaaagcaaccattaaccgcaGTGTCGCTCGCAATCCTAAT",
+      "length": 300,
+      "gene": "gfp-3056"
+    },
+    {
+      "name": "gfp-3056_D",
+      "sequence": "AAACACGTGGCAAACATTCCttgtggtcttacgctaaattgcaccgatcaaaggcttgtagtgtgacgagcacactagattGGTCTCAGTGGGCCCGCTGATGCGCGTGCTGGTGACTTTAATGGCGCCGGTGTATTGGACCTTTGCGCATGCGGGCGGCGATATTCCGAGCGGCATTCTGCTGACCCGCGGCACCTTTCGCTGATGATTAGAGAGACCgacgtttccctaagaggtgctagggtcaacgacatgcagtacaagctctgcagttcatgtgGTGTCGCTCGCAATCCTAAT",
+      "length": 300,
+      "gene": "gfp-3056"
+    },
+    {
+      "name": "gfp-5390_A",
+      "sequence": "AAACACGTGGCAAACATTCCcaaaacgacatgaaattagGGTCTCAAATGCCGCTGCCGGCGACCCATGAAATTCATCTGCATGGCAGCGTGAACGGCCATGAATTTGATCTGGTGGGCAGCGGCAAAGGCGATCCGAAAGCGGGCAGCCTGGTGACCGAAGTGAAAAGCACCATGGGCCCGCTGAAATTTAGCCCGCATCTGATGATTCCGCATCTGGGCTATGGCTATTATCAGTATCTGCCGTATCCGGATAGAGACCacaacccattgaaacgatcGTGTCGCTCGCAATCCTAAT",
+      "length": 300,
+      "gene": "gfp-5390"
+    },
+    {
+      "name": "gfp-5390_B",
+      "sequence": "AAACACGTGGCAAACATTCCattggcccgctaggcttctcatggacgcgcgtggagtacatttagcggttttacgaatGGTCTCAGGATGGCCCGAGCCCGTTTCAGACCGCGATGCTGGATGGCAGCGGCTATAAAGTGCATCGCGTGTTTAACTTTGAAGATGGCGGCGTGCTGAGCATTGATTATAACTATGCGTATGAAGGCACCCATATTAAGAGACCtaggatgatgccaaagtcaaaatcttgccccaagtagcaaacttctcagtacgcctaGTGTCGCTCGCAATCCTAAT",
+      "length": 300,
+      "gene": "gfp-5390"
+    },
+    {
+      "name": "gfp-5390_C",
+      "sequence": "AAACACGTGGCAAACATTCCtacattcgttcagcacgttacatccagaccgccactaagactcctcccagcaaacaGGTCTCAATTAAAAGCGATTTTAAACTGATGGGCAGCGGCTTTCCGGATGATGGCCCGGTGATGACCAGCCAGATTGTGGATCAGGATGGCTGCGTGAGCAAAAAAACCTATCTGAACGATAACACCATTGTGGATAGCTTAGAGACCctcggtctgtgctttcagcatccctttgcaatttctgtctgttaagttcacagtcgGTGTCGCTCGCAATCCTAAT",
+      "length": 300,
+      "gene": "gfp-5390"
+    },
+    {
+      "name": "gfp-5390_D",
+      "sequence": "AAACACGTGGCAAACATTCCaaaaggagcatgaagtcgagGGTCTCAGCTTTGATTGGAGCTATAACCTGCAGAACGGCAAACGCTATCGCGCGCGCGTGACCAGCAACTATATTTTTGGCAAACCGCTGGCGGCGGATGTGATGAAAAAACAGCCGGTGTTTGTGTATCGCAAATGCTATGTGAAAAGCACCCAGACCGAAATTACCCTGGATGAACGCGAAAAAGCGTTTTATGAAGTGGTGTGATGATTAGAGAGACCtgtgctcggatgtgtagagGTGTCGCTCGCAATCCTAAT",
+      "length": 300,
+      "gene": "gfp-5390"
+    }
+  ],
+  "recluster": null,
+  "files": {
+    "oligo_order": "oligo_order.csv",
+    "optimization_results": "optimization_results.csv",
+    "pool_stats": "pool_stats.csv",
+    "experiment_details": "experiment_details.txt"
+  }
+}

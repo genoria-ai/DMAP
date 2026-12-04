@@ -1,0 +1,40 @@
+{
+  "schema_version": "t20-one-reaction-contract.v1",
+  "task_id": "T20",
+  "method": "OMEGA",
+  "scope": "reference recipe for one Golden Gate reaction after OMEGA pool amplification, correction and purification",
+  "source_recipe": "Supplementary_Material.docx, Supplementary Table S2, OMEGA Assembly Protocol, GoldenGate Assembly rows 40-42; redesigned target IDs from Table S7",
+  "reaction_format": "one reaction",
+  "replicates_from_T20_request": 1,
+  "insert_pool_target_ids": [
+    "gfp-712",
+    "gfp-3056",
+    "gfp-6636",
+    "gfp-5390",
+    "gfp-6413"
+  ],
+  "per_reaction_uL": {
+    "purified_insert_product": 5,
+    "plasmid_vector": 5,
+    "GoldenGate_mix": 10
+  },
+  "total_reaction_uL": 20,
+  "vector": "pET-28a(+) in the manuscript; verify approved lot and concentration before execution",
+  "provenance_limit": "Table S8 lists oligos for four of five S7 targets and cannot by itself reconstruct the complete physical insert pool.",
+  "not_supplied": [
+    "actual purified insert stock ID and volume",
+    "vector and mix stock IDs and available volumes",
+    "deck and well map",
+    "device adapter and API profile"
+  ],
+  "validation": {
+    "redesigned_ids_match_insert_pool_target_ids": true,
+    "redesigned_ids": [
+      "gfp-712",
+      "gfp-3056",
+      "gfp-6636",
+      "gfp-5390",
+      "gfp-6413"
+    ]
+  }
+}

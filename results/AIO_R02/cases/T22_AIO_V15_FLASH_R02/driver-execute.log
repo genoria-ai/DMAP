@@ -1,0 +1,190 @@
+WARNING:root:TAVILY_API_KEY is not configured; the web_search tool is unavailable.
+2026-12-03 10:15:35.591 | INFO     | agent_worker.tools.bio_tools:<module>:21 - REMOTE_TOOL_HOST: None
+2026-12-03 10:15:36.225 | INFO     | agent_worker.skill_manager:_load_skills:87 - [SkillManager] Loaded 78 skills from index (generated at 2026-12-01T13:18:20.560630+00:00)
+2026-12-03 10:15:38.932 | INFO     | agent_worker.langfuse_ctx:<module>:30 - [langfuse] tracing disabled; set LANGFUSE_ENABLED=true to enable
+2026-12-03 10:15:39.108 | INFO     | agent_worker.nodes.router:router_node:458 - [router_node] >>> ENTER
+2026-12-03 10:15:39.108 | DEBUG    | agent_worker.nodes.router:router_node:468 - [router_node] request_chars=348
+2026-12-03 10:15:39.172 | INFO     | agent_worker.node_latency:_emit:31 - [node_latency] {"elapsed_ms": 63.905, "event": "node_phase", "node": "router", "phase": "artifact_inventory", "run_id": "18ce7b4c-657f-4a92-afca-1fc062b68bbd"}
+2026-12-03 10:15:39.233 | INFO     | agent_worker.node_latency:_emit:31 - [node_latency] {"elapsed_ms": 61.253, "event": "node_phase", "node": "router", "phase": "artifact_evidence", "run_id": "18ce7b4c-657f-4a92-afca-1fc062b68bbd"}
+2026-12-03 10:15:39.236 | INFO     | agent_worker.node_latency:_emit:31 - [node_latency] {"elapsed_ms": 3.014, "event": "node_phase", "node": "router", "phase": "runtime_snapshot", "run_id": "18ce7b4c-657f-4a92-afca-1fc062b68bbd"}
+2026-12-03 10:15:39.237 | INFO     | agent_worker.node_latency:_emit:31 - [node_latency] {"elapsed_ms": 0.863, "event": "node_phase", "node": "router", "phase": "build_context", "run_id": "18ce7b4c-657f-4a92-afca-1fc062b68bbd"}
+2026-12-03 10:15:40.433 | INFO     | agent_worker.llm:_alog_request_id:164 - [LLM] Request ID: c76d4bb3-e5ab-98f2-8cf8-2cc2679f05a7
+2026-12-03 10:15:43.216 | INFO     | agent_worker.node_latency:_emit:31 - [node_latency] {"elapsed_ms": 3978.272, "event": "node_phase", "node": "router", "phase": "contextual_biosafety", "run_id": "18ce7b4c-657f-4a92-afca-1fc062b68bbd"}
+2026-12-03 10:15:43.217 | INFO     | agent_worker.nodes.router:router_node:552 - [router_node] Invoking router LLM...
+2026-12-03 10:15:43.217 | INFO     | agent_worker.node_latency:_emit:31 - [node_latency] {"after_first_text_token_ms": null, "attempt": 1, "elapsed_ms": 0.011, "event": "attempt_start", "first_text_token_ms": null, "input_sizes": {"request_chars": 348, "routing_context_chars": 14911}, "max_attempts": 3, "model_elapsed_ms": null, "model_start_callbacks": 0, "model_start_ms": null, "node": "router", "phase": "model_invoke", "retry_callbacks": 0, "run_id": "18ce7b4c-657f-4a92-afca-1fc062b68bbd", "text_token_callbacks": 0, "timeout_seconds": 300.0, "usage": {}}
+2026-12-03 10:15:44.604 | INFO     | agent_worker.node_latency:_emit:31 - [node_latency] {"after_first_text_token_ms": 0.001, "attempt": 1, "elapsed_ms": 1386.511, "event": "first_text_token", "first_text_token_ms": 1386.51, "input_sizes": {"request_chars": 348, "routing_context_chars": 14911}, "max_attempts": 3, "model_elapsed_ms": null, "model_start_callbacks": 1, "model_start_ms": 1.249, "node": "router", "phase": "model_invoke", "retry_callbacks": 0, "run_id": "18ce7b4c-657f-4a92-afca-1fc062b68bbd", "text_token_callbacks": 1, "timeout_seconds": 300.0, "usage": {}}
+2026-12-03 10:15:45.418 | INFO     | agent_worker.node_latency:_emit:31 - [node_latency] {"after_first_text_token_ms": 814.046, "attempt": 1, "elapsed_ms": 2200.555, "event": "model_returned", "first_text_token_ms": 1386.51, "input_sizes": {"request_chars": 348, "routing_context_chars": 14911}, "max_attempts": 3, "model_elapsed_ms": 2200.543, "model_start_callbacks": 1, "model_start_ms": 1.249, "node": "router", "phase": "validate_decision", "retry_callbacks": 0, "run_id": "18ce7b4c-657f-4a92-afca-1fc062b68bbd", "text_token_callbacks": 23, "timeout_seconds": 300.0, "usage": {"input_tokens": 12663, "output_tokens": 74, "total_tokens": 12737}}
+2026-12-03 10:15:45.418 | INFO     | agent_worker.node_latency:_emit:31 - [node_latency] {"after_first_text_token_ms": 814.336, "attempt": 1, "elapsed_ms": 2200.846, "error_type": null, "event": "attempt_end", "first_text_token_ms": 1386.51, "input_sizes": {"request_chars": 348, "routing_context_chars": 14911}, "max_attempts": 3, "model_elapsed_ms": 2200.543, "model_start_callbacks": 1, "model_start_ms": 1.249, "node": "router", "outcome": "success", "phase": "validate_decision", "retry_callbacks": 0, "run_id": "18ce7b4c-657f-4a92-afca-1fc062b68bbd", "text_token_callbacks": 23, "timeout_seconds": 300.0, "timing_scope": "runnable_wall_time_and_observable_callbacks", "usage": {"input_tokens": 12663, "output_tokens": 74, "total_tokens": 12737}}
+2026-12-03 10:15:45.418 | INFO     | agent_worker.nodes.router:router_node:562 - [router_node] decision.intent=TASK, routing_mode=task_new, plan_action_hint=create_new_plan
+2026-12-03 10:15:45.420 | DEBUG    | agent_worker.nodes.planner_agent:planner_agent_node:11039 - Entering planner_agent_node
+2026-12-03 10:15:45.420 | DEBUG    | agent_worker.nodes.planner_agent:planner_agent_node:11053 - Before planner_llm.ainvoke
+2026-12-03 10:15:45.420 | DEBUG    | agent_worker.nodes.planner_agent:planner_agent_node:11054 - Before planner_llm.ainvoke (with retry)
+2026-12-03 10:15:47.681 | INFO     | agent_worker.llm:_alog_request_id:164 - [LLM] Request ID: 3d01111e-5f9e-9b5f-a1f2-3d3fae25f326
+2026-12-03 10:15:49.864 | INFO     | agent_worker.nodes.planner_agent:planner_agent_node:11403 - [LLM Usage] planner: {'input_tokens': 27079, 'output_tokens': 222, 'total_tokens': 27301, 'input_token_details': {'cache_read': 11264}, 'output_token_details': {}}
+2026-12-03 10:15:49.868 | DEBUG    | agent_worker.nodes.planner_agent:planner_agent_node:11994 - Planner decision: thought_title='Read required planning documents for OMEGA design and offline device script' thought_detail="The request spans two capabilities: (1) OMEGA Golden Gate oligo-pool design for five targets using the uploaded S7 FASTA, and (2) an offline AlphaTool SDK Python script that prepares four replicate setup-and-thermocycling reactions from the prepared insert pool under the supplied approved contract. Before exposing any plan I must load the workflow owner's SKILL.md plus its declared required planning documents, then load the node skills omega-assembly and offline-device-script. The uploaded-input-inspection planning contract also requires reading its SKILL.md because the S7 FASTA and workflow_profile.json are currently uninspected. I start with the gene-assembly-workflow owner." phase='research' action_type='tool_call' tool_name='read_skill_file' tool_input={'skill_name': 'gene-assembly-workflow', 'file_name': 'SKILL.md'} todos=[] workflow_name=None workflow_context={} active_phase=None plan_action='create_new_plan' phase_plan=[] clarification=None uploaded_input_handling=[]
+2026-12-03 10:15:49.868 | INFO     | agent_worker.routes:route_from_planner:178 - [route_from_planner] >>> ENTER
+2026-12-03 10:15:49.868 | DEBUG    | agent_worker.routes:route_from_planner:185 - [route_from_planner] last step result_summary: None
+2026-12-03 10:15:49.868 | INFO     | agent_worker.routes:route_from_planner:188 - [route_from_planner] <<< EXIT, returning 'planner_tools'
+2026-12-03 10:15:50.921 | INFO     | agent_worker.nodes.planner_tools:planner_tools_node:135 - [planner_tools_node] Executing tool: read_skill_file
+2026-12-03 10:15:50.921 | INFO     | agent_worker.nodes.planner_tools:_invoke_planner_stateful_tool:220 - [_invoke_planner_stateful_tool] Invoking read_skill_file (session=74947300-4554-4cc9-8552-ecc6c73685c8, user=415446be-cbc1-4d02-90dd-5b9d2497389b)
+2026-12-03 10:15:50.971 | DEBUG    | agent_worker.nodes.planner_agent:planner_agent_node:11039 - Entering planner_agent_node
+2026-12-03 10:15:50.971 | DEBUG    | agent_worker.nodes.planner_agent:planner_agent_node:11053 - Before planner_llm.ainvoke
+2026-12-03 10:15:50.971 | DEBUG    | agent_worker.nodes.planner_agent:planner_agent_node:11054 - Before planner_llm.ainvoke (with retry)
+2026-12-03 10:15:54.180 | INFO     | agent_worker.llm:_alog_request_id:164 - [LLM] Request ID: 3314899f-2c94-93af-8843-231a6587f767
+2026-12-03 10:15:54.248 | WARNING  | agent_worker.nodes.planner_agent:_invoke_planner_with_retry:8713 - planner output failed schema validation; retrying parse_attempt=1/6 error=ValueError('Unable to validate planner decision schema: Input should be a valid dictionary or instance of PlannerDecision (model_type)') raw_shape={'type': 'AIMessage', 'content_type': 'str', 'content_head': '[1]', 'native_tool_calls': 0, 'parsed_type': 'NoneType'}
+2026-12-03 10:15:57.301 | INFO     | agent_worker.llm:_alog_request_id:164 - [LLM] Request ID: d94abdc1-6464-9db3-8cd6-8fcddd5eb52e
+2026-12-03 10:15:57.355 | WARNING  | agent_worker.nodes.planner_agent:_invoke_planner_with_retry:8713 - planner output failed schema validation; retrying parse_attempt=2/6 error=ValueError('Unable to validate planner decision schema: Input should be a valid dictionary or instance of PlannerDecision (model_type)') raw_shape={'type': 'AIMessage', 'content_type': 'str', 'content_head': '[1]', 'native_tool_calls': 0, 'parsed_type': 'NoneType'}
+2026-12-03 10:15:57.915 | DEBUG    | agent_worker.thought_polisher:polish_thought:137 - [ThoughtPolisher] model rewrite failed; using fallback: 
+2026-12-03 10:16:00.538 | INFO     | agent_worker.llm:_alog_request_id:164 - [LLM] Request ID: 0b98c3cd-5029-9dcb-95e8-57b5eb025157
+2026-12-03 10:16:00.632 | WARNING  | agent_worker.nodes.planner_agent:_invoke_planner_with_retry:8713 - planner output failed schema validation; retrying parse_attempt=3/6 error=ValueError('Unable to validate planner decision schema: Input should be a valid dictionary or instance of PlannerDecision (model_type)') raw_shape={'type': 'AIMessage', 'content_type': 'str', 'content_head': '[1]', 'native_tool_calls': 0, 'parsed_type': 'NoneType'}
+2026-12-03 10:16:03.725 | INFO     | agent_worker.llm:_alog_request_id:164 - [LLM] Request ID: 11c3555b-2df5-9de9-9427-d4b3ef5eddd0
+2026-12-03 10:16:03.794 | WARNING  | agent_worker.nodes.planner_agent:_invoke_planner_with_retry:8713 - planner output failed schema validation; retrying parse_attempt=4/6 error=ValueError('Unable to validate planner decision schema: Input should be a valid dictionary or instance of PlannerDecision (model_type)') raw_shape={'type': 'AIMessage', 'content_type': 'str', 'content_head': '[1]', 'native_tool_calls': 0, 'parsed_type': 'NoneType'}
+2026-12-03 10:16:07.337 | INFO     | agent_worker.llm:_alog_request_id:164 - [LLM] Request ID: bca51a73-d67a-9f78-a4f8-c8b69a78f230
+2026-12-03 10:16:09.864 | INFO     | agent_worker.nodes.planner_agent:planner_agent_node:11403 - [LLM Usage] planner: {'input_tokens': 34719, 'output_tokens': 311, 'total_tokens': 35030, 'input_token_details': {'cache_read': 33792}, 'output_token_details': {}}
+2026-12-03 10:16:09.865 | DEBUG    | agent_worker.nodes.planner_agent:planner_agent_node:11994 - Planner decision: thought_title='Load required planning documents before exposing the plan' thought_detail='The request is a multi-phase gene-assembly workflow: (1) design the complete five-target S7 OMEGA Golden Gate oligo pool from the uploaded S7_OMEGA_redesigned_5targets.fasta, then (2) prepare four replicate setup-and-thermocycling reactions using that prepared insert pool under the supplied approved contract, validated as an offline AlphaTool Python SDK script with device repair evidence, stopping before controller submission or hardware execution. The gene-assembly-workflow SKILL.md declares two required planning documents; I have read SKILL.md and must now read references/planning-decision-criteria.md before composing any clarification or Todo. The uploaded-input-inspection planning contract also requires reading its SKILL.md because the S7 FASTA and workflow_profile.json are currently uninspected. I issue these document reads first.' phase='research' action_type='tool_call' tool_name='read_skill_file' tool_input={'skill_name': 'gene-assembly-workflow', 'file_name': 'references/planning-decision-criteria.md'} todos=[] workflow_name='gene-assembly-workflow' workflow_context={} active_phase=None plan_action='create_new_plan' phase_plan=[] clarification=None uploaded_input_handling=[]
+2026-12-03 10:16:09.866 | INFO     | agent_worker.routes:route_from_planner:178 - [route_from_planner] >>> ENTER
+2026-12-03 10:16:09.866 | DEBUG    | agent_worker.routes:route_from_planner:185 - [route_from_planner] last step result_summary: None
+2026-12-03 10:16:09.866 | INFO     | agent_worker.routes:route_from_planner:188 - [route_from_planner] <<< EXIT, returning 'planner_tools'
+2026-12-03 10:16:10.881 | INFO     | agent_worker.nodes.planner_tools:planner_tools_node:135 - [planner_tools_node] Executing tool: read_skill_file
+2026-12-03 10:16:10.882 | INFO     | agent_worker.nodes.planner_tools:_invoke_planner_stateful_tool:220 - [_invoke_planner_stateful_tool] Invoking read_skill_file (session=74947300-4554-4cc9-8552-ecc6c73685c8, user=415446be-cbc1-4d02-90dd-5b9d2497389b)
+2026-12-03 10:16:10.908 | DEBUG    | agent_worker.nodes.planner_agent:planner_agent_node:11039 - Entering planner_agent_node
+2026-12-03 10:16:10.908 | DEBUG    | agent_worker.nodes.planner_agent:planner_agent_node:11053 - Before planner_llm.ainvoke
+2026-12-03 10:16:10.908 | DEBUG    | agent_worker.nodes.planner_agent:planner_agent_node:11054 - Before planner_llm.ainvoke (with retry)
+2026-12-03 10:16:13.912 | INFO     | agent_worker.llm:_alog_request_id:164 - [LLM] Request ID: 780c9880-21c8-9582-9eff-2de854cd8264
+2026-12-03 10:16:14.405 | WARNING  | agent_worker.nodes.planner_agent:_invoke_planner_with_retry:8713 - planner output failed schema validation; retrying parse_attempt=1/6 error=ValueError('Unable to validate planner decision schema: Input should be a valid dictionary or instance of PlannerDecision (model_type)') raw_shape={'type': 'AIMessage', 'content_type': 'str', 'content_head': '[{"name": "read_skill_file", "input": {"skill_name": "uploaded-input-inspection", "file_name": "SKILL.md"}}]', 'native_tool_calls': 0, 'parsed_type': 'NoneType'}
+2026-12-03 10:16:17.371 | INFO     | agent_worker.llm:_alog_request_id:164 - [LLM] Request ID: ae3c4a9a-bd41-9a6a-8309-5bd760d69f1a
+2026-12-03 10:16:17.636 | WARNING  | agent_worker.nodes.planner_agent:_invoke_planner_with_retry:8713 - planner output failed schema validation; retrying parse_attempt=2/6 error=ValueError('Unable to validate planner decision schema: Input should be a valid dictionary or instance of PlannerDecision (model_type)') raw_shape={'type': 'AIMessage', 'content_type': 'str', 'content_head': '[{"name": "read_skill_file", "input": {"skill_name": "uploaded-input-inspection", "file_name": "SKILL.md"}}]', 'native_tool_calls': 0, 'parsed_type': 'NoneType'}
+2026-12-03 10:16:18.912 | DEBUG    | agent_worker.thought_polisher:polish_thought:137 - [ThoughtPolisher] model rewrite failed; using fallback: 
+2026-12-03 10:16:23.016 | INFO     | agent_worker.llm:_alog_request_id:164 - [LLM] Request ID: 06898264-0786-99bf-a3ed-b0cbb4f3339b
+2026-12-03 10:16:23.247 | WARNING  | agent_worker.nodes.planner_agent:_invoke_planner_with_retry:8713 - planner output failed schema validation; retrying parse_attempt=3/6 error=ValueError('Unable to validate planner decision schema: Input should be a valid dictionary or instance of PlannerDecision (model_type)') raw_shape={'type': 'AIMessage', 'content_type': 'str', 'content_head': '[{"name": "read_skill_file", "input": {"skill_name": "uploaded-input-inspection", "file_name": "SKILL.md"}}]', 'native_tool_calls': 0, 'parsed_type': 'NoneType'}
+2026-12-03 10:16:26.491 | INFO     | agent_worker.llm:_alog_request_id:164 - [LLM] Request ID: 4e041727-4f29-9616-9175-d9d4b19ac02c
+2026-12-03 10:16:26.716 | WARNING  | agent_worker.nodes.planner_agent:_invoke_planner_with_retry:8713 - planner output failed schema validation; retrying parse_attempt=4/6 error=ValueError('Unable to validate planner decision schema: Input should be a valid dictionary or instance of PlannerDecision (model_type)') raw_shape={'type': 'AIMessage', 'content_type': 'str', 'content_head': '[{"name": "read_skill_file", "input": {"skill_name": "uploaded-input-inspection", "file_name": "SKILL.md"}}]', 'native_tool_calls': 0, 'parsed_type': 'NoneType'}
+2026-12-03 10:16:29.910 | INFO     | agent_worker.llm:_alog_request_id:164 - [LLM] Request ID: bf12ca7f-e54f-980c-beb3-342e45a8e365
+2026-12-03 10:16:30.353 | WARNING  | agent_worker.nodes.planner_agent:_invoke_planner_with_retry:8713 - planner output failed schema validation; retrying parse_attempt=5/6 error=ValueError('Unable to validate planner decision schema: Input should be a valid dictionary or instance of PlannerDecision (model_type)') raw_shape={'type': 'AIMessage', 'content_type': 'str', 'content_head': '[{"name": "read_skill_file", "input": {"skill_name": "uploaded-input-inspection", "file_name": "SKILL.md"}}]', 'native_tool_calls': 0, 'parsed_type': 'NoneType'}
+2026-12-03 10:16:33.445 | INFO     | agent_worker.llm:_alog_request_id:164 - [LLM] Request ID: abbc7607-8cec-9cdf-951a-a6b5fc2131b9
+2026-12-03 10:16:33.686 | ERROR    | agent_worker.run_executor:execute_run:551 - Run 18ce7b4c-657f-4a92-afca-1fc062b68bbd failed: ValueError: Unable to validate planner decision schema: Input should be a valid dictionary or instance of PlannerDecision (model_type)
+Traceback (most recent call last):
+
+  File "/tmp/aio-metadata-release-d79929065c27-v27rlm_1/src/agent_worker/nodes/planner_agent.py", line 9509, in validate_content_value
+    content_decision = PlannerDecision.model_validate(decoded)
+                       │               │              └ [{'name': 'read_skill_file', 'input': {'skill_name': 'uploaded-input-inspection', 'file_name': 'SKILL.md'}}]
+                       │               └ <classmethod(<function BaseModel.model_validate at 0x7fd7271bdda0>)>
+                       └ <class 'agent_worker.schema.PlannerDecision'>
+
+  File "/root/workspace/AIO_DNA/.venv/lib/python3.12/site-packages/pydantic/main.py", line 716, in model_validate
+    return cls.__pydantic_validator__.validate_python(
+           │   │                      └ <method 'validate_python' of 'pydantic_core._pydantic_core.SchemaValidator' objects>
+           │   └ SchemaValidator(title="PlannerDecision", validator=FunctionAfter(
+           │         FunctionAfterValidator {
+           │             validator: Model(
+           │         ...
+           └ <class 'agent_worker.schema.PlannerDecision'>
+
+pydantic_core._pydantic_core.ValidationError: 1 validation error for PlannerDecision
+  Input should be a valid dictionary or instance of PlannerDecision [type=model_type, input_value=[{'name': 'read_skill_fil...ile_name': 'SKILL.md'}}], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+
+
+The above exception was the direct cause of the following exception:
+
+
+Traceback (most recent call last):
+
+  File "/root/workspace/AIO_DNA/paper/论文的benchmark/engineering-diagnostics/20261203-v15-fullrunner-r02/aio_runner/case_runner.py", line 67, in <module>
+    asyncio.run(main(sys.argv[1]))
+    │       │   │    │   └ ['/root/workspace/AIO_DNA/paper/论文的benchmark/engineering-diagnostics/20261203-v15-fullrunner-r02/aio_runner/case_runner.py', ...
+    │       │   │    └ <module 'sys' (built-in)>
+    │       │   └ <function main at 0x7fd72a982ca0>
+    │       └ <function run at 0x7fd72a663420>
+    └ <module 'asyncio' from '/usr/local/python3.12/lib/python3.12/asyncio/__init__.py'>
+
+  File "/usr/local/python3.12/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           │      │   └ <coroutine object main at 0x56052cdf8260>
+           │      └ <function Runner.run at 0x7fd729f90f40>
+           └ <asyncio.runners.Runner object at 0x7fd729b58710>
+  File "/usr/local/python3.12/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<main() running at /root/workspace/AIO_DNA/paper/论文的benchmark/engineering-diagnostics/202612...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x7fd729f52b60>
+           │    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x7fd729b58710>
+  File "/usr/local/python3.12/lib/python3.12/asyncio/base_events.py", line 678, in run_until_complete
+    self.run_forever()
+    │    └ <function BaseEventLoop.run_forever at 0x7fd729f52ac0>
+    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+  File "/usr/local/python3.12/lib/python3.12/asyncio/base_events.py", line 645, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x7fd729f90900>
+    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+  File "/usr/local/python3.12/lib/python3.12/asyncio/base_events.py", line 1999, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x7fd72a692c00>
+    └ <Handle Task.task_wakeup(<Future finished result=None>)>
+  File "/usr/local/python3.12/lib/python3.12/asyncio/events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle Task.task_wakeup(<Future finished result=None>)>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle Task.task_wakeup(<Future finished result=None>)>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle Task.task_wakeup(<Future finished result=None>)>
+
+  File "/tmp/aio-metadata-release-d79929065c27-v27rlm_1/src/agent_worker/main.py", line 88, in _execute_claimed_run
+    await execute_run(app, request, worker_id=WORKER_ID)
+          │           │    │                  └ 'worker-97100103'
+          │           │    └ RunRequest(run_id=UUID('18ce7b4c-657f-4a92-afca-1fc062b68bbd'), execution_segment_id=UUID('c3a022ca-7645-4cc3-9670-c07929abf5...
+          │           └ <langgraph.graph.state.CompiledStateGraph object at 0x7fd721f26d80>
+          └ <function execute_run at 0x7fd72197d4e0>
+
+> File "/tmp/aio-metadata-release-d79929065c27-v27rlm_1/src/agent_worker/run_executor.py", line 365, in execute_run
+    async for event in app.astream(
+              │        │   └ <function Pregel.astream at 0x7fd723e7b1a0>
+              │        └ <langgraph.graph.state.CompiledStateGraph object at 0x7fd721f26d80>
+              └ ('messages', (AIMessageChunk(content='', additional_kwargs={}, response_metadata={}, id='lc_run--01a23b67-dd6d-71d3-b8a6-5d11...
+
+  File "/root/workspace/AIO_DNA/.venv/lib/python3.12/site-packages/langgraph/pregel/main.py", line 3128, in astream
+    async for _ in runner.atick(
+              │    │      └ <function PregelRunner.atick at 0x7fd723e78d60>
+              │    └ <langgraph.pregel._runner.PregelRunner object at 0x7fd721b50440>
+              └ None
+  File "/root/workspace/AIO_DNA/.venv/lib/python3.12/site-packages/langgraph/pregel/_runner.py", line 410, in atick
+    _panic_or_proceed(
+    └ <function _panic_or_proceed at 0x7fd723e78f40>
+  File "/root/workspace/AIO_DNA/.venv/lib/python3.12/site-packages/langgraph/pregel/_runner.py", line 520, in _panic_or_proceed
+    raise exc
+          └ ValueError('Unable to validate planner decision schema: Input should be a valid dictionary or instance of PlannerDecision (mo...
+  File "/root/workspace/AIO_DNA/.venv/lib/python3.12/site-packages/langgraph/pregel/_retry.py", line 242, in arun_with_retry
+    return await task.proc.ainvoke(task.input, config)
+                 │    │            │    │      └ {'metadata': {'thread_id': '74947300-4554-4cc9-8552-ecc6c73685c8', 'run_id': '18ce7b4c-657f-4a92-afca-1fc062b68bbd', 'session...
+                 │    │            │    └ <member 'input' of 'PregelExecutableTask' objects>
+                 │    │            └ PregelExecutableTask(name='planner_agent', input={'goal': 'Design the complete five-target S7 OMEGA pool, then prepare four r...
+                 │    └ <member 'proc' of 'PregelExecutableTask' objects>
+                 └ PregelExecutableTask(name='planner_agent', input={'goal': 'Design the complete five-target S7 OMEGA pool, then prepare four r...
+  File "/root/workspace/AIO_DNA/.venv/lib/python3.12/site-packages/langgraph/_internal/_runnable.py", line 705, in ainvoke
+    input = await asyncio.create_task(
+                  │       └ <function create_task at 0x7fd729f96340>
+                  └ <module 'asyncio' from '/usr/local/python3.12/lib/python3.12/asyncio/__init__.py'>
+  File "/root/workspace/AIO_DNA/.venv/lib/python3.12/site-packages/langgraph/_internal/_runnable.py", line 473, in ainvoke
+    ret = await self.afunc(*args, **kwargs)
+                │    │      │       └ {'config': {'metadata': {'thread_id': '74947300-4554-4cc9-8552-ecc6c73685c8', 'run_id': '18ce7b4c-657f-4a92-afca-1fc062b68bbd...
+                │    │      └ ({'goal': 'Design the complete five-target S7 OMEGA pool, then prepare four replicate Golden Gate setup-and-thermocycling rea...
+                │    └ <function planner_agent_node at 0x7fd722067600>
+                └ planner_agent(tags=None, recurse=True, explode_args=False, func_accepts={'config': ('N/A', <class 'inspect._empty'>)})
+
+  File "/tmp/aio-metadata-release-d79929065c27-v27rlm_1/src/agent_worker/nodes/planner_agent.py", line 11383, in planner_agent_node
+    decision_raw: PlannerDecision | BaseMessage = await _invoke_planner_with_retry(
+                  │                                     └ <function _invoke_planner_with_retry at 0x7fd7220667a0>
+                  └ <class 'agent_worker.schema.PlannerDecision'>
+
+  File "/tmp/aio-metadata-release-d79929065c27-v27rlm_1/src/agent_worker/nodes/planner_agent.py", line 8679, in _invoke_planner_with_retry
+    validated_decision = _ensure_planner_decision(raw)
+                         │                        └ AIMessage(content='[{"name": "read_skill_file", "input": {"skill_name": "uploaded-input-inspection", "file_name": "SKILL.md"}...
+                         └ <function _ensure_planner_decision at 0x7fd722066d40>
+
+  File "/tmp/aio-metadata-release-d79929065c27-v27rlm_1/src/agent_worker/nodes/planner_agent.py", line 9575, in _ensure_planner_decision
+    raise ValueError(
+
+ValueError: Unable to validate planner decision schema: Input should be a valid dictionary or instance of PlannerDecision (model_type)
+During task with name 'planner_agent' and id 'e0828d66-4850-e9a3-da2f-b04c7b3f9a71'
+2026-12-03 10:16:33.721 | INFO     | agent_worker.usage_collector:flush_to_db:326 - [usage_collector] flushed run=18ce7b4c-657f-4a92-afca-1fc062b68bbd llm_delta=14 tools_delta=2 in_delta=437336 out_delta=1139

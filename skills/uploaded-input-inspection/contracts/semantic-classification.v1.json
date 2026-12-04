@@ -1,0 +1,34 @@
+{
+  "schema_version": "uploaded_input_semantic_contract.v1",
+  "skill_name": "uploaded-input-inspection",
+  "input_inventory_schema": "input_inventory.v2",
+  "structural_facts_schema": "uploaded_file_structural_facts.v1",
+  "assignment_schema": "uploaded_input_semantic_assignments.v1",
+  "output_inventory_schema": "input_inventory.v2",
+  "fact_reference_policy": "exact",
+  "source_coverage": "each_uploaded_file",
+  "semantic_roles": [
+    {
+      "id": "target_sequence",
+      "materializes": "target_sets"
+    },
+    {
+      "id": "oligo_sequence",
+      "materializes": "oligo_sets"
+    },
+    {
+      "id": "context_only",
+      "materializes": null
+    }
+  ],
+  "assignment_requirements": {
+    "evidence_fact_ids": "non_empty",
+    "rationale": "non_empty",
+    "confidence": "explicit",
+    "sequence_kind_compatibility": "observed_alphabet",
+    "sequence_roles_require": [
+      "display_name",
+      "sequence_kind"
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "run_id": "8cb989d1-7bab-42f6-b8af-0ead887d5ea9",
+  "controlled_route_downloads": [
+    {
+      "file_name": "egfp_check_report.json",
+      "http_status": 200,
+      "response_bytes": 2056,
+      "matches_run_artifact": false,
+      "http_response_sha256": "f8404ce32155231e0ee23fc7c7ce50522e983a2724c6bafbd0adf1e0e7cfbadf"
+    },
+    {
+      "file_name": "egfp_selected.fasta",
+      "http_status": 200,
+      "response_bytes": 715,
+      "matches_run_artifact": true,
+      "http_response_sha256": "8c94da09834749e8923f69c0d87a4861357560fc0c60afdb2fdc8d9af8cbd78b"
+    },
+    {
+      "file_name": "egfp_selected_primer_design.json",
+      "http_status": 200,
+      "response_bytes": 10785,
+      "matches_run_artifact": false,
+      "http_response_sha256": "0f34e9106d61798db7f213f4f18cefa08c3aa305a8163fb38540b3e3ce6c3316"
+    },
+    {
+      "file_name": "egfp_selected_primers.csv",
+      "http_status": 200,
+      "response_bytes": 1510,
+      "matches_run_artifact": true,
+      "http_response_sha256": "ef0c4874de440ec09d99e06935a5d772962a52e93eff442133039eb13f6497e9"
+    },
+    {
+      "file_name": "_egfp_seq.txt",
+      "http_status": 200,
+      "response_bytes": 708,
+      "matches_run_artifact": true,
+      "http_response_sha256": "3023f44945b2362a8793cb51e05fcca745ecb36d6a0f1e228b91126c59d52792"
+    },
+    {
+      "file_name": "egfp_sequence_identity_approved.json",
+      "http_status": 200,
+      "response_bytes": 996,
+      "matches_run_artifact": true,
+      "http_response_sha256": "72119e8614cf612e06179d074c9ca171cbb8c474ff3b1911357e827286292297"
+    },
+    {
+      "file_name": "primer_design.json",
+      "http_status": 200,
+      "response_bytes": 10785,
+      "matches_run_artifact": false,
+      "http_response_sha256": "0f34e9106d61798db7f213f4f18cefa08c3aa305a8163fb38540b3e3ce6c3316"
+    },
+    {
+      "file_name": "primers.csv",
+      "http_status": 200,
+      "response_bytes": 1510,
+      "matches_run_artifact": true,
+      "http_response_sha256": "ef0c4874de440ec09d99e06935a5d772962a52e93eff442133039eb13f6497e9"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "at": "2026-12-03T10:09:32.688001+00:00",
+  "run_id": "dcda96f5-b92b-481c-9a0f-59ba58ae7c35",
+  "session_id": "eb0674f3-c6fe-4277-b122-6c9f07c4c54a",
+  "question_sha256": "c3bc33a10043080ca84784cd36e0e5c48a4b892db1deb38a23cea218647bcebc",
+  "fresh_run_count": 1,
+  "plan_approval_cap": 20,
+  "time_limit_seconds": 10800,
+  "entrypoint": "POST /api/v1/conversation/{session_id}/message/stream"
+}

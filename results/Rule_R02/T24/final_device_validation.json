@@ -1,0 +1,27 @@
+{
+  "tool": {
+    "name": "MGI AlphaTool SDK validator",
+    "version": "1.4.9"
+  },
+  "validation_level": "real_sdk_offline_build_and_native_export",
+  "script_sha256": "80362f2ecc16219115a4a975d3408da518ae89e5876fc12da29cfd18a364756d",
+  "checks": {
+    "syntax": true,
+    "declared_contract_alignment": true,
+    "sdk_build": true,
+    "native_export": true,
+    "executed_trace_alignment": true
+  },
+  "error_codes": [],
+  "hardware_run": "not_run",
+  "controller_validation": "not_run",
+  "native_outputs": [
+    "/tmp/aio-dna-v15-rule-20261126/package/runs/Rule_R02_20261126/T24/tool_02_device_sdk/sdk_validation/native_protocol.json"
+  ],
+  "limitations": "No physical accuracy, controller acceptance or wet-lab success is inferred.",
+  "native_command_count": 15,
+  "native_command_schema": "mgiCommandSchemaV8",
+  "manual_preload_validation": "declared in SOP and native metadata, independently accounted; not an SDK liquid initialization or physical confirmation",
+  "sdk_artifact_check_pass": true,
+  "trace_path": "/tmp/aio-dna-v15-rule-20261126/package/runs/Rule_R02_20261126/T24/tool_02_device_sdk/sdk_validation/executed_sdk_trace.json"
+}

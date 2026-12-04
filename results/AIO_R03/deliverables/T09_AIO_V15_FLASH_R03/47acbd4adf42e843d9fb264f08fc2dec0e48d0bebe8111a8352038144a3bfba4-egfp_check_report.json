@@ -1,0 +1,73 @@
+{
+  "schema_version": "egfp_pca_quality_check.v1",
+  "source_design_json": "/home/user/bucket/egfp_selected_primer_design.json",
+  "source_design_sha256": "sha256:ad8da8cc16aae741aecab223a1cef57df13411e5aa2973413f641f01fcd0d0bc",
+  "native_validator_status": "not_run_blocked_by_environment_circuit_breaker",
+  "native_validator_failure_mode": "exit_code=1 [Errno 2] No such file or directory: /home/user/bucket/egfp_primer_design.json (literal path not produced; real stem egfp_selected)",
+  "checks": {
+    "target_reconstruction": {
+      "status": "verified",
+      "coverage_continuous": true,
+      "span": [
+        0,
+        708
+      ],
+      "target_len": 708
+    },
+    "primer_set_identity": {
+      "status": "pass",
+      "expected": "sha256:ad3ccd9990e67c892029685cfd4d10cc8f746ca563d976141ea344d5433cc2d2",
+      "observed": "sha256:ad3ccd9990e67c892029685cfd4d10cc8f746ca563d976141ea344d5433cc2d2"
+    },
+    "tm_minimum": {
+      "value": 68.3,
+      "threshold": 60.0,
+      "pass": true
+    },
+    "tm_stdev": {
+      "value": 2.03
+    },
+    "overlap_range": {
+      "min": 0,
+      "max": 4
+    },
+    "dimer_free_energy": {
+      "status": "unavailable",
+      "reason": "no thermodynamic engine exposed; not fabricated"
+    },
+    "primer_length_range": {
+      "min": 46,
+      "max": 60,
+      "contract": [
+        15,
+        60
+      ],
+      "pass": true
+    },
+    "gc_content_range": {
+      "min": 0.4068,
+      "max": 0.6087
+    },
+    "hamming_distance": {
+      "min_pairwise_equal_length": 35
+    },
+    "assembly_feasibility": {
+      "status": "feasible",
+      "steps": "18 primers -> 9 -> 5 -> 3 -> 2 -> 1 full-length gene",
+      "primer_count": 18
+    },
+    "design_parameter_conformance": {
+      "min_tm_c": 60.0,
+      "min_length_bp": 15,
+      "max_length_bp": 60,
+      "all_tm_ge_min": true,
+      "all_len_in_range": true
+    }
+  },
+  "summary": {
+    "sequence_reconstruction_status": "verified",
+    "input_binding_status": "inferred",
+    "vector_homology_status": "not_required",
+    "terminal_primer_pair_status": "not_required"
+  }
+}

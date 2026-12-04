@@ -1,0 +1,13 @@
+{
+  "task_id": "T19",
+  "request_schema": "dmap-rule-request-1",
+  "goal": "batch_schedule",
+  "method": "PCA",
+  "inputs": {
+    "sequence": "fixtures/S4_PCA_5targets.fasta"
+  },
+  "sample_counts": {
+    "EGFP": 9,
+    "YFP": 8
+  }
+}

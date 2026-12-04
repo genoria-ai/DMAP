@@ -1,0 +1,251 @@
+{
+  "schema_version": "skill_interaction_contract.v1",
+  "contract_id": "uniprot-search.sequence-identity-review.v1",
+  "owner_skill": "uniprot-search",
+  "interactions": {
+    "candidate_set_selection": {
+      "kind": "selection",
+      "review_type": "sequence_selection",
+      "summary": "Choose the sequence-bearing candidates to continue",
+      "reasoning": "Select one or more eligible source records from the initial resolver output. Every selected accession and sequence hash becomes an independent workflow identity; rows are grouped by requested target for review only and must never be merged by target.",
+      "required_field_policy": "none",
+      "required_fields": [],
+      "actions": [],
+      "selection": {
+        "schema_version": "skill_row_selection.v1",
+        "collection_field": "candidates",
+        "row_id_field": "candidate_row_id",
+        "group_by_field": "requested_target",
+        "require_all_groups": true,
+        "cardinality": {
+          "min": 1,
+          "max": "eligible_count"
+        },
+        "eligibility": {
+          "field": "eligible",
+          "eligible_value": true,
+          "exclusion_reason_field": "disqualification_reason",
+          "eligible_requirements": [
+            {
+              "source_fields": ["candidate_row_id"],
+              "format": "non_empty_string"
+            },
+            {
+              "source_fields": ["requested_target"],
+              "format": "non_empty_string"
+            },
+            {
+              "source_fields": ["accession", "source_accession", "id"],
+              "format": "non_empty_string"
+            },
+            {
+              "source_fields": ["sequence_sha256"],
+              "format": "sha256_hex"
+            }
+          ],
+          "excluded_requirements": [
+            {
+              "source_fields": ["disqualification_reason"],
+              "format": "non_empty_string"
+            }
+          ]
+        },
+        "response": {
+          "shape": "array",
+          "selection_field": "selected_candidates",
+          "static_fields": {
+            "decision": "candidate_set_selected",
+            "review_type": "sequence_selection"
+          },
+          "row_projection": [
+            {
+              "output_field": "candidate_row_id",
+              "source_fields": ["candidate_row_id"]
+            },
+            {
+              "output_field": "candidate_id",
+              "source_fields": ["candidate_id"]
+            },
+            {
+              "output_field": "requested_target",
+              "source_fields": ["requested_target"]
+            },
+            {
+              "output_field": "accession",
+              "source_fields": ["accession", "source_accession", "id"]
+            },
+            {
+              "output_field": "sequence_sha256",
+              "source_fields": ["sequence_sha256"]
+            }
+          ]
+        },
+        "display": {
+          "title": "Select sequence candidates",
+          "question": "Which eligible sequence-bearing records should continue as independent workflows?",
+          "help": "Select any eligible rows required for this request. Multiple accessions may be selected from the same target group; each selected row keeps its own accession, sequence hash, and downstream identity route.",
+          "submit_label": "Continue with selected candidates",
+          "selection_hint": "Select one or more eligible sequence-bearing rows.",
+          "eligible_label": "Eligible",
+          "excluded_label": "Excluded",
+          "columns": [
+            {
+              "label": "Target",
+              "kind": "text",
+              "source_fields": ["requested_target"]
+            },
+            {
+              "label": "Accession",
+              "kind": "text",
+              "source_fields": ["accession", "source_accession", "id"]
+            },
+            {
+              "label": "Name",
+              "kind": "text",
+              "source_fields": ["protein_name", "name", "title"]
+            },
+            {
+              "label": "Source",
+              "kind": "text",
+              "source_fields": ["source_database", "database", "organism", "species"]
+            },
+            {
+              "label": "Length",
+              "kind": "length_bp",
+              "source_fields": ["length", "sequence_length", "slen"]
+            },
+            {
+              "label": "Sequence hash",
+              "kind": "short_hash",
+              "source_fields": ["sequence_sha256"]
+            },
+            {
+              "label": "Eligibility",
+              "kind": "eligibility"
+            }
+          ]
+        }
+      }
+    },
+    "candidate_source_selection": {
+      "kind": "selection",
+      "review_type": "sequence_selection",
+      "summary": "Exact sequence-bearing candidates require a source decision",
+      "reasoning": "Select one eligible source record from the resolver output. The selected row remains a source decision only; the resolver must rerun and produce a hash-bound sequence_identity.v3 artifact before downstream approval.",
+      "required_field_policy": "none",
+      "required_fields": [],
+      "actions": [],
+      "selection": {
+        "schema_version": "skill_row_selection.v1",
+        "collection_field": "candidates",
+        "row_id_field": "candidate_id",
+        "cardinality": {
+          "min": 1,
+          "max": 1
+        },
+        "eligibility": {
+          "field": "eligible",
+          "eligible_value": true,
+          "exclusion_reason_field": "disqualification_reason",
+          "eligible_requirements": [
+            {
+              "source_fields": ["candidate_id"],
+              "format": "non_empty_string"
+            },
+            {
+              "source_fields": ["accession", "source_accession", "id"],
+              "format": "non_empty_string"
+            },
+            {
+              "source_fields": ["sequence_sha256"],
+              "format": "sha256_hex"
+            }
+          ],
+          "excluded_requirements": [
+            {
+              "source_fields": ["disqualification_reason"],
+              "format": "non_empty_string"
+            }
+          ]
+        },
+        "response": {
+          "shape": "array",
+          "selection_field": "selected_candidates",
+          "static_fields": {
+            "decision": "candidate_selected",
+            "review_type": "sequence_selection"
+          },
+          "row_projection": [
+            {
+              "output_field": "candidate_id",
+              "source_fields": ["candidate_id"]
+            },
+            {
+              "output_field": "accession",
+              "source_fields": ["accession", "source_accession", "id"]
+            }
+          ]
+        },
+        "display": {
+          "title": "Select the exact sequence source",
+          "question": "Which eligible source record should define the requested sequence identity?",
+          "help": "This choice binds one reviewed source record. It does not approve a downstream assembly sequence until the resolver produces the exact sequence artifact and hash for a separate review.",
+          "submit_label": "Use this source record",
+          "selection_hint": "Select exactly one eligible source record.",
+          "eligible_label": "Eligible",
+          "excluded_label": "Excluded",
+          "columns": [
+            {
+              "label": "Accession",
+              "kind": "text",
+              "source_fields": ["accession", "source_accession", "id"]
+            },
+            {
+              "label": "Name",
+              "kind": "text",
+              "source_fields": ["protein_name", "name", "title"]
+            },
+            {
+              "label": "Source",
+              "kind": "text",
+              "source_fields": ["source_database", "database", "organism", "species"]
+            },
+            {
+              "label": "Length",
+              "kind": "length_bp",
+              "source_fields": ["length", "sequence_length", "slen"]
+            },
+            {
+              "label": "Eligibility",
+              "kind": "eligibility"
+            }
+          ]
+        }
+      }
+    },
+    "final_identity_approval": {
+      "kind": "review",
+      "review_type": "sequence_selection",
+      "summary": "The exact sequence-bearing identity is ready for confirmation",
+      "reasoning": "Review the requested target, exact source accession, selected sequence hash, sequence type, provenance, and candidate evidence. Approval applies only to the pending sequence_identity.v3 artifact and exact sequence bytes bound by this card.",
+      "required_field_policy": "none",
+      "required_fields": [],
+      "actions": [
+        {
+          "id": "approved",
+          "label": "Approve this exact sequence identity and continue",
+          "variant": "primary",
+          "resume_kind": "decision",
+          "effect": "approve"
+        },
+        {
+          "id": "cancel",
+          "label": "Cancel this sequence identity",
+          "variant": "danger",
+          "resume_kind": "decision",
+          "effect": "cancel"
+        }
+      ]
+    }
+  }
+}

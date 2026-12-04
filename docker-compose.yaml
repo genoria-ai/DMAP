@@ -1,0 +1,175 @@
+# Cold production checkouts must first use PROJECT_NAME=aio_dna scripts/local_prod_up.sh.
+# It generates the release inputs required by image COPY and frontend bind mounts.
+services:
+  # ============ Nginx gateway (replaces Traefik for local deployment) ============
+  nginx:
+    image: nginx:alpine
+    container_name: nginx
+    restart: unless-stopped
+    ports:
+      - "${APP_PORT:-8080}:80"
+    volumes:
+      - ./nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
+    depends_on:
+      - api-service
+      - frontend
+    networks:
+      - bioagent
+
+  # ============ API Service ============
+  api-service:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: api-service
+    restart: unless-stopped
+    env_file:
+      - .env.production
+    environment:
+      - APP_ENV=${APP_ENV:-production}
+    volumes:
+      - ./logs:/app/logs
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    networks:
+      - bioagent
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/v1/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+  # ============ Agent Worker ============
+  agent-worker:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: agent-worker
+    restart: always # Auto-restart on crash for recovery
+    user: root
+    env_file:
+      - .env.production
+    environment:
+      - APP_ENV=${APP_ENV:-production}
+    volumes:
+      - ./logs:/app/logs
+      - /var/run/docker.sock:/var/run/docker.sock
+      - ${SANDBOX_VOLUME_HOST}:${SANDBOX_VOLUME_HOST}:rw
+      - ${SANDBOX_SKILLS_HOST}:${SANDBOX_SKILLS_HOST}:ro
+      - ${SANDBOX_CONTRACTS_HOST}:${SANDBOX_CONTRACTS_HOST}:ro
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    networks:
+      - bioagent
+    deploy:
+      # After launcher bootstrap: docker compose -f docker-compose.yaml --env-file .env.production -p aio_dna up -d --scale agent-worker=3
+      replicas: ${AGENT_WORKER_REPLICAS:-1}
+
+  # ============ Frontend ============
+  frontend:
+    image: nginx:alpine
+    restart: unless-stopped
+    volumes:
+      - ./webui/dist:/usr/share/nginx/html:ro
+      # Keep the release attestation independent from the host build output.
+      # `pnpm build` may replace webui/dist; the canonical fingerprint must
+      # remain available so Nginx cannot serve a partially rebuilt release.
+      # This is a generated release input.  Do not let Compose silently create
+      # a directory when a fresh checkout has not generated it yet; fail before
+      # nginx starts instead.
+      - type: bind
+        source: ./.release/release-fingerprint.json
+        target: /usr/share/nginx/html/release-fingerprint.json
+        read_only: true
+        bind:
+          create_host_path: false
+      - ./webui/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    depends_on:
+      - api-service
+    networks:
+      - bioagent
+
+  # ============ MinIO (S3-compatible local object storage) ============
+  minio:
+    image: minio/minio:latest
+    container_name: minio
+    restart: unless-stopped
+    command: server /data --console-address ":9001"
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    environment:
+      MINIO_ROOT_USER: ${R2_ACCESS_KEY_ID:-minioadmin}
+      MINIO_ROOT_PASSWORD: ${R2_SECRET_ACCESS_KEY:-minioadmin}
+    volumes:
+      - minio_data:/data
+    networks:
+      - bioagent
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:9000/minio/health/live"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # ============ PostgreSQL ============
+  postgres:
+    image: postgres:15
+    restart: unless-stopped
+    ports:
+      - "${DB_PORT:-5432}:5432"
+    env_file:
+      - .env.production
+    environment:
+      POSTGRES_DB: ${DB_NAME:-db_bioagent}
+      POSTGRES_USER: ${DB_USER:-bioagent}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-bioagent}
+      PGDATA: /var/lib/postgresql/data/pgdata
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - bioagent
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          "pg_isready -U ${DB_USER:-bioagent} -d ${DB_NAME:-db_bioagent}",
+        ]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # ============ Redis ============
+  redis:
+    image: redis/redis-stack:latest
+    restart: unless-stopped
+    ports:
+      - "${REDIS_PORT:-6379}:6379"
+    env_file:
+      - .env.production
+    environment:
+      REDIS_ARGS: "--appendonly yes ${REDIS_PASSWORD:+--requirepass $REDIS_PASSWORD}"
+    volumes:
+      - redis_data:/data
+    networks:
+      - bioagent
+    healthcheck:
+      test: ["CMD", "redis-cli", "-a", "${REDIS_PASSWORD:-bioagent}", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  postgres_data:
+  redis_data:
+  minio_data:
+
+networks:
+  bioagent:
+    driver: bridge

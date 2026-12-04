@@ -1,0 +1,399 @@
+{
+  "registry_id": "cc2bio_protocol_code_v9",
+  "schema_version": "code_design.harness_registry.v1",
+  "generated_at": "2026-09-06T00:10:25.481129Z",
+  "source_root": "skills",
+  "stages": [
+    {
+      "stage": "stage1_protocol_to_manual_sop",
+      "skill_name": "protocol-to-manual-sop",
+      "skill_path": "protocol-to-manual-sop",
+      "entrypoint": "skills/protocol-to-manual-sop/SKILL.md",
+      "resources": [
+        {
+          "resource_id": "stage1_protocol_to_manual_sop.contract.protocol-to-manual-sop.contracts.io_contract.md",
+          "stage": "stage1_protocol_to_manual_sop",
+          "resource_type": "contract",
+          "path": "skills/protocol-to-manual-sop/contracts/io_contract.md",
+          "description": "Stage 1 input/output contract for protocol to manual SOP.",
+          "required": true,
+          "artifact_role": null,
+          "command": [],
+          "tags": [
+            "io_contract"
+          ]
+        },
+        {
+          "resource_id": "stage1_protocol_to_manual_sop.contract.protocol-to-manual-sop.contracts.artifact_contracts.md",
+          "stage": "stage1_protocol_to_manual_sop",
+          "resource_type": "contract",
+          "path": "skills/protocol-to-manual-sop/contracts/artifact_contracts.md",
+          "description": "Stage 1 artifact contract for manual SOP, handoff, review form, and logs.",
+          "required": true,
+          "artifact_role": null,
+          "command": [],
+          "tags": [
+            "artifact_contract"
+          ]
+        },
+        {
+          "resource_id": "stage1_protocol_to_manual_sop.contract.protocol-to-manual-sop.contracts.pca_assembly_v1_parameter_policy.json",
+          "stage": "stage1_protocol_to_manual_sop",
+          "resource_type": "contract",
+          "path": "skills/protocol-to-manual-sop/contracts/pca_assembly_v1_parameter_policy.json",
+          "description": "Hash-bound runtime policy for fixed PCA_ASSEMBLY_V1 parameters.",
+          "required": true,
+          "artifact_role": null,
+          "command": [],
+          "tags": [
+            "parameter_policy",
+            "pca",
+            "runtime_truth"
+          ]
+        },
+        {
+          "resource_id": "stage1_protocol_to_manual_sop.rubric.protocol-to-manual-sop.rubrics.rubric_L2.md",
+          "stage": "stage1_protocol_to_manual_sop",
+          "resource_type": "rubric",
+          "path": "skills/protocol-to-manual-sop/rubrics/rubric_L2.md",
+          "description": "v9 L2 rubric for protocol to manual SOP quality review.",
+          "required": true,
+          "artifact_role": null,
+          "command": [],
+          "tags": [
+            "L2",
+            "review"
+          ]
+        },
+        {
+          "resource_id": "stage1_protocol_to_manual_sop.validator.protocol-to-manual-sop.validators.validate_manual_sop.py",
+          "stage": "stage1_protocol_to_manual_sop",
+          "resource_type": "validator",
+          "path": "skills/protocol-to-manual-sop/validators/validate_manual_sop.py",
+          "description": "Deterministic Stage 1 manual SOP validator.",
+          "required": true,
+          "artifact_role": null,
+          "command": [
+            "python",
+            "skills/protocol-to-manual-sop/validators/validate_manual_sop.py",
+            "output/step1-*.md",
+            "input/protocol.md",
+            "input/protocol_parameter_manifest.json"
+          ],
+          "tags": [
+            "validate_step1"
+          ]
+        },
+        {
+          "resource_id": "stage1_protocol_to_manual_sop.script.protocol-to-manual-sop.scripts.compile_protocol_to_manual_sop.py",
+          "stage": "stage1_protocol_to_manual_sop",
+          "resource_type": "script",
+          "path": "skills/protocol-to-manual-sop/scripts/compile_protocol_to_manual_sop.py",
+          "description": "Fail-closed Stage 1 compiler for PCA manifest, manual SOP, frozen bundle, and review payload.",
+          "required": true,
+          "artifact_role": null,
+          "command": [],
+          "tags": [
+            "builder"
+          ]
+        },
+        {
+          "resource_id": "stage1_protocol_to_manual_sop.guide.protocol-to-manual-sop.guides.workflow.md",
+          "stage": "stage1_protocol_to_manual_sop",
+          "resource_type": "guide",
+          "path": "skills/protocol-to-manual-sop/guides/workflow.md",
+          "description": "Stage 1 v9 workflow and artifact processing order.",
+          "required": true,
+          "artifact_role": null,
+          "command": [],
+          "tags": [
+            "workflow"
+          ]
+        },
+        {
+          "resource_id": "stage1_protocol_to_manual_sop.guide.protocol-to-manual-sop.guides.review_checklists.md",
+          "stage": "stage1_protocol_to_manual_sop",
+          "resource_type": "guide",
+          "path": "skills/protocol-to-manual-sop/guides/review_checklists.md",
+          "description": "Stage 1 reviewer checklist and completion gate.",
+          "required": true,
+          "artifact_role": null,
+          "command": [],
+          "tags": [
+            "review"
+          ]
+        },
+        {
+          "resource_id": "stage1_protocol_to_manual_sop.guide.protocol-to-manual-sop.guides.validation_matrix.md",
+          "stage": "stage1_protocol_to_manual_sop",
+          "resource_type": "guide",
+          "path": "skills/protocol-to-manual-sop/guides/validation_matrix.md",
+          "description": "Stage 1 validator command matrix and pass criteria.",
+          "required": true,
+          "artifact_role": null,
+          "command": [],
+          "tags": [
+            "validation"
+          ]
+        },
+        {
+          "resource_id": "stage1_protocol_to_manual_sop.template.protocol-to-manual-sop.templates.experiment_context.md",
+          "stage": "stage1_protocol_to_manual_sop",
+          "resource_type": "template",
+          "path": "skills/protocol-to-manual-sop/templates/experiment_context.md",
+          "description": "Stage 1 context-sidecar template; upstream experiment context remains immutable.",
+          "required": true,
+          "artifact_role": "stage_context",
+          "command": [],
+          "tags": [
+            "template",
+            "context"
+          ]
+        },
+        {
+          "resource_id": "stage1_protocol_to_manual_sop.template.protocol-to-manual-sop.templates.expert_review_form.md",
+          "stage": "stage1_protocol_to_manual_sop",
+          "resource_type": "template",
+          "path": "skills/protocol-to-manual-sop/templates/expert_review_form.md",
+          "description": "Expert review form template for manual SOP review.",
+          "required": true,
+          "artifact_role": "expert_review_form",
+          "command": [],
+          "tags": [
+            "template",
+            "review"
+          ]
+        }
+      ],
+      "required_resource_types": [
+        "contract",
+        "rubric",
+        "template",
+        "validator"
+      ]
+    },
+    {
+      "stage": "stage2_manual_to_device_sop",
+      "skill_name": "manual-sop-to-device-sop",
+      "skill_path": "manual-sop-to-device-sop",
+      "entrypoint": "skills/manual-sop-to-device-sop/SKILL.md",
+      "resources": [
+        {
+          "resource_id": "stage2_manual_to_device_sop.contract.manual-sop-to-device-sop.contracts.strict_v2.md",
+          "stage": "stage2_manual_to_device_sop",
+          "resource_type": "contract",
+          "path": "skills/manual-sop-to-device-sop/contracts/strict_v2.md",
+          "description": "Only product Stage 2 contract: hash-bound PCA strict-v2 actions.",
+          "required": true,
+          "artifact_role": null,
+          "command": [],
+          "tags": [
+            "strict_v2",
+            "pca",
+            "offline_only"
+          ]
+        },
+        {
+          "resource_id": "stage2_manual_to_device_sop.rubric.manual-sop-to-device-sop.rubrics.strict_v2.md",
+          "stage": "stage2_manual_to_device_sop",
+          "resource_type": "rubric",
+          "path": "skills/manual-sop-to-device-sop/rubrics/strict_v2.md",
+          "description": "Strict-v2 Stage 2 readiness and trace review rubric.",
+          "required": true,
+          "artifact_role": null,
+          "command": [],
+          "tags": [
+            "strict_v2",
+            "review",
+            "fail_closed"
+          ]
+        },
+        {
+          "resource_id": "stage2_manual_to_device_sop.validator.manual-sop-to-device-sop.scripts.compile_strict_pca_action_manifest.py",
+          "stage": "stage2_manual_to_device_sop",
+          "resource_type": "validator",
+          "path": "skills/manual-sop-to-device-sop/scripts/compile_strict_pca_action_manifest.py",
+          "description": "Strict-v2 PCA action, trace, resource, and device-SOP validator/compiler.",
+          "required": true,
+          "artifact_role": null,
+          "command": [
+            "python",
+            "skills/manual-sop-to-device-sop/scripts/compile_strict_pca_action_manifest.py",
+            "--workspace",
+            "<workspace>",
+            "--stage1-bundle",
+            "<workspace-relative-frozen-stage1-bundle>",
+            "--stage1-review-result",
+            "<workspace-relative-approved-stage1-review-result>",
+            "--parameter-manifest",
+            "<workspace-relative-ready-parameter-manifest>",
+            "--manual-sop",
+            "<workspace-relative-reviewed-manual-sop>",
+            "--hardware-binding",
+            "<workspace-relative-confirmed-hardware-binding>",
+            "--action-draft",
+            "<workspace-relative-confirmed-action-draft>"
+          ],
+          "tags": [
+            "strict_v2",
+            "pca",
+            "validate_step2",
+            "no_hardware"
+          ]
+        },
+        {
+          "resource_id": "stage2_manual_to_device_sop.script.manual-sop-to-device-sop.scripts.compile_strict_pca_action_manifest.py",
+          "stage": "stage2_manual_to_device_sop",
+          "resource_type": "script",
+          "path": "skills/manual-sop-to-device-sop/scripts/compile_strict_pca_action_manifest.py",
+          "description": "Only product Stage 2 builder; writes hash-bound PCA action/trace artifacts.",
+          "required": true,
+          "artifact_role": null,
+          "command": [],
+          "tags": [
+            "builder",
+            "strict_v2",
+            "pca",
+            "no_hardware"
+          ]
+        },
+        {
+          "resource_id": "stage2_manual_to_device_sop.template.manual-sop-to-device-sop.templates.strict_v2_review_checklist.md",
+          "stage": "stage2_manual_to_device_sop",
+          "resource_type": "template",
+          "path": "skills/manual-sop-to-device-sop/templates/strict_v2_review_checklist.md",
+          "description": "Human review checklist for the frozen strict Stage 2 bundle.",
+          "required": true,
+          "artifact_role": "expert_review_form",
+          "command": [],
+          "tags": [
+            "strict_v2",
+            "template",
+            "review"
+          ]
+        }
+      ],
+      "required_resource_types": [
+        "contract",
+        "rubric",
+        "template",
+        "validator"
+      ]
+    },
+    {
+      "stage": "stage3_device_sop_to_script",
+      "skill_name": "device-sop-to-alphatool",
+      "skill_path": "device-sop-to-alphatool",
+      "entrypoint": "skills/device-sop-to-alphatool/SKILL.md",
+      "resources": [
+        {
+          "resource_id": "stage3_device_sop_to_script.contract.device-sop-to-alphatool.contracts.strict_v2.md",
+          "stage": "stage3_device_sop_to_script",
+          "resource_type": "contract",
+          "path": "skills/device-sop-to-alphatool/contracts/strict_v2.md",
+          "description": "Only product Stage 3 contract: validated PCA offline bundle export.",
+          "required": true,
+          "artifact_role": null,
+          "command": [],
+          "tags": [
+            "strict_v2",
+            "pca",
+            "offline_only"
+          ]
+        },
+        {
+          "resource_id": "stage3_device_sop_to_script.rubric.device-sop-to-alphatool.rubrics.strict_v2.md",
+          "stage": "stage3_device_sop_to_script",
+          "resource_type": "rubric",
+          "path": "skills/device-sop-to-alphatool/rubrics/strict_v2.md",
+          "description": "Strict-v2 Stage 3 static, dry-run, network, and trace rubric.",
+          "required": true,
+          "artifact_role": null,
+          "command": [],
+          "tags": [
+            "strict_v2",
+            "review",
+            "fail_closed"
+          ]
+        },
+        {
+          "resource_id": "stage3_device_sop_to_script.validator.device-sop-to-alphatool.scripts.build_strict_pca_offline_bundle.py",
+          "stage": "stage3_device_sop_to_script",
+          "resource_type": "validator",
+          "path": "skills/device-sop-to-alphatool/scripts/build_strict_pca_offline_bundle.py",
+          "description": "Strict-v2 static and network-blocked vendored-SDK validator/exporter.",
+          "required": true,
+          "artifact_role": null,
+          "command": [
+            "python",
+            "skills/device-sop-to-alphatool/scripts/build_strict_pca_offline_bundle.py",
+            "--workspace",
+            "<workspace>",
+            "--stage2-bundle",
+            "<workspace-relative-frozen-stage2-bundle>",
+            "--stage2-review-result",
+            "<workspace-relative-approved-stage2-review-result>"
+          ],
+          "tags": [
+            "strict_v2",
+            "pca",
+            "automation_build",
+            "offline_only"
+          ]
+        },
+        {
+          "resource_id": "stage3_device_sop_to_script.script.device-sop-to-alphatool.scripts.build_strict_pca_offline_bundle.py",
+          "stage": "stage3_device_sop_to_script",
+          "resource_type": "script",
+          "path": "skills/device-sop-to-alphatool/scripts/build_strict_pca_offline_bundle.py",
+          "description": "Only product Stage 3 builder; emits a validated offline AlphaTool bundle.",
+          "required": true,
+          "artifact_role": null,
+          "command": [],
+          "tags": [
+            "builder",
+            "strict_v2",
+            "pca",
+            "offline_only"
+          ]
+        },
+        {
+          "resource_id": "stage3_device_sop_to_script.template.device-sop-to-alphatool.templates.strict_v2_review_checklist.md",
+          "stage": "stage3_device_sop_to_script",
+          "resource_type": "template",
+          "path": "skills/device-sop-to-alphatool/templates/strict_v2_review_checklist.md",
+          "description": "Human review checklist for the frozen strict offline bundle.",
+          "required": true,
+          "artifact_role": "expert_review_form",
+          "command": [],
+          "tags": [
+            "strict_v2",
+            "template",
+            "review"
+          ]
+        },
+        {
+          "resource_id": "stage3_device_sop_to_script.sdk_resource.device-sop-to-alphatool.scripts.vendor.mgi_alphatool-1.4.11-py3-none-any.whl",
+          "stage": "stage3_device_sop_to_script",
+          "resource_type": "sdk_resource",
+          "path": "skills/device-sop-to-alphatool/scripts/vendor/mgi_alphatool-1.4.11-py3-none-any.whl",
+          "description": "Pinned AlphaTool SDK wheel used for code-design validation.",
+          "required": true,
+          "artifact_role": null,
+          "command": [],
+          "tags": [
+            "sdk",
+            "alphatool",
+            "pinned"
+          ]
+        }
+      ],
+      "required_resource_types": [
+        "contract",
+        "rubric",
+        "template",
+        "validator"
+      ]
+    }
+  ]
+}

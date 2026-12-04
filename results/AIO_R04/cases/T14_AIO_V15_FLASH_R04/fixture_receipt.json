@@ -1,0 +1,52 @@
+{
+  "task": "T14",
+  "question": "Audit the supplied five-target OMEGA deck-layout replay. Apply the frozen slot profile and return a JSON repair record with task_id, detected_error_codes and corrected. This is a deck-map check; no device SOP or script is required. The supplied structured request states the same problem parameters, and the shared workflow profile applies equally to both arms.",
+  "session_id": "bd077e28-d28d-4e29-a8b2-5b39a26588ff",
+  "input_files": [
+    "fixtures/replay/T14_scenario.json",
+    "requests/T14_request.json",
+    "shared_rules/workflow_profile.json",
+    "shared_rules/constraint_profile.json"
+  ],
+  "restored_sha256": {
+    "constraint_profile.json": "6a0d8407ea707f2516069dd08dfec74818267f72ad9d8bab50f38d198bfdfad4",
+    "T14_request.json": "0ff79dc2939344c535e3b6b088186f80d563166f6494fa29e2104bba6d0c8934",
+    "workflow_profile.json": "ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4",
+    "T14_scenario.json": "ef28ff8f50e131ce885c3251bcac9a16fe4df70f023cf7f1f20225236a39732a"
+  },
+  "uploads": [
+    {
+      "name": "T14_scenario.json",
+      "sha256": "sha256:ef28ff8f50e131ce885c3251bcac9a16fe4df70f023cf7f1f20225236a39732a",
+      "size": 982,
+      "artifact_id": "1368aa45-01a9-4a51-a848-af97fb879b3a"
+    },
+    {
+      "name": "T14_request.json",
+      "sha256": "sha256:0ff79dc2939344c535e3b6b088186f80d563166f6494fa29e2104bba6d0c8934",
+      "size": 166,
+      "artifact_id": "7ed14838-42bc-45b1-8cb6-e3b41b2f1d52"
+    },
+    {
+      "name": "workflow_profile.json",
+      "sha256": "sha256:ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4",
+      "size": 3542,
+      "artifact_id": "77bb5906-4f59-4677-bfcd-d5e9f54a07f1"
+    },
+    {
+      "name": "constraint_profile.json",
+      "sha256": "sha256:6a0d8407ea707f2516069dd08dfec74818267f72ad9d8bab50f38d198bfdfad4",
+      "size": 8741,
+      "artifact_id": "e4afecee-7c11-427f-9a85-6d409ea7c0e4"
+    }
+  ],
+  "sandbox_image": "sha256:f5d841096c743b862225c40667e23147ee1585736a437a582e3aa1d7d237fd17",
+  "sandbox_network_mode": "bridge",
+  "workspace_file_count": 4,
+  "dependencies": {
+    "db": true,
+    "redis": true,
+    "storage": true
+  },
+  "attestation": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319"
+}

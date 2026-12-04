@@ -1,0 +1,12 @@
+{"at_utc": "2026-12-03T13:01:06.560497+00:00", "stage": "test storage prepared, no application process or Run", "published_tcp_ports": 0}
+{"at_utc": "2026-12-03T13:01:14.680529+00:00", "stage": "isolated services started", "published_tcp_ports": 0}
+{"at_utc": "2026-12-03T13:01:20.950100+00:00", "stage": "allowlisted inputs uploaded and restored with matching digests", "run_submissions": 0, "session_id": "bd077e28-d28d-4e29-a8b2-5b39a26588ff"}
+{"at_utc": "2026-12-03T13:01:26.453808+00:00", "stage": "worker claiming original Run", "run_id": "c1672cee-e6ff-49ca-99d0-543430a85cc5"}
+{"at_utc": "2026-12-03T13:01:56.484918+00:00", "stage": "observing real Run", "run_id": "c1672cee-e6ff-49ca-99d0-543430a85cc5", "status": "running", "latest_db_event": {"seq": 22, "event_type": "step_updated", "tool_name": null}, "pending_checks": []}
+{"at_utc": "2026-12-03T13:02:10.053867+00:00", "stage": "awaiting metadata-only native plan check", "run_id": "c1672cee-e6ff-49ca-99d0-543430a85cc5", "plan_sha256": "1e8d938a6f1aae4f8e73c4bfceeb1ed5e76b64e1add54410ddc83d3805755b61"}
+{"at_utc": "2026-12-03T13:02:41.078952+00:00", "stage": "observing real Run", "run_id": "c1672cee-e6ff-49ca-99d0-543430a85cc5", "status": "running", "latest_db_event": {"seq": 97, "event_type": "tool_call_end", "tool_name": "read_uploaded_input_facts"}, "pending_checks": []}
+{"at_utc": "2026-12-03T13:03:11.086317+00:00", "stage": "observing real Run", "run_id": "c1672cee-e6ff-49ca-99d0-543430a85cc5", "status": "running", "latest_db_event": {"seq": 191, "event_type": "step_updated", "tool_name": null}, "pending_checks": []}
+{"at_utc": "2026-12-03T13:03:41.094003+00:00", "stage": "observing real Run", "run_id": "c1672cee-e6ff-49ca-99d0-543430a85cc5", "status": "running", "latest_db_event": {"seq": 266, "event_type": "step_updated", "tool_name": null}, "pending_checks": []}
+{"at_utc": "2026-12-03T13:04:11.102494+00:00", "stage": "observing real Run", "run_id": "c1672cee-e6ff-49ca-99d0-543430a85cc5", "status": "running", "latest_db_event": {"seq": 345, "event_type": "step_updated", "tool_name": null}, "pending_checks": []}
+{"at_utc": "2026-12-03T13:04:41.109533+00:00", "stage": "observing real Run", "run_id": "c1672cee-e6ff-49ca-99d0-543430a85cc5", "status": "running", "latest_db_event": {"seq": 384, "event_type": "step_updated", "tool_name": null}, "pending_checks": []}
+{"at_utc": "2026-12-03T13:04:57.079301+00:00", "stage": "observation closed", "run_id": "c1672cee-e6ff-49ca-99d0-543430a85cc5", "status": "completed"}

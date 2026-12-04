@@ -1,0 +1,47 @@
+{
+  "schema_version": "skill_interaction_contract.v1",
+  "contract_id": "design-to-protocol.review-interactions.v1",
+  "owner_skill": "design-to-protocol",
+  "interactions": {
+    "protocol_complete": {
+      "kind": "review",
+      "review_type": "protocol_review",
+      "summary": "The compiled experiment protocol is ready for review",
+      "reasoning": "Review the exact design handoff, resolved parameter manifest, protocol steps, error-correction branch, and deterministic validation result. Approval applies only to this hash-bound protocol revision.",
+      "required_field_policy": "none",
+      "required_fields": [],
+      "actions": [
+        {
+          "id": "approved",
+          "label": "Approve this protocol and continue",
+          "variant": "primary",
+          "resume_kind": "decision",
+          "effect": "approve"
+        },
+        {
+          "id": "adjust",
+          "label": "Request a revised protocol",
+          "variant": "secondary",
+          "resume_kind": "typed_params",
+          "input_kind": "protocol_revision",
+          "effect": "revise",
+          "params": [
+            {
+              "name": "revision_request",
+              "label": "Required protocol change",
+              "type": "textarea",
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "cancel",
+          "label": "Cancel this protocol",
+          "variant": "danger",
+          "resume_kind": "decision",
+          "effect": "cancel"
+        }
+      ]
+    }
+  }
+}

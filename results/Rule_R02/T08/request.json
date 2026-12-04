@@ -1,0 +1,11 @@
+{
+  "task_id": "T08",
+  "request_schema": "dmap-rule-request-1",
+  "goal": "reaction_contract",
+  "method": "Golden Gate",
+  "inputs": {
+    "sequence": "fixtures/S7_OMEGA_redesigned_5targets.fasta",
+    "recipe": "fixtures/S2_GoldenGate_reaction_reference.json"
+  },
+  "replicates": 1
+}

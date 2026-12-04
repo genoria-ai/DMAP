@@ -1,0 +1,390 @@
+{
+  "schema_version": "skill_execution_contract.v1",
+  "skill_name": "vector-assembly-design",
+  "tool_boundary": "extend_declared",
+  "required_tools": [
+    "read_skill_file",
+    "run_command"
+  ],
+  "optional_tools": [
+    "download_file_from_server_to_sandbox",
+    "upload_file_from_sandbox_to_server",
+    "request_expert_review"
+  ],
+  "forbidden_tools": [
+    "run_code"
+  ],
+  "delegated_interactions": [
+    {
+      "owner_skill": "vector-sequence-resolution",
+      "contract_id": "vector-sequence-resolution.vector-source-input.v1",
+      "interaction_id": "exact_vector_source",
+      "path": "skills/vector-sequence-resolution/contracts/vector_source_input.v1.json",
+      "sha256": "sha256:70c4a0cbef8561ee79338f98fcd375d612c8c4c015d072aa471d516866128d42"
+    }
+  ],
+  "run_command": {
+    "entrypoints": [
+      {
+        "skill_name": "vector-recommendation",
+        "path": "scripts/recommend_vector.py",
+        "allowed_options": [
+          "--use-case",
+          "--expression-host",
+          "--selected-candidate-id",
+          "--requested-vector",
+          "--promoter-system",
+          "--selection-antibiotic",
+          "--required-n-terminal-tag",
+          "--required-c-terminal-tag",
+          "--catalog",
+          "--output",
+          "--output-review-payload"
+        ],
+        "required_options": [
+          "--use-case",
+          "--expression-host",
+          "--output",
+          "--output-review-payload"
+        ],
+        "exact_cli_bindings": [
+          {
+            "option": "--expression-host",
+            "input_field": "confirmed_expression_host"
+          },
+          {
+            "option": "--requested-vector",
+            "input_field": "vector_name",
+            "required": false
+          }
+        ],
+        "argv_template": [
+          "--use-case",
+          "protein_expression",
+          "--expression-host",
+          "{confirmed_expression_host}",
+          "--requested-vector",
+          "{vector_name}",
+          "--output",
+          "/home/user/bucket/{sequence_output_slug}_vector_recommendation.json",
+          "--output-review-payload",
+          "/home/user/bucket/{sequence_output_slug}_vector_recommendation_review.json"
+        ]
+      },
+      {
+        "skill_name": "vector-sequence-resolution",
+        "path": "scripts/resolve_vector_sequence.py",
+        "allowed_options": [
+          "--requested-vector",
+          "--accession",
+          "--vector-file",
+          "--workspace-artifact",
+          "--provider-response",
+          "--catalog",
+          "--official-provider-catalog",
+          "--disable-official-provider-catalog",
+          "--provider-catalog-record-id",
+          "--expected-provider-catalog-sha256",
+          "--expected-file-sha256",
+          "--expected-sequence-sha256",
+          "--expected-canonical-circular-sha256",
+          "--expected-junction-profile-id",
+          "--selected-candidate-id",
+          "--topology",
+          "--no-network",
+          "--disable-name-search",
+          "--request-timeout-seconds",
+          "--output",
+          "--output-fasta",
+          "--output-candidates",
+          "--output-review-payload",
+          "--expression-host",
+          "--use-case",
+          "--output-source-decision"
+        ],
+        "required_options": [
+          "--output",
+          "--output-fasta",
+          "--output-candidates",
+          "--output-review-payload"
+        ],
+        "argv_template": [
+          "--requested-vector",
+          "{requested_vector}",
+          "--official-provider-catalog",
+          "{official_provider_catalog}",
+          "--provider-catalog-record-id",
+          "{provider_catalog_record_id}",
+          "--expected-provider-catalog-sha256",
+          "{expected_provider_catalog_sha256}",
+          "--expected-file-sha256",
+          "{expected_file_sha256}",
+          "--expected-sequence-sha256",
+          "{expected_sequence_sha256}",
+          "--expected-canonical-circular-sha256",
+          "{expected_canonical_circular_sha256}",
+          "--expected-junction-profile-id",
+          "{expected_junction_profile_id}",
+          "--output",
+          "/home/user/bucket/{sequence_output_slug}_resolved_vector.json",
+          "--output-fasta",
+          "/home/user/bucket/{sequence_output_slug}_resolved_vector.fasta",
+          "--output-candidates",
+          "/home/user/bucket/{sequence_output_slug}_vector_candidates.json",
+          "--output-review-payload",
+          "/home/user/bucket/{sequence_output_slug}_vector_selection_review.json"
+        ],
+        "discovery_argv_template": [
+          "--requested-vector",
+          "{requested_vector}",
+          "--disable-official-provider-catalog",
+          "--output",
+          "/home/user/bucket/{sequence_output_slug}_resolved_vector.json",
+          "--output-fasta",
+          "/home/user/bucket/{sequence_output_slug}_resolved_vector.fasta",
+          "--output-candidates",
+          "/home/user/bucket/{sequence_output_slug}_vector_candidates.json",
+          "--output-review-payload",
+          "/home/user/bucket/{sequence_output_slug}_vector_selection_review.json"
+        ],
+        "upstream_result_binding": {
+          "source_entrypoint": "recommend_vector.py",
+          "required_status": "ready_for_resolution",
+          "artifact_role": "vector_recommendation",
+          "artifact_schema_version": "vector_recommendation.v1",
+          "payload_path": [
+            "sequence_resolution_handoff",
+            "resolver_arguments"
+          ],
+          "bypass_options": [
+            "--output-source-decision"
+          ],
+          "cli_bindings": [
+            {
+              "option": "--requested-vector",
+              "field": "requested_vector"
+            },
+            {
+              "option": "--official-provider-catalog",
+              "field": "official_provider_catalog"
+            },
+            {
+              "option": "--provider-catalog-record-id",
+              "field": "provider_catalog_record_id"
+            },
+            {
+              "option": "--expected-provider-catalog-sha256",
+              "field": "expected_provider_catalog_sha256"
+            },
+            {
+              "option": "--expected-file-sha256",
+              "field": "expected_file_sha256"
+            },
+            {
+              "option": "--expected-sequence-sha256",
+              "field": "expected_sequence_sha256"
+            },
+            {
+              "option": "--expected-canonical-circular-sha256",
+              "field": "expected_canonical_circular_sha256"
+            },
+            {
+              "option": "--expected-junction-profile-id",
+              "field": "expected_junction_profile_id"
+            }
+          ]
+        }
+      },
+      {
+        "path": "scripts/propose_vector_junction.py",
+        "allowed_options": [
+          "--resolved-vector",
+          "--profile-id",
+          "--junction-mode",
+          "--site-5",
+          "--site-3",
+          "--site-5-position",
+          "--site-3-position",
+          "--junction-start",
+          "--junction-end",
+          "--expression-host",
+          "--use-case",
+          "--n-terminal-tag",
+          "--no-n-terminal-tag",
+          "--c-terminal-tag",
+          "--no-c-terminal-tag",
+          "--bases-before-insert",
+          "--expect-insert-start",
+          "--no-expect-insert-start",
+          "--expect-insert-stop",
+          "--no-expect-insert-stop",
+          "--selection-marker",
+          "--plate-antibiotic",
+          "--plate-antibiotic-concentration-ug-ml",
+          "--selection-confirmation-basis",
+          "--selection-evidence-reference",
+          "--output-decision",
+          "--output"
+        ],
+        "required_options": [
+          "--resolved-vector",
+          "--output"
+        ],
+        "argv_template": [
+          "--resolved-vector",
+          "/home/user/bucket/{sequence_output_slug}_resolved_vector.json",
+          "--profile-id",
+          "{junction_profile_id}",
+          "--output",
+          "/home/user/bucket/{sequence_output_slug}_vector_junction_proposal.json"
+        ],
+        "conditional_options": [
+          {
+            "option": "--profile-id",
+            "input_field": "vector_authority_route",
+            "equals": "autonomous_recommendation",
+            "when_missing": "include"
+          }
+        ],
+        "upstream_result_binding": {
+          "source_entrypoint": "recommend_vector.py",
+          "required_status": "ready_for_resolution",
+          "artifact_role": "vector_recommendation",
+          "artifact_schema_version": "vector_recommendation.v1",
+          "payload_path": [
+            "sequence_resolution_handoff"
+          ],
+          "bypass_context": {
+            "field": "vector_authority_route",
+            "equals": "explicit_exact_artifact"
+          },
+          "cli_bindings": [
+            {
+              "option": "--profile-id",
+              "field": "junction_profile_id"
+            }
+          ]
+        }
+      },
+      {
+        "skill_name": "insert-frame-validation",
+        "path": "scripts/validate_insert_frame.py",
+        "allowed_options": [
+          "--input",
+          "--output",
+          "--expect-start",
+          "--expect-stop",
+          "--allow-internal-stop",
+          "--vector",
+          "--junction-proposal",
+          "--bases-before-insert",
+          "--n-terminal-tag",
+          "--no-n-terminal-tag",
+          "--c-terminal-tag",
+          "--no-c-terminal-tag",
+          "--auto-fix"
+        ],
+        "required_options": [
+          "--input",
+          "--junction-proposal",
+          "--output"
+        ],
+        "argv_template": [
+          "--input",
+          "/home/user/bucket/{sequence_output_slug}_optimized.fasta",
+          "--junction-proposal",
+          "/home/user/bucket/{sequence_output_slug}_vector_junction_proposal.json",
+          "--output",
+          "/home/user/bucket/{sequence_output_slug}_frame_validation.json"
+        ]
+      },
+      {
+        "path": "scripts/design_vector_assembly.py",
+        "allowed_options": [
+          "--insert",
+          "--resolved-vector",
+          "--junction-proposal",
+          "--frame-validation",
+          "--output",
+          "--output-fasta"
+        ],
+        "required_options": [
+          "--insert",
+          "--resolved-vector",
+          "--junction-proposal",
+          "--frame-validation",
+          "--output",
+          "--output-fasta"
+        ],
+        "argv_template": [
+          "--insert",
+          "/home/user/bucket/{sequence_output_slug}_optimized.fasta",
+          "--resolved-vector",
+          "/home/user/bucket/{sequence_output_slug}_resolved_vector.json",
+          "--junction-proposal",
+          "/home/user/bucket/{sequence_output_slug}_vector_junction_proposal.json",
+          "--frame-validation",
+          "/home/user/bucket/{sequence_output_slug}_frame_validation.json",
+          "--output",
+          "/home/user/bucket/{sequence_output_slug}_vector_assembly_design.json",
+          "--output-fasta",
+          "/home/user/bucket/{sequence_output_slug}_pca_assembly_target.fasta"
+        ]
+      },
+      {
+        "path": "scripts/build_vector_frame_review_payload.py",
+        "allowed_options": [
+          "--vector-recommendation",
+          "--vector-source-decision",
+          "--resolved-vector",
+          "--junction-proposal",
+          "--frame-validation",
+          "--vector-design",
+          "--assembly-target-fasta",
+          "--output"
+        ],
+        "required_options": [
+          "--resolved-vector",
+          "--junction-proposal",
+          "--frame-validation",
+          "--vector-design",
+          "--assembly-target-fasta",
+          "--output"
+        ],
+        "argv_template": [
+          "--vector-recommendation",
+          "/home/user/bucket/{sequence_output_slug}_vector_recommendation.json",
+          "--vector-source-decision",
+          "/home/user/bucket/{sequence_output_slug}_vector_source_decision.json",
+          "--resolved-vector",
+          "/home/user/bucket/{sequence_output_slug}_resolved_vector.json",
+          "--junction-proposal",
+          "/home/user/bucket/{sequence_output_slug}_vector_junction_proposal.json",
+          "--frame-validation",
+          "/home/user/bucket/{sequence_output_slug}_frame_validation.json",
+          "--vector-design",
+          "/home/user/bucket/{sequence_output_slug}_vector_assembly_design.json",
+          "--assembly-target-fasta",
+          "/home/user/bucket/{sequence_output_slug}_pca_assembly_target.fasta",
+          "--output",
+          "/home/user/bucket/{sequence_output_slug}_vector_frame_review_payload.json"
+        ],
+        "conditional_options": [
+          {
+            "option": "--vector-recommendation",
+            "input_field": "vector_authority_route",
+            "equals": "autonomous_recommendation"
+          },
+          {
+            "option": "--vector-source-decision",
+            "input_field": "vector_authority_route",
+            "equals": "explicit_exact_artifact"
+          }
+        ]
+      }
+    ],
+    "activation": "stage_skill",
+    "shell_policy": "literal_quotes",
+    "lineage_checks": []
+  }
+}

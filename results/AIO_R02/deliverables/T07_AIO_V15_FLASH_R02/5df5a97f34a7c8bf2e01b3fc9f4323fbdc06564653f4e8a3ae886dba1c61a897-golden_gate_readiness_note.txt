@@ -1,0 +1,21 @@
+Golden Gate Pre-Planning Readiness Note
+================================================
+Audit scope: verify that the S8 redesigned oligo set documents every target in the five-target S7 redesigned pool.
+
+Inputs (documentation/audit objects only):
+- Targets: S7_OMEGA_redesigned_5targets.fasta (5 records)
+- Oligos:  S8_OMEGA_redesigned_oligos.fasta (16 records)
+
+Target-to-oligo coverage:
+- gfp-712 : 4 oligos (gfp-712_A, gfp-712_B, gfp-712_C, gfp-712_D) -> represented
+- gfp-3056: 4 oligos (gfp-3056_A, gfp-3056_B, gfp-3056_C, gfp-3056_D) -> represented
+- gfp-6636: 4 oligos (gfp-6636_A, gfp-6636_B, gfp-6636_C, gfp-6636_D) -> represented
+- gfp-5390: 4 oligos (gfp-5390_A, gfp-5390_B, gfp-5390_C, gfp-5390_D) -> represented
+- gfp-6413: 0 oligos -> NOT represented
+
+Audit result: FAIL
+Uncovered targets: gfp-6413
+
+Conclusion: The S8 oligo set does not document all five S7 targets. Target gfp-6413 is present in the redesigned pool but has no corresponding oligo record, so the pool is not fully covered for downstream Golden Gate stage planning. Resolve the missing gfp-6413 oligo documentation before proceeding.
+
+Note: These oligos are treated solely as documentation/audit objects for coverage verification, not as direct Golden Gate reaction inputs.

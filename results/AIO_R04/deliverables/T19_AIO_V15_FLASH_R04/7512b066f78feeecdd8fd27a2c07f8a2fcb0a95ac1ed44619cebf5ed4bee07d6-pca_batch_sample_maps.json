@@ -1,0 +1,108 @@
+{
+  "schema_version": "multi_plate_batch_map.v1",
+  "per_run_capacity": 16,
+  "total_samples": 17,
+  "requires_serialization": true,
+  "n_runs": 2,
+  "batches": [
+    {
+      "batch_id": "RUN_01",
+      "plate_index": 1,
+      "sample_count": 16,
+      "well_assignments": [
+        {
+          "well": "A1",
+          "sample_id": "EGFP_01",
+          "target_sequence": "EGFP"
+        },
+        {
+          "well": "B1",
+          "sample_id": "EGFP_02",
+          "target_sequence": "EGFP"
+        },
+        {
+          "well": "C1",
+          "sample_id": "EGFP_03",
+          "target_sequence": "EGFP"
+        },
+        {
+          "well": "D1",
+          "sample_id": "EGFP_04",
+          "target_sequence": "EGFP"
+        },
+        {
+          "well": "E1",
+          "sample_id": "EGFP_05",
+          "target_sequence": "EGFP"
+        },
+        {
+          "well": "F1",
+          "sample_id": "EGFP_06",
+          "target_sequence": "EGFP"
+        },
+        {
+          "well": "G1",
+          "sample_id": "EGFP_07",
+          "target_sequence": "EGFP"
+        },
+        {
+          "well": "H1",
+          "sample_id": "EGFP_08",
+          "target_sequence": "EGFP"
+        },
+        {
+          "well": "A2",
+          "sample_id": "EGFP_09",
+          "target_sequence": "EGFP"
+        },
+        {
+          "well": "B2",
+          "sample_id": "YFP_01",
+          "target_sequence": "YFP"
+        },
+        {
+          "well": "C2",
+          "sample_id": "YFP_02",
+          "target_sequence": "YFP"
+        },
+        {
+          "well": "D2",
+          "sample_id": "YFP_03",
+          "target_sequence": "YFP"
+        },
+        {
+          "well": "E2",
+          "sample_id": "YFP_04",
+          "target_sequence": "YFP"
+        },
+        {
+          "well": "F2",
+          "sample_id": "YFP_05",
+          "target_sequence": "YFP"
+        },
+        {
+          "well": "G2",
+          "sample_id": "YFP_06",
+          "target_sequence": "YFP"
+        },
+        {
+          "well": "H2",
+          "sample_id": "YFP_07",
+          "target_sequence": "YFP"
+        }
+      ]
+    },
+    {
+      "batch_id": "RUN_02",
+      "plate_index": 2,
+      "sample_count": 1,
+      "well_assignments": [
+        {
+          "well": "A1",
+          "sample_id": "YFP_08",
+          "target_sequence": "YFP"
+        }
+      ]
+    }
+  ]
+}

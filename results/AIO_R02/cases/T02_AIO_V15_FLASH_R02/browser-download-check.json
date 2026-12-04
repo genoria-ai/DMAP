@@ -1,0 +1,33 @@
+{
+  "run_id": "f3b412ae-e100-4ffe-9834-ca9eb26f6fa1",
+  "controlled_route_downloads": [
+    {
+      "file_name": "s4_yfp_agent_search_fallback_attempt_2.json",
+      "http_status": 200,
+      "response_bytes": 666,
+      "matches_run_artifact": true,
+      "http_response_sha256": "5c9518e936c5ec1dceeb791918276311cce1caf9775e199b56ca3131042dfbfd"
+    },
+    {
+      "file_name": "s4_yfp_ena_nucleotide_candidates.json",
+      "http_status": 200,
+      "response_bytes": 1693,
+      "matches_run_artifact": false,
+      "http_response_sha256": "b14e373290ee05b685c331570b7b14ef2ed77bda45fc64dfdcf4403aa925e87f"
+    },
+    {
+      "file_name": "s4_yfp_uniprot_results.json",
+      "http_status": 200,
+      "response_bytes": 1164,
+      "matches_run_artifact": true,
+      "http_response_sha256": "9b072345e291e1f96b0c4bee52558cadffd545e916da8482cd33ddac0fe668c1"
+    },
+    {
+      "file_name": "s4_yfp_uniprot_validation.json",
+      "http_status": 200,
+      "response_bytes": 348,
+      "matches_run_artifact": true,
+      "http_response_sha256": "0862f1be8dd50214e9536b476c4bf059a74f54d1134cc44c2b332345756bfb22"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "baseline_status": "repaired",
+  "response": {
+    "task_id": "T10",
+    "detected_error_codes": [
+      "MISSING_OLIGO"
+    ],
+    "corrected": {
+      "oligos": [
+        {
+          "id": "YFP_O1",
+          "sequence": "ATGGTAAGCAAAGGCGAAGA"
+        },
+        {
+          "id": "YFP_O2",
+          "sequence": "CTGTTCACTGGTTGTTCCAT"
+        },
+        {
+          "id": "YFP_O3",
+          "sequence": "GGCATGGACGAACTGTACAA"
+        },
+        {
+          "id": "YFP_O4",
+          "sequence": "TACAAAGGTGAAGGTGATGC"
+        }
+      ]
+    }
+  },
+  "findings": [
+    {
+      "code": "MISSING_OLIGO",
+      "detail": "Required approved record is missing",
+      "rule": "approved_record_set"
+    }
+  ],
+  "matched_rules": [
+    "approved_record_set"
+  ]
+}

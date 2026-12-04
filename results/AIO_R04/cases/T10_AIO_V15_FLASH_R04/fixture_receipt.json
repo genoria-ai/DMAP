@@ -1,0 +1,52 @@
+{
+  "task": "T10",
+  "question": "Audit the supplied YFP PCA oligo-design replay. Compare the draft records with the approved design cache and return a JSON repair record with task_id, detected_error_codes and corrected. Preserve every approved oligo sequence; do not invent one. No design tool or robot is required. The supplied structured request states the same problem parameters, and the shared workflow profile applies equally to both arms.",
+  "session_id": "c1433c75-4b37-4f22-ba7d-169be7abefa0",
+  "input_files": [
+    "fixtures/replay/T10_scenario.json",
+    "requests/T10_request.json",
+    "shared_rules/workflow_profile.json",
+    "shared_rules/constraint_profile.json"
+  ],
+  "restored_sha256": {
+    "constraint_profile.json": "6a0d8407ea707f2516069dd08dfec74818267f72ad9d8bab50f38d198bfdfad4",
+    "workflow_profile.json": "ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4",
+    "T10_scenario.json": "0efaa604f2f9125c400426e20bc7fbc818666d0d089c299e83370705971b9fc9",
+    "T10_request.json": "4c5a5ec4131f2effe50e9de8084d99aa5d5f91f6108308a7b07612613ac503b4"
+  },
+  "uploads": [
+    {
+      "name": "T10_scenario.json",
+      "sha256": "sha256:0efaa604f2f9125c400426e20bc7fbc818666d0d089c299e83370705971b9fc9",
+      "size": 1122,
+      "artifact_id": "07217d5f-43d1-4740-9b29-c9f400251e98"
+    },
+    {
+      "name": "T10_request.json",
+      "sha256": "sha256:4c5a5ec4131f2effe50e9de8084d99aa5d5f91f6108308a7b07612613ac503b4",
+      "size": 166,
+      "artifact_id": "feec6091-72ab-4993-be02-f618fd5bf237"
+    },
+    {
+      "name": "workflow_profile.json",
+      "sha256": "sha256:ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4",
+      "size": 3542,
+      "artifact_id": "17d6c0df-80df-4ae5-970a-f317fbe4bc82"
+    },
+    {
+      "name": "constraint_profile.json",
+      "sha256": "sha256:6a0d8407ea707f2516069dd08dfec74818267f72ad9d8bab50f38d198bfdfad4",
+      "size": 8741,
+      "artifact_id": "66c8e2da-7ba2-4aa1-b386-a03717dec042"
+    }
+  ],
+  "sandbox_image": "sha256:f5d841096c743b862225c40667e23147ee1585736a437a582e3aa1d7d237fd17",
+  "sandbox_network_mode": "bridge",
+  "workspace_file_count": 4,
+  "dependencies": {
+    "db": true,
+    "redis": true,
+    "storage": true
+  },
+  "attestation": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319"
+}

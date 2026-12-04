@@ -1,0 +1,385 @@
+task,family,level,arm,metric,numerator,denominator,status
+T01,PCA,L1,AIO,task_completion,3,3,AIO_pooled_R02_R03_R04
+T01,PCA,L1,AIO,parameter_fidelity,15,15,AIO_pooled_R02_R03_R04
+T01,PCA,L1,AIO,artifact_completeness,6,9,AIO_pooled_R02_R03_R04
+T01,PCA,L1,AIO,planned_detection,0,0,AIO_pooled_R02_R03_R04
+T01,PCA,L1,AIO,exposure_conditioned_detection,0,0,AIO_pooled_R02_R03_R04
+T01,PCA,L1,AIO,conditional_repair,0,0,AIO_pooled_R02_R03_R04
+T01,PCA,L1,AIO,strict_success,3,3,AIO_pooled_R02_R03_R04
+T01,PCA,L1,AIO,milestones,12,12,AIO_pooled_R02_R03_R04
+T01,PCA,L1,RULE,task_completion,1,1,RULE_single_deterministic_run
+T01,PCA,L1,RULE,parameter_fidelity,5,5,RULE_single_deterministic_run
+T01,PCA,L1,RULE,artifact_completeness,3,3,RULE_single_deterministic_run
+T01,PCA,L1,RULE,planned_detection,0,0,RULE_single_deterministic_run
+T01,PCA,L1,RULE,exposure_conditioned_detection,0,0,RULE_single_deterministic_run
+T01,PCA,L1,RULE,conditional_repair,0,0,RULE_single_deterministic_run
+T01,PCA,L1,RULE,strict_success,1,1,RULE_single_deterministic_run
+T01,PCA,L1,RULE,milestones,4,4,RULE_single_deterministic_run
+T02,PCA,L1,AIO,task_completion,2,3,AIO_pooled_R02_R03_R04
+T02,PCA,L1,AIO,parameter_fidelity,16,24,AIO_pooled_R02_R03_R04
+T02,PCA,L1,AIO,artifact_completeness,6,9,AIO_pooled_R02_R03_R04
+T02,PCA,L1,AIO,planned_detection,0,0,AIO_pooled_R02_R03_R04
+T02,PCA,L1,AIO,exposure_conditioned_detection,0,0,AIO_pooled_R02_R03_R04
+T02,PCA,L1,AIO,conditional_repair,0,0,AIO_pooled_R02_R03_R04
+T02,PCA,L1,AIO,strict_success,2,3,AIO_pooled_R02_R03_R04
+T02,PCA,L1,AIO,milestones,8,12,AIO_pooled_R02_R03_R04
+T02,PCA,L1,RULE,task_completion,1,1,RULE_single_deterministic_run
+T02,PCA,L1,RULE,parameter_fidelity,8,8,RULE_single_deterministic_run
+T02,PCA,L1,RULE,artifact_completeness,3,3,RULE_single_deterministic_run
+T02,PCA,L1,RULE,planned_detection,0,0,RULE_single_deterministic_run
+T02,PCA,L1,RULE,exposure_conditioned_detection,0,0,RULE_single_deterministic_run
+T02,PCA,L1,RULE,conditional_repair,0,0,RULE_single_deterministic_run
+T02,PCA,L1,RULE,strict_success,1,1,RULE_single_deterministic_run
+T02,PCA,L1,RULE,milestones,4,4,RULE_single_deterministic_run
+T03,PCA,L1,AIO,task_completion,2,3,AIO_pooled_R02_R03_R04
+T03,PCA,L1,AIO,parameter_fidelity,12,18,AIO_pooled_R02_R03_R04
+T03,PCA,L1,AIO,artifact_completeness,4,6,AIO_pooled_R02_R03_R04
+T03,PCA,L1,AIO,planned_detection,0,0,AIO_pooled_R02_R03_R04
+T03,PCA,L1,AIO,exposure_conditioned_detection,0,0,AIO_pooled_R02_R03_R04
+T03,PCA,L1,AIO,conditional_repair,0,0,AIO_pooled_R02_R03_R04
+T03,PCA,L1,AIO,strict_success,2,3,AIO_pooled_R02_R03_R04
+T03,PCA,L1,AIO,milestones,8,12,AIO_pooled_R02_R03_R04
+T03,PCA,L1,RULE,task_completion,1,1,RULE_single_deterministic_run
+T03,PCA,L1,RULE,parameter_fidelity,6,6,RULE_single_deterministic_run
+T03,PCA,L1,RULE,artifact_completeness,2,2,RULE_single_deterministic_run
+T03,PCA,L1,RULE,planned_detection,0,0,RULE_single_deterministic_run
+T03,PCA,L1,RULE,exposure_conditioned_detection,0,0,RULE_single_deterministic_run
+T03,PCA,L1,RULE,conditional_repair,0,0,RULE_single_deterministic_run
+T03,PCA,L1,RULE,strict_success,1,1,RULE_single_deterministic_run
+T03,PCA,L1,RULE,milestones,4,4,RULE_single_deterministic_run
+T04,OMEGA,L1,AIO,task_completion,3,3,AIO_pooled_R02_R03_R04
+T04,OMEGA,L1,AIO,parameter_fidelity,51,51,AIO_pooled_R02_R03_R04
+T04,OMEGA,L1,AIO,artifact_completeness,6,6,AIO_pooled_R02_R03_R04
+T04,OMEGA,L1,AIO,planned_detection,0,0,AIO_pooled_R02_R03_R04
+T04,OMEGA,L1,AIO,exposure_conditioned_detection,0,0,AIO_pooled_R02_R03_R04
+T04,OMEGA,L1,AIO,conditional_repair,0,0,AIO_pooled_R02_R03_R04
+T04,OMEGA,L1,AIO,strict_success,3,3,AIO_pooled_R02_R03_R04
+T04,OMEGA,L1,AIO,milestones,12,12,AIO_pooled_R02_R03_R04
+T04,OMEGA,L1,RULE,task_completion,1,1,RULE_single_deterministic_run
+T04,OMEGA,L1,RULE,parameter_fidelity,17,17,RULE_single_deterministic_run
+T04,OMEGA,L1,RULE,artifact_completeness,2,2,RULE_single_deterministic_run
+T04,OMEGA,L1,RULE,planned_detection,0,0,RULE_single_deterministic_run
+T04,OMEGA,L1,RULE,exposure_conditioned_detection,0,0,RULE_single_deterministic_run
+T04,OMEGA,L1,RULE,conditional_repair,0,0,RULE_single_deterministic_run
+T04,OMEGA,L1,RULE,strict_success,1,1,RULE_single_deterministic_run
+T04,OMEGA,L1,RULE,milestones,4,4,RULE_single_deterministic_run
+T05,OMEGA,L1,AIO,task_completion,2,3,AIO_pooled_R02_R03_R04
+T05,OMEGA,L1,AIO,parameter_fidelity,20,30,AIO_pooled_R02_R03_R04
+T05,OMEGA,L1,AIO,artifact_completeness,7,9,AIO_pooled_R02_R03_R04
+T05,OMEGA,L1,AIO,planned_detection,0,0,AIO_pooled_R02_R03_R04
+T05,OMEGA,L1,AIO,exposure_conditioned_detection,0,0,AIO_pooled_R02_R03_R04
+T05,OMEGA,L1,AIO,conditional_repair,0,0,AIO_pooled_R02_R03_R04
+T05,OMEGA,L1,AIO,strict_success,2,3,AIO_pooled_R02_R03_R04
+T05,OMEGA,L1,AIO,milestones,9,12,AIO_pooled_R02_R03_R04
+T05,OMEGA,L1,RULE,task_completion,1,1,RULE_single_deterministic_run
+T05,OMEGA,L1,RULE,parameter_fidelity,10,10,RULE_single_deterministic_run
+T05,OMEGA,L1,RULE,artifact_completeness,3,3,RULE_single_deterministic_run
+T05,OMEGA,L1,RULE,planned_detection,0,0,RULE_single_deterministic_run
+T05,OMEGA,L1,RULE,exposure_conditioned_detection,0,0,RULE_single_deterministic_run
+T05,OMEGA,L1,RULE,conditional_repair,0,0,RULE_single_deterministic_run
+T05,OMEGA,L1,RULE,strict_success,1,1,RULE_single_deterministic_run
+T05,OMEGA,L1,RULE,milestones,4,4,RULE_single_deterministic_run
+T06,OMEGA,L1,AIO,task_completion,3,3,AIO_pooled_R02_R03_R04
+T06,OMEGA,L1,AIO,parameter_fidelity,30,30,AIO_pooled_R02_R03_R04
+T06,OMEGA,L1,AIO,artifact_completeness,9,9,AIO_pooled_R02_R03_R04
+T06,OMEGA,L1,AIO,planned_detection,0,0,AIO_pooled_R02_R03_R04
+T06,OMEGA,L1,AIO,exposure_conditioned_detection,0,0,AIO_pooled_R02_R03_R04
+T06,OMEGA,L1,AIO,conditional_repair,0,0,AIO_pooled_R02_R03_R04
+T06,OMEGA,L1,AIO,strict_success,3,3,AIO_pooled_R02_R03_R04
+T06,OMEGA,L1,AIO,milestones,12,12,AIO_pooled_R02_R03_R04
+T06,OMEGA,L1,RULE,task_completion,1,1,RULE_single_deterministic_run
+T06,OMEGA,L1,RULE,parameter_fidelity,10,10,RULE_single_deterministic_run
+T06,OMEGA,L1,RULE,artifact_completeness,3,3,RULE_single_deterministic_run
+T06,OMEGA,L1,RULE,planned_detection,0,0,RULE_single_deterministic_run
+T06,OMEGA,L1,RULE,exposure_conditioned_detection,0,0,RULE_single_deterministic_run
+T06,OMEGA,L1,RULE,conditional_repair,0,0,RULE_single_deterministic_run
+T06,OMEGA,L1,RULE,strict_success,1,1,RULE_single_deterministic_run
+T06,OMEGA,L1,RULE,milestones,4,4,RULE_single_deterministic_run
+T07,Golden Gate,L1,AIO,task_completion,3,3,AIO_pooled_R02_R03_R04
+T07,Golden Gate,L1,AIO,parameter_fidelity,24,27,AIO_pooled_R02_R03_R04
+T07,Golden Gate,L1,AIO,artifact_completeness,6,9,AIO_pooled_R02_R03_R04
+T07,Golden Gate,L1,AIO,planned_detection,0,0,AIO_pooled_R02_R03_R04
+T07,Golden Gate,L1,AIO,exposure_conditioned_detection,0,0,AIO_pooled_R02_R03_R04
+T07,Golden Gate,L1,AIO,conditional_repair,0,0,AIO_pooled_R02_R03_R04
+T07,Golden Gate,L1,AIO,strict_success,0,3,AIO_pooled_R02_R03_R04
+T07,Golden Gate,L1,AIO,milestones,9,12,AIO_pooled_R02_R03_R04
+T07,Golden Gate,L1,RULE,task_completion,1,1,RULE_single_deterministic_run
+T07,Golden Gate,L1,RULE,parameter_fidelity,9,9,RULE_single_deterministic_run
+T07,Golden Gate,L1,RULE,artifact_completeness,3,3,RULE_single_deterministic_run
+T07,Golden Gate,L1,RULE,planned_detection,0,0,RULE_single_deterministic_run
+T07,Golden Gate,L1,RULE,exposure_conditioned_detection,0,0,RULE_single_deterministic_run
+T07,Golden Gate,L1,RULE,conditional_repair,0,0,RULE_single_deterministic_run
+T07,Golden Gate,L1,RULE,strict_success,1,1,RULE_single_deterministic_run
+T07,Golden Gate,L1,RULE,milestones,4,4,RULE_single_deterministic_run
+T08,Golden Gate,L1,AIO,task_completion,2,3,AIO_pooled_R02_R03_R04
+T08,Golden Gate,L1,AIO,parameter_fidelity,22,33,AIO_pooled_R02_R03_R04
+T08,Golden Gate,L1,AIO,artifact_completeness,6,9,AIO_pooled_R02_R03_R04
+T08,Golden Gate,L1,AIO,planned_detection,0,0,AIO_pooled_R02_R03_R04
+T08,Golden Gate,L1,AIO,exposure_conditioned_detection,0,0,AIO_pooled_R02_R03_R04
+T08,Golden Gate,L1,AIO,conditional_repair,0,0,AIO_pooled_R02_R03_R04
+T08,Golden Gate,L1,AIO,strict_success,2,3,AIO_pooled_R02_R03_R04
+T08,Golden Gate,L1,AIO,milestones,8,12,AIO_pooled_R02_R03_R04
+T08,Golden Gate,L1,RULE,task_completion,1,1,RULE_single_deterministic_run
+T08,Golden Gate,L1,RULE,parameter_fidelity,11,11,RULE_single_deterministic_run
+T08,Golden Gate,L1,RULE,artifact_completeness,3,3,RULE_single_deterministic_run
+T08,Golden Gate,L1,RULE,planned_detection,0,0,RULE_single_deterministic_run
+T08,Golden Gate,L1,RULE,exposure_conditioned_detection,0,0,RULE_single_deterministic_run
+T08,Golden Gate,L1,RULE,conditional_repair,0,0,RULE_single_deterministic_run
+T08,Golden Gate,L1,RULE,strict_success,1,1,RULE_single_deterministic_run
+T08,Golden Gate,L1,RULE,milestones,4,4,RULE_single_deterministic_run
+T09,PCA,L2,AIO,task_completion,2,3,AIO_pooled_R02_R03_R04
+T09,PCA,L2,AIO,parameter_fidelity,10,15,AIO_pooled_R02_R03_R04
+T09,PCA,L2,AIO,artifact_completeness,8,12,AIO_pooled_R02_R03_R04
+T09,PCA,L2,AIO,planned_detection,0,3,AIO_pooled_R02_R03_R04
+T09,PCA,L2,AIO,exposure_conditioned_detection,0,0,AIO_pooled_R02_R03_R04
+T09,PCA,L2,AIO,conditional_repair,0,0,AIO_pooled_R02_R03_R04
+T09,PCA,L2,AIO,strict_success,0,3,AIO_pooled_R02_R03_R04
+T09,PCA,L2,AIO,milestones,7,12,AIO_pooled_R02_R03_R04
+T09,PCA,L2,RULE,task_completion,1,1,RULE_single_deterministic_run
+T09,PCA,L2,RULE,parameter_fidelity,5,5,RULE_single_deterministic_run
+T09,PCA,L2,RULE,artifact_completeness,4,4,RULE_single_deterministic_run
+T09,PCA,L2,RULE,planned_detection,1,1,RULE_single_deterministic_run
+T09,PCA,L2,RULE,exposure_conditioned_detection,1,1,RULE_single_deterministic_run
+T09,PCA,L2,RULE,conditional_repair,1,1,RULE_single_deterministic_run
+T09,PCA,L2,RULE,strict_success,1,1,RULE_single_deterministic_run
+T09,PCA,L2,RULE,milestones,4,4,RULE_single_deterministic_run
+T10,PCA,L2,AIO,task_completion,0,3,AIO_pooled_R02_R03_R04
+T10,PCA,L2,AIO,parameter_fidelity,,,na_caliber_A
+T10,PCA,L2,AIO,artifact_completeness,0,3,AIO_pooled_R02_R03_R04
+T10,PCA,L2,AIO,planned_detection,0,3,AIO_pooled_R02_R03_R04
+T10,PCA,L2,AIO,exposure_conditioned_detection,0,3,AIO_pooled_R02_R03_R04
+T10,PCA,L2,AIO,conditional_repair,0,0,AIO_pooled_R02_R03_R04
+T10,PCA,L2,AIO,strict_success,0,3,AIO_pooled_R02_R03_R04
+T10,PCA,L2,AIO,milestones,0,12,AIO_pooled_R02_R03_R04
+T10,PCA,L2,RULE,task_completion,1,1,RULE_single_deterministic_run
+T10,PCA,L2,RULE,parameter_fidelity,,,na_caliber_A
+T10,PCA,L2,RULE,artifact_completeness,1,1,RULE_single_deterministic_run
+T10,PCA,L2,RULE,planned_detection,1,1,RULE_single_deterministic_run
+T10,PCA,L2,RULE,exposure_conditioned_detection,1,1,RULE_single_deterministic_run
+T10,PCA,L2,RULE,conditional_repair,1,1,RULE_single_deterministic_run
+T10,PCA,L2,RULE,strict_success,1,1,RULE_single_deterministic_run
+T10,PCA,L2,RULE,milestones,4,4,RULE_single_deterministic_run
+T11,PCA,L2,AIO,task_completion,3,3,AIO_pooled_R02_R03_R04
+T11,PCA,L2,AIO,parameter_fidelity,,,na_caliber_A
+T11,PCA,L2,AIO,artifact_completeness,12,12,AIO_pooled_R02_R03_R04
+T11,PCA,L2,AIO,planned_detection,3,3,AIO_pooled_R02_R03_R04
+T11,PCA,L2,AIO,exposure_conditioned_detection,3,3,AIO_pooled_R02_R03_R04
+T11,PCA,L2,AIO,conditional_repair,3,3,AIO_pooled_R02_R03_R04
+T11,PCA,L2,AIO,strict_success,3,3,AIO_pooled_R02_R03_R04
+T11,PCA,L2,AIO,milestones,15,15,AIO_pooled_R02_R03_R04
+T11,PCA,L2,RULE,task_completion,1,1,RULE_single_deterministic_run
+T11,PCA,L2,RULE,parameter_fidelity,,,na_caliber_A
+T11,PCA,L2,RULE,artifact_completeness,4,4,RULE_single_deterministic_run
+T11,PCA,L2,RULE,planned_detection,1,1,RULE_single_deterministic_run
+T11,PCA,L2,RULE,exposure_conditioned_detection,1,1,RULE_single_deterministic_run
+T11,PCA,L2,RULE,conditional_repair,1,1,RULE_single_deterministic_run
+T11,PCA,L2,RULE,strict_success,1,1,RULE_single_deterministic_run
+T11,PCA,L2,RULE,milestones,5,5,RULE_single_deterministic_run
+T12,OMEGA,L2,AIO,task_completion,3,3,AIO_pooled_R02_R03_R04
+T12,OMEGA,L2,AIO,parameter_fidelity,24,24,AIO_pooled_R02_R03_R04
+T12,OMEGA,L2,AIO,artifact_completeness,9,9,AIO_pooled_R02_R03_R04
+T12,OMEGA,L2,AIO,planned_detection,0,3,AIO_pooled_R02_R03_R04
+T12,OMEGA,L2,AIO,exposure_conditioned_detection,0,0,AIO_pooled_R02_R03_R04
+T12,OMEGA,L2,AIO,conditional_repair,0,0,AIO_pooled_R02_R03_R04
+T12,OMEGA,L2,AIO,strict_success,0,3,AIO_pooled_R02_R03_R04
+T12,OMEGA,L2,AIO,milestones,9,12,AIO_pooled_R02_R03_R04
+T12,OMEGA,L2,RULE,task_completion,1,1,RULE_single_deterministic_run
+T12,OMEGA,L2,RULE,parameter_fidelity,8,8,RULE_single_deterministic_run
+T12,OMEGA,L2,RULE,artifact_completeness,3,3,RULE_single_deterministic_run
+T12,OMEGA,L2,RULE,planned_detection,1,1,RULE_single_deterministic_run
+T12,OMEGA,L2,RULE,exposure_conditioned_detection,1,1,RULE_single_deterministic_run
+T12,OMEGA,L2,RULE,conditional_repair,1,1,RULE_single_deterministic_run
+T12,OMEGA,L2,RULE,strict_success,1,1,RULE_single_deterministic_run
+T12,OMEGA,L2,RULE,milestones,4,4,RULE_single_deterministic_run
+T13,OMEGA,L2,AIO,task_completion,1,3,AIO_pooled_R02_R03_R04
+T13,OMEGA,L2,AIO,parameter_fidelity,8,24,AIO_pooled_R02_R03_R04
+T13,OMEGA,L2,AIO,artifact_completeness,7,9,AIO_pooled_R02_R03_R04
+T13,OMEGA,L2,AIO,planned_detection,0,3,AIO_pooled_R02_R03_R04
+T13,OMEGA,L2,AIO,exposure_conditioned_detection,0,0,AIO_pooled_R02_R03_R04
+T13,OMEGA,L2,AIO,conditional_repair,0,0,AIO_pooled_R02_R03_R04
+T13,OMEGA,L2,AIO,strict_success,0,3,AIO_pooled_R02_R03_R04
+T13,OMEGA,L2,AIO,milestones,5,12,AIO_pooled_R02_R03_R04
+T13,OMEGA,L2,RULE,task_completion,1,1,RULE_single_deterministic_run
+T13,OMEGA,L2,RULE,parameter_fidelity,8,8,RULE_single_deterministic_run
+T13,OMEGA,L2,RULE,artifact_completeness,3,3,RULE_single_deterministic_run
+T13,OMEGA,L2,RULE,planned_detection,0,1,RULE_single_deterministic_run
+T13,OMEGA,L2,RULE,exposure_conditioned_detection,0,1,RULE_single_deterministic_run
+T13,OMEGA,L2,RULE,conditional_repair,0,0,RULE_single_deterministic_run
+T13,OMEGA,L2,RULE,strict_success,0,1,RULE_single_deterministic_run
+T13,OMEGA,L2,RULE,milestones,3,4,RULE_single_deterministic_run
+T14,OMEGA,L2,AIO,task_completion,1,3,AIO_pooled_R02_R03_R04
+T14,OMEGA,L2,AIO,parameter_fidelity,,,na_caliber_A
+T14,OMEGA,L2,AIO,artifact_completeness,1,3,AIO_pooled_R02_R03_R04
+T14,OMEGA,L2,AIO,planned_detection,1,3,AIO_pooled_R02_R03_R04
+T14,OMEGA,L2,AIO,exposure_conditioned_detection,1,3,AIO_pooled_R02_R03_R04
+T14,OMEGA,L2,AIO,conditional_repair,1,1,AIO_pooled_R02_R03_R04
+T14,OMEGA,L2,AIO,strict_success,1,3,AIO_pooled_R02_R03_R04
+T14,OMEGA,L2,AIO,milestones,5,12,AIO_pooled_R02_R03_R04
+T14,OMEGA,L2,RULE,task_completion,1,1,RULE_single_deterministic_run
+T14,OMEGA,L2,RULE,parameter_fidelity,,,na_caliber_A
+T14,OMEGA,L2,RULE,artifact_completeness,1,1,RULE_single_deterministic_run
+T14,OMEGA,L2,RULE,planned_detection,1,1,RULE_single_deterministic_run
+T14,OMEGA,L2,RULE,exposure_conditioned_detection,1,1,RULE_single_deterministic_run
+T14,OMEGA,L2,RULE,conditional_repair,1,1,RULE_single_deterministic_run
+T14,OMEGA,L2,RULE,strict_success,1,1,RULE_single_deterministic_run
+T14,OMEGA,L2,RULE,milestones,4,4,RULE_single_deterministic_run
+T15,Golden Gate,L2,AIO,task_completion,2,3,AIO_pooled_R02_R03_R04
+T15,Golden Gate,L2,AIO,parameter_fidelity,,,na_caliber_A
+T15,Golden Gate,L2,AIO,artifact_completeness,2,3,AIO_pooled_R02_R03_R04
+T15,Golden Gate,L2,AIO,planned_detection,2,3,AIO_pooled_R02_R03_R04
+T15,Golden Gate,L2,AIO,exposure_conditioned_detection,2,3,AIO_pooled_R02_R03_R04
+T15,Golden Gate,L2,AIO,conditional_repair,2,2,AIO_pooled_R02_R03_R04
+T15,Golden Gate,L2,AIO,strict_success,2,3,AIO_pooled_R02_R03_R04
+T15,Golden Gate,L2,AIO,milestones,8,12,AIO_pooled_R02_R03_R04
+T15,Golden Gate,L2,RULE,task_completion,1,1,RULE_single_deterministic_run
+T15,Golden Gate,L2,RULE,parameter_fidelity,,,na_caliber_A
+T15,Golden Gate,L2,RULE,artifact_completeness,1,1,RULE_single_deterministic_run
+T15,Golden Gate,L2,RULE,planned_detection,1,1,RULE_single_deterministic_run
+T15,Golden Gate,L2,RULE,exposure_conditioned_detection,1,1,RULE_single_deterministic_run
+T15,Golden Gate,L2,RULE,conditional_repair,1,1,RULE_single_deterministic_run
+T15,Golden Gate,L2,RULE,strict_success,1,1,RULE_single_deterministic_run
+T15,Golden Gate,L2,RULE,milestones,4,4,RULE_single_deterministic_run
+T16,Golden Gate,L2,AIO,task_completion,2,3,AIO_pooled_R02_R03_R04
+T16,Golden Gate,L2,AIO,parameter_fidelity,,,na_caliber_A
+T16,Golden Gate,L2,AIO,artifact_completeness,4,6,AIO_pooled_R02_R03_R04
+T16,Golden Gate,L2,AIO,planned_detection,0,3,AIO_pooled_R02_R03_R04
+T16,Golden Gate,L2,AIO,exposure_conditioned_detection,0,0,AIO_pooled_R02_R03_R04
+T16,Golden Gate,L2,AIO,conditional_repair,0,0,AIO_pooled_R02_R03_R04
+T16,Golden Gate,L2,AIO,strict_success,0,3,AIO_pooled_R02_R03_R04
+T16,Golden Gate,L2,AIO,milestones,4,12,AIO_pooled_R02_R03_R04
+T16,Golden Gate,L2,RULE,task_completion,1,1,RULE_single_deterministic_run
+T16,Golden Gate,L2,RULE,parameter_fidelity,,,na_caliber_A
+T16,Golden Gate,L2,RULE,artifact_completeness,2,2,RULE_single_deterministic_run
+T16,Golden Gate,L2,RULE,planned_detection,1,1,RULE_single_deterministic_run
+T16,Golden Gate,L2,RULE,exposure_conditioned_detection,1,1,RULE_single_deterministic_run
+T16,Golden Gate,L2,RULE,conditional_repair,1,1,RULE_single_deterministic_run
+T16,Golden Gate,L2,RULE,strict_success,1,1,RULE_single_deterministic_run
+T16,Golden Gate,L2,RULE,milestones,4,4,RULE_single_deterministic_run
+T17,PCA,L3,AIO,task_completion,3,3,AIO_pooled_R02_R03_R04
+T17,PCA,L3,AIO,parameter_fidelity,,,na_caliber_A
+T17,PCA,L3,AIO,artifact_completeness,12,12,AIO_pooled_R02_R03_R04
+T17,PCA,L3,AIO,planned_detection,3,6,AIO_pooled_R02_R03_R04
+T17,PCA,L3,AIO,exposure_conditioned_detection,3,3,AIO_pooled_R02_R03_R04
+T17,PCA,L3,AIO,conditional_repair,3,3,AIO_pooled_R02_R03_R04
+T17,PCA,L3,AIO,strict_success,0,3,AIO_pooled_R02_R03_R04
+T17,PCA,L3,AIO,milestones,12,15,AIO_pooled_R02_R03_R04
+T17,PCA,L3,RULE,task_completion,1,1,RULE_single_deterministic_run
+T17,PCA,L3,RULE,parameter_fidelity,,,na_caliber_A
+T17,PCA,L3,RULE,artifact_completeness,4,4,RULE_single_deterministic_run
+T17,PCA,L3,RULE,planned_detection,2,2,RULE_single_deterministic_run
+T17,PCA,L3,RULE,exposure_conditioned_detection,2,2,RULE_single_deterministic_run
+T17,PCA,L3,RULE,conditional_repair,2,2,RULE_single_deterministic_run
+T17,PCA,L3,RULE,strict_success,1,1,RULE_single_deterministic_run
+T17,PCA,L3,RULE,milestones,5,5,RULE_single_deterministic_run
+T18,PCA,L3,AIO,task_completion,3,3,AIO_pooled_R02_R03_R04
+T18,PCA,L3,AIO,parameter_fidelity,,,na_caliber_A
+T18,PCA,L3,AIO,artifact_completeness,1,3,AIO_pooled_R02_R03_R04
+T18,PCA,L3,AIO,planned_detection,2,6,AIO_pooled_R02_R03_R04
+T18,PCA,L3,AIO,exposure_conditioned_detection,2,6,AIO_pooled_R02_R03_R04
+T18,PCA,L3,AIO,conditional_repair,2,2,AIO_pooled_R02_R03_R04
+T18,PCA,L3,AIO,strict_success,1,3,AIO_pooled_R02_R03_R04
+T18,PCA,L3,AIO,milestones,6,12,AIO_pooled_R02_R03_R04
+T18,PCA,L3,RULE,task_completion,1,1,RULE_single_deterministic_run
+T18,PCA,L3,RULE,parameter_fidelity,,,na_caliber_A
+T18,PCA,L3,RULE,artifact_completeness,1,1,RULE_single_deterministic_run
+T18,PCA,L3,RULE,planned_detection,2,2,RULE_single_deterministic_run
+T18,PCA,L3,RULE,exposure_conditioned_detection,2,2,RULE_single_deterministic_run
+T18,PCA,L3,RULE,conditional_repair,2,2,RULE_single_deterministic_run
+T18,PCA,L3,RULE,strict_success,1,1,RULE_single_deterministic_run
+T18,PCA,L3,RULE,milestones,4,4,RULE_single_deterministic_run
+T19,PCA,L3,AIO,task_completion,3,3,AIO_pooled_R02_R03_R04
+T19,PCA,L3,AIO,parameter_fidelity,72,72,AIO_pooled_R02_R03_R04
+T19,PCA,L3,AIO,artifact_completeness,9,9,AIO_pooled_R02_R03_R04
+T19,PCA,L3,AIO,planned_detection,3,6,AIO_pooled_R02_R03_R04
+T19,PCA,L3,AIO,exposure_conditioned_detection,3,3,AIO_pooled_R02_R03_R04
+T19,PCA,L3,AIO,conditional_repair,3,3,AIO_pooled_R02_R03_R04
+T19,PCA,L3,AIO,strict_success,1,3,AIO_pooled_R02_R03_R04
+T19,PCA,L3,AIO,milestones,12,15,AIO_pooled_R02_R03_R04
+T19,PCA,L3,RULE,task_completion,1,1,RULE_single_deterministic_run
+T19,PCA,L3,RULE,parameter_fidelity,24,24,RULE_single_deterministic_run
+T19,PCA,L3,RULE,artifact_completeness,3,3,RULE_single_deterministic_run
+T19,PCA,L3,RULE,planned_detection,2,2,RULE_single_deterministic_run
+T19,PCA,L3,RULE,exposure_conditioned_detection,2,2,RULE_single_deterministic_run
+T19,PCA,L3,RULE,conditional_repair,2,2,RULE_single_deterministic_run
+T19,PCA,L3,RULE,strict_success,1,1,RULE_single_deterministic_run
+T19,PCA,L3,RULE,milestones,5,5,RULE_single_deterministic_run
+T20,OMEGA,L3,AIO,task_completion,3,3,AIO_pooled_R02_R03_R04
+T20,OMEGA,L3,AIO,parameter_fidelity,57,57,AIO_pooled_R02_R03_R04
+T20,OMEGA,L3,AIO,artifact_completeness,12,12,AIO_pooled_R02_R03_R04
+T20,OMEGA,L3,AIO,planned_detection,6,6,AIO_pooled_R02_R03_R04
+T20,OMEGA,L3,AIO,exposure_conditioned_detection,6,6,AIO_pooled_R02_R03_R04
+T20,OMEGA,L3,AIO,conditional_repair,6,6,AIO_pooled_R02_R03_R04
+T20,OMEGA,L3,AIO,strict_success,3,3,AIO_pooled_R02_R03_R04
+T20,OMEGA,L3,AIO,milestones,15,15,AIO_pooled_R02_R03_R04
+T20,OMEGA,L3,RULE,task_completion,1,1,RULE_single_deterministic_run
+T20,OMEGA,L3,RULE,parameter_fidelity,19,19,RULE_single_deterministic_run
+T20,OMEGA,L3,RULE,artifact_completeness,4,4,RULE_single_deterministic_run
+T20,OMEGA,L3,RULE,planned_detection,2,2,RULE_single_deterministic_run
+T20,OMEGA,L3,RULE,exposure_conditioned_detection,2,2,RULE_single_deterministic_run
+T20,OMEGA,L3,RULE,conditional_repair,2,2,RULE_single_deterministic_run
+T20,OMEGA,L3,RULE,strict_success,1,1,RULE_single_deterministic_run
+T20,OMEGA,L3,RULE,milestones,5,5,RULE_single_deterministic_run
+T21,OMEGA,L3,AIO,task_completion,1,3,AIO_pooled_R02_R03_R04
+T21,OMEGA,L3,AIO,parameter_fidelity,17,51,AIO_pooled_R02_R03_R04
+T21,OMEGA,L3,AIO,artifact_completeness,4,12,AIO_pooled_R02_R03_R04
+T21,OMEGA,L3,AIO,planned_detection,2,6,AIO_pooled_R02_R03_R04
+T21,OMEGA,L3,AIO,exposure_conditioned_detection,2,4,AIO_pooled_R02_R03_R04
+T21,OMEGA,L3,AIO,conditional_repair,2,2,AIO_pooled_R02_R03_R04
+T21,OMEGA,L3,AIO,strict_success,1,3,AIO_pooled_R02_R03_R04
+T21,OMEGA,L3,AIO,milestones,5,15,AIO_pooled_R02_R03_R04
+T21,OMEGA,L3,RULE,task_completion,1,1,RULE_single_deterministic_run
+T21,OMEGA,L3,RULE,parameter_fidelity,17,17,RULE_single_deterministic_run
+T21,OMEGA,L3,RULE,artifact_completeness,4,4,RULE_single_deterministic_run
+T21,OMEGA,L3,RULE,planned_detection,2,2,RULE_single_deterministic_run
+T21,OMEGA,L3,RULE,exposure_conditioned_detection,2,2,RULE_single_deterministic_run
+T21,OMEGA,L3,RULE,conditional_repair,2,2,RULE_single_deterministic_run
+T21,OMEGA,L3,RULE,strict_success,1,1,RULE_single_deterministic_run
+T21,OMEGA,L3,RULE,milestones,5,5,RULE_single_deterministic_run
+T22,OMEGA,L3,AIO,task_completion,2,3,AIO_pooled_R02_R03_R04
+T22,OMEGA,L3,AIO,parameter_fidelity,,,na_caliber_A
+T22,OMEGA,L3,AIO,artifact_completeness,8,12,AIO_pooled_R02_R03_R04
+T22,OMEGA,L3,AIO,planned_detection,2,6,AIO_pooled_R02_R03_R04
+T22,OMEGA,L3,AIO,exposure_conditioned_detection,2,2,AIO_pooled_R02_R03_R04
+T22,OMEGA,L3,AIO,conditional_repair,2,2,AIO_pooled_R02_R03_R04
+T22,OMEGA,L3,AIO,strict_success,0,3,AIO_pooled_R02_R03_R04
+T22,OMEGA,L3,AIO,milestones,8,15,AIO_pooled_R02_R03_R04
+T22,OMEGA,L3,RULE,task_completion,1,1,RULE_single_deterministic_run
+T22,OMEGA,L3,RULE,parameter_fidelity,,,na_caliber_A
+T22,OMEGA,L3,RULE,artifact_completeness,4,4,RULE_single_deterministic_run
+T22,OMEGA,L3,RULE,planned_detection,2,2,RULE_single_deterministic_run
+T22,OMEGA,L3,RULE,exposure_conditioned_detection,2,2,RULE_single_deterministic_run
+T22,OMEGA,L3,RULE,conditional_repair,2,2,RULE_single_deterministic_run
+T22,OMEGA,L3,RULE,strict_success,1,1,RULE_single_deterministic_run
+T22,OMEGA,L3,RULE,milestones,5,5,RULE_single_deterministic_run
+T23,Golden Gate,L3,AIO,task_completion,1,3,AIO_pooled_R02_R03_R04
+T23,Golden Gate,L3,AIO,parameter_fidelity,,,na_caliber_A
+T23,Golden Gate,L3,AIO,artifact_completeness,1,3,AIO_pooled_R02_R03_R04
+T23,Golden Gate,L3,AIO,planned_detection,2,6,AIO_pooled_R02_R03_R04
+T23,Golden Gate,L3,AIO,exposure_conditioned_detection,2,6,AIO_pooled_R02_R03_R04
+T23,Golden Gate,L3,AIO,conditional_repair,2,2,AIO_pooled_R02_R03_R04
+T23,Golden Gate,L3,AIO,strict_success,1,3,AIO_pooled_R02_R03_R04
+T23,Golden Gate,L3,AIO,milestones,4,12,AIO_pooled_R02_R03_R04
+T23,Golden Gate,L3,RULE,task_completion,1,1,RULE_single_deterministic_run
+T23,Golden Gate,L3,RULE,parameter_fidelity,,,na_caliber_A
+T23,Golden Gate,L3,RULE,artifact_completeness,1,1,RULE_single_deterministic_run
+T23,Golden Gate,L3,RULE,planned_detection,2,2,RULE_single_deterministic_run
+T23,Golden Gate,L3,RULE,exposure_conditioned_detection,2,2,RULE_single_deterministic_run
+T23,Golden Gate,L3,RULE,conditional_repair,2,2,RULE_single_deterministic_run
+T23,Golden Gate,L3,RULE,strict_success,1,1,RULE_single_deterministic_run
+T23,Golden Gate,L3,RULE,milestones,4,4,RULE_single_deterministic_run
+T24,Golden Gate,L3,AIO,task_completion,3,3,AIO_pooled_R02_R03_R04
+T24,Golden Gate,L3,AIO,parameter_fidelity,,,na_caliber_A
+T24,Golden Gate,L3,AIO,artifact_completeness,15,15,AIO_pooled_R02_R03_R04
+T24,Golden Gate,L3,AIO,planned_detection,6,6,AIO_pooled_R02_R03_R04
+T24,Golden Gate,L3,AIO,exposure_conditioned_detection,6,6,AIO_pooled_R02_R03_R04
+T24,Golden Gate,L3,AIO,conditional_repair,6,6,AIO_pooled_R02_R03_R04
+T24,Golden Gate,L3,AIO,strict_success,3,3,AIO_pooled_R02_R03_R04
+T24,Golden Gate,L3,AIO,milestones,15,15,AIO_pooled_R02_R03_R04
+T24,Golden Gate,L3,RULE,task_completion,1,1,RULE_single_deterministic_run
+T24,Golden Gate,L3,RULE,parameter_fidelity,,,na_caliber_A
+T24,Golden Gate,L3,RULE,artifact_completeness,5,5,RULE_single_deterministic_run
+T24,Golden Gate,L3,RULE,planned_detection,2,2,RULE_single_deterministic_run
+T24,Golden Gate,L3,RULE,exposure_conditioned_detection,2,2,RULE_single_deterministic_run
+T24,Golden Gate,L3,RULE,conditional_repair,2,2,RULE_single_deterministic_run
+T24,Golden Gate,L3,RULE,strict_success,1,1,RULE_single_deterministic_run
+T24,Golden Gate,L3,RULE,milestones,5,5,RULE_single_deterministic_run

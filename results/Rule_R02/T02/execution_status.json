@@ -1,0 +1,28 @@
+{
+  "task_id": "T02",
+  "goal": "codon_optimization",
+  "execution_status": "artifacts_produced",
+  "reason": null,
+  "elapsed_seconds": 0.78234154600068,
+  "tool_calls": 1,
+  "formal_score_status": "pending_independent_review",
+  "output_sha256": {
+    "checkpoint_selection_return_1_after.harness.json": "5f0b8ea9f7233efcf35d70d5d02f03547ac6367150b8ebfcb0c1044e6c52b60e",
+    "checkpoint_selection_return_1_after.json": "d2ff7d56246bce000387b19bf1255e6b27e957c5e6152dd6077350c0c62c7c5b",
+    "checkpoint_selection_return_1_before.json": "ab71cbdaa50d3aeb1fb0f42ae9a662b286f224c29c0b95693908ff46ba76dd01",
+    "checkpoint_selection_return_1_stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "checkpoint_selection_return_1_stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "events.jsonl": "11954fed72c18d132217e5ab85b56a5986b29429d5673faf0eafe1604352a6d1",
+    "input.fasta": "712e6be02ca3211cba27340209dcfa9952ccc2e5fc2e2f20b153b76fdc0d6d15",
+    "optimization_report.json": "fa5f32e17fd6f3b35c0110587ea32a97c85301f3ab7554f4a088816352676939",
+    "optimized.fasta": "27914d2b9405522df1f5863adb02bb669b0a1ba3673de0720c34c8195f609d97",
+    "request.json": "5820ff2723c273e19d88ab49cf251a81a5823f6d0d501dbb3fe33e8fefc534d0",
+    "result.json": "fa5f32e17fd6f3b35c0110587ea32a97c85301f3ab7554f4a088816352676939",
+    "run_manifest.json": "aa75aafbf517913d5f30bef5c43afdb19570fc9ec463045f0bad639ab3f1c6cc",
+    "tool_01_codon/invocation.json": "00a86f17256237ac48bbbded450e07033b0b1f80220493efe8ff5a6540900990",
+    "tool_01_codon/request.json": "d3de19ce000ec164a43f2ad08053313d402ad8bf9ae8b764cdc055265a079369",
+    "tool_01_codon/response.json": "b9e2bf94c71ada7a0f236b253a6b43fccfb2ca4656e28c6fb3fd51d49df56f58",
+    "tool_01_codon/stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tool_01_codon/stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

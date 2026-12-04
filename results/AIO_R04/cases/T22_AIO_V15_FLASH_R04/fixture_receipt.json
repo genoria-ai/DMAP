@@ -1,0 +1,76 @@
+{
+  "task": "T22",
+  "question": "Design the complete five-target S7 OMEGA pool, then prepare four replicate Golden Gate setup-and-thermocycling reactions using that prepared insert pool and the supplied approved contract. Validate the actual AlphaTool Python SDK script and preserve design-return and device repair evidence. Stop before controller submission or hardware execution.",
+  "session_id": "6f09a16b-a633-4bbd-9576-3b9a15eae9d7",
+  "input_files": [
+    "fixtures/S7_OMEGA_redesigned_5targets.fasta",
+    "fixtures/S2_GoldenGate_reaction_reference.json",
+    "shared_rules/device_profile.json",
+    "device_contracts/T22_approved_contract.json",
+    "requests/T22_request.json",
+    "shared_rules/workflow_profile.json",
+    "shared_rules/DEVICE_SCRIPT_INTERFACE.md"
+  ],
+  "restored_sha256": {
+    "device_profile.json": "642eec897d3330e3ae1b4c7fda99fddacd318d04dcd613e11cb172f8f3234c5e",
+    "T22_request.json": "a60a38572ff673256eed6bd2bcd3415327c7ce3b401151c2a9fcad5fc6269662",
+    "DEVICE_SCRIPT_INTERFACE.md": "359a10de53a3cf24b073191a48c1cfa3d773e6918b9a3f2bff74b4e6b6d74378",
+    "S7_OMEGA_redesigned_5targets.fasta": "d731d08d96b9717e8dc97cfcadf7b8cded0ffb7f92fb3196b6bf4092a97a0712",
+    "workflow_profile.json": "ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4",
+    "S2_GoldenGate_reaction_reference.json": "5d80b7b46719c2dd626f145fca7003165ebf5b7d5dbfb2f66573592547957268",
+    "T22_approved_contract.json": "2909751458f519852e97e238d5a1668fc0e1f630530e173931863e60fc9c10f2"
+  },
+  "uploads": [
+    {
+      "name": "S7_OMEGA_redesigned_5targets.fasta",
+      "sha256": "sha256:d731d08d96b9717e8dc97cfcadf7b8cded0ffb7f92fb3196b6bf4092a97a0712",
+      "size": 3206,
+      "artifact_id": "0a6be13a-a115-4575-b60c-a813ce456254"
+    },
+    {
+      "name": "S2_GoldenGate_reaction_reference.json",
+      "sha256": "sha256:5d80b7b46719c2dd626f145fca7003165ebf5b7d5dbfb2f66573592547957268",
+      "size": 926,
+      "artifact_id": "bebd3482-7c78-43ec-8103-e88fc38c47f0"
+    },
+    {
+      "name": "device_profile.json",
+      "sha256": "sha256:642eec897d3330e3ae1b4c7fda99fddacd318d04dcd613e11cb172f8f3234c5e",
+      "size": 4992,
+      "artifact_id": "ff0e31c5-aef2-489e-8465-215a393ac5fe"
+    },
+    {
+      "name": "T22_approved_contract.json",
+      "sha256": "sha256:2909751458f519852e97e238d5a1668fc0e1f630530e173931863e60fc9c10f2",
+      "size": 3203,
+      "artifact_id": "a33832c3-8251-42c9-bbb2-e4c6d9bc4772"
+    },
+    {
+      "name": "T22_request.json",
+      "sha256": "sha256:a60a38572ff673256eed6bd2bcd3415327c7ce3b401151c2a9fcad5fc6269662",
+      "size": 495,
+      "artifact_id": "15e34d85-7e8b-4290-a949-c83801c0e9a4"
+    },
+    {
+      "name": "workflow_profile.json",
+      "sha256": "sha256:ef1144a38fa8dfd75188ff8e4d94d3b1c83d9a5d022d965e91a940f95084eed4",
+      "size": 3542,
+      "artifact_id": "cc8a4f25-17bf-4743-b338-71de901f3c66"
+    },
+    {
+      "name": "DEVICE_SCRIPT_INTERFACE.md",
+      "sha256": "sha256:359a10de53a3cf24b073191a48c1cfa3d773e6918b9a3f2bff74b4e6b6d74378",
+      "size": 4461,
+      "artifact_id": "9f39f793-7f79-4ff2-b6bc-a85696b14e39"
+    }
+  ],
+  "sandbox_image": "sha256:f5d841096c743b862225c40667e23147ee1585736a437a582e3aa1d7d237fd17",
+  "sandbox_network_mode": "bridge",
+  "workspace_file_count": 7,
+  "dependencies": {
+    "db": true,
+    "redis": true,
+    "storage": true
+  },
+  "attestation": "sha256:d79929065c27904530deff05593ff75913e88b6e14e9374af9c8b47871684319"
+}

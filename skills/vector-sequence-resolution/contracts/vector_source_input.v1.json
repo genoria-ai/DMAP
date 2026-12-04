@@ -1,0 +1,159 @@
+{
+  "schema_version": "skill_interaction_contract.v1",
+  "contract_id": "vector-sequence-resolution.vector-source-input.v1",
+  "owner_skill": "vector-sequence-resolution",
+  "interactions": {
+    "exact_vector_source": {
+      "kind": "input",
+      "review_type": "vector_input_required",
+      "summary": "An exact vector source is required",
+      "reasoning": "Resolve an exact backbone name, version, or accession first. Uploading a full circular record is available when the exact private or modified vector is already known.",
+      "required_field_policy": "exact",
+      "required_fields": [
+        "exact_vector_sequence_source"
+      ],
+      "metadata": {
+        "exact_vector_required": true,
+        "accepted_file_formats": [
+          "FASTA",
+          "GenBank",
+          "SnapGene"
+        ],
+        "agent_resolution_precedes_upload_request": true,
+        "vector_name_alone_is_not_evidence": true
+      },
+      "actions": [
+        {
+          "id": "provide_vector_identity",
+          "label": "Resolve an exact vector",
+          "description": "Enter an exact backbone name, version, or accession for resolution against the configured authoritative sources.",
+          "variant": "primary",
+          "resume_kind": "typed_params",
+          "input_kind": "exact_vector_identity",
+          "params": [
+            {
+              "name": "vector_name_or_accession",
+              "label": "Exact vector name, version, or accession",
+              "type": "text",
+              "required": true,
+              "placeholder": "For example, an exact catalog name or INSDC accession"
+            }
+          ]
+        },
+        {
+          "id": "upload_vector_file",
+          "label": "Upload an exact vector record",
+          "description": "Upload one full-length circular-vector FASTA, GenBank, or SnapGene record. FASTA uploads also require explicit circular-topology confirmation.",
+          "variant": "secondary",
+          "resume_kind": "verified_upload",
+          "input_kind": "verified_vector_upload",
+          "receipt_canonicalizer": "vector_upload_topology.v1",
+          "upload_policy": {
+            "accept": [".fasta", ".fa", ".fna", ".gb", ".gbk", ".gbff", ".genbank", ".dna"],
+            "multiple": false,
+            "max_files": 1,
+            "confirmation_policy": {
+              "mode": "required_for_extensions",
+              "required_for_extensions": [".fasta", ".fa", ".fna"]
+            }
+          },
+          "upload_confirmation": {
+            "title": "Confirm vector topology",
+            "message_template": "{file_name} is a sequence-only file and does not encode topology. Confirm that it contains one complete circular vector record.",
+            "confirm_label": "Confirm complete circular vector",
+            "cancel_label": "Choose another file",
+            "metadata_payload": {
+              "schema_version": "vector_upload_topology_decision.v1",
+              "decision": "user_confirmed",
+              "required_topology": "circular",
+              "topology": "circular",
+              "authority": "user_confirmation",
+              "record_scope": "full_length_uploaded_vector",
+              "resolver_argument": "circular"
+            }
+          }
+        }
+      ]
+    },
+    "exhausted_exact_vector_source": {
+      "kind": "input",
+      "review_type": "vector_input_required",
+      "summary": "Trusted vector sources were exhausted",
+      "reasoning": "The configured bounded source attempts could not verify the exact vector record. Retry those sources, enter an exact name or accession, or upload the full record as the final fallback.",
+      "required_field_policy": "exact",
+      "required_fields": [
+        "exact_vector_sequence_source"
+      ],
+      "metadata": {
+        "exact_vector_required": true,
+        "accepted_file_formats": [
+          "FASTA",
+          "GenBank",
+          "SnapGene"
+        ],
+        "agent_resolution_precedes_upload_request": true,
+        "source_exhaustion_required": true,
+        "vector_name_alone_is_not_evidence": true
+      },
+      "actions": [
+        {
+          "id": "retry_vector_resolution",
+          "label": "Retry trusted vector sources",
+          "description": "Retry the configured bounded provider resolution without supplying a file or technical coordinates.",
+          "variant": "primary",
+          "resume_kind": "agent_retry"
+        },
+        {
+          "id": "provide_vector_identity",
+          "label": "Resolve an exact vector",
+          "description": "Enter an exact backbone name, version, or accession for resolution against the configured authoritative sources.",
+          "variant": "secondary",
+          "resume_kind": "typed_params",
+          "input_kind": "exact_vector_identity",
+          "params": [
+            {
+              "name": "vector_name_or_accession",
+              "label": "Exact vector name, version, or accession",
+              "type": "text",
+              "required": true,
+              "placeholder": "For example, an exact catalog name or INSDC accession"
+            }
+          ]
+        },
+        {
+          "id": "upload_vector_file",
+          "label": "Upload an exact vector record",
+          "description": "Upload one full-length circular-vector FASTA, GenBank, or SnapGene record. FASTA uploads also require explicit circular-topology confirmation.",
+          "variant": "secondary",
+          "resume_kind": "verified_upload",
+          "input_kind": "verified_vector_upload",
+          "receipt_canonicalizer": "vector_upload_topology.v1",
+          "upload_policy": {
+            "accept": [".fasta", ".fa", ".fna", ".gb", ".gbk", ".gbff", ".genbank", ".dna"],
+            "multiple": false,
+            "max_files": 1,
+            "confirmation_policy": {
+              "mode": "required_for_extensions",
+              "required_for_extensions": [".fasta", ".fa", ".fna"]
+            }
+          },
+          "upload_confirmation": {
+            "title": "Confirm vector topology",
+            "message_template": "{file_name} is a sequence-only file and does not encode topology. Confirm that it contains one complete circular vector record.",
+            "confirm_label": "Confirm complete circular vector",
+            "cancel_label": "Choose another file",
+            "metadata_payload": {
+              "schema_version": "vector_upload_topology_decision.v1",
+              "decision": "user_confirmed",
+              "required_topology": "circular",
+              "topology": "circular",
+              "authority": "user_confirmation",
+              "record_scope": "full_length_uploaded_vector",
+              "resolver_argument": "circular"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

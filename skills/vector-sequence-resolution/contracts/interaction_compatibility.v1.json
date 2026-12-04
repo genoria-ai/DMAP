@@ -1,0 +1,18 @@
+{
+  "schema_version": "skill_interaction_compatibility.v1",
+  "owner_skill": "vector-sequence-resolution",
+  "review_type": "vector_input_required",
+  "legacy_actions": {
+    "select_from_catalog": null,
+    "select_catalog_vector": null,
+    "provide_catalog_vector": null,
+    "provide_vector": "provide_vector_identity",
+    "provide_exact_vector": "provide_vector_identity",
+    "upload_vector": "upload_vector_file",
+    "upload_exact_vector": "upload_vector_file",
+    "select_candidate": null,
+    "select_resolver_candidate": null,
+    "clarify_vector_name": null,
+    "recover_exact_provider": null
+  }
+}

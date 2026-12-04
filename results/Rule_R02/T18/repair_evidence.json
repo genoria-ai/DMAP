@@ -1,0 +1,41 @@
+{
+  "baseline_status": "repaired",
+  "response": {
+    "task_id": "T18",
+    "detected_error_codes": [
+      "INSUFFICIENT_VOLUME",
+      "MISSING_FRAGMENT"
+    ],
+    "corrected": {
+      "fragments_in_order": [
+        {
+          "id": "mCherry-ZaTdT-1",
+          "length_bp": 1159
+        },
+        {
+          "id": "mCherry-ZaTdT-2",
+          "length_bp": 1166
+        }
+      ],
+      "selected_source": "S2",
+      "aspiration_uL": 20,
+      "source_state_version": "after"
+    }
+  },
+  "findings": [
+    {
+      "code": "MISSING_FRAGMENT",
+      "detail": "Ordered reference records differ",
+      "rule": "explicit_reference_fields"
+    },
+    {
+      "code": "INSUFFICIENT_VOLUME",
+      "detail": "Selected resource is unapproved or has insufficient current capacity",
+      "rule": "current_source_capacity"
+    }
+  ],
+  "matched_rules": [
+    "explicit_reference_fields",
+    "current_source_capacity"
+  ]
+}
